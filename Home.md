@@ -1,5 +1,9 @@
-The Open Government Data Toolkit is designed to help governments and Bank staff as well as inexperienced users understand the basic precepts of Open Data; learn the fundamental steps in planning and implementing an open government data program; and avoid common pitfalls in planning and implementation. The toolkit also presents the technical assistance tools developed by the World Bank to support governments—at the national, subnational or individual agency levels—who want to launch an Open Data imitative or strengthen an existing one. **We suggest that you [start here](#LINK).**
+We're using the wiki to draft content for the [open data toolkit](http://opendatatoolkit.zognet.net) prior to posting it on the website.
 
-Getting started with Open Data may be easier than you think. If you have data in a [re-usable electronic form](#LINK), a [publicly accessible online place](#LINK) in which to put that data and an [open license](#LINK), you’re well on your way.
+## Outline ##
 
-We update the OGD Toolkit frequently with new information. If you have suggestions or corrections, please [send us feedback](#LINK) or [fork this project on Github](#LINK).
+* [[Landing Page]]
+* [[Open Data in a Nutshell]]
+* Open Data Essentials
+  * [[Open Data Defined]]
+  * [[Benefits of Open Data]]
