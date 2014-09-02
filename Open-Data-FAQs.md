@@ -1,7 +1,5 @@
 > This section will be a standard FAQs of common questions and concise answers with links to other Toolkit and external resources. This can be developed based on the FAQs sections in various Open Data guidelines.
 
-*****
-
 #### Q. What is the difference between “open data” and “open source”?
 
 A. Both Open Data and Open Source use the Internet to support collaborative development efforts and share data. The difference is that Open Data is a concept in which data are made available and free for everyone to use and reuse. For data to be open, they must also carry an understanding of how they are represented and exchanged (e.g., in the U.S., the data element for dates is MM/DD/YYYY; but in Europe, the convention is DD/MM/YYYY). Open Source, however, is usually a reference to computer source code; it may also reference the actual design of the hardware, but this is rare. In addition, Open Source does not require standards or conventions as to how the data are represented.
