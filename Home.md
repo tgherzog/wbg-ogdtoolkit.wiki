@@ -7,3 +7,5 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
 * Open Data Essentials
   * [[Open Data Defined]]
   * [[Benefits of Open Data]]
+  * [[Examples of Open Data Catalogs]]
+  * [[Uses of Open Data]]
