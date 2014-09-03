@@ -82,11 +82,10 @@
 * [Civic Commons](http://commons.codeforamerica.org/apps) -- An information product that helps governments and institutions share knowledge, solutions and best practices to make better use of technology and advance Open Data and Open Government. It supports a community of civic technologists by sharing not only a repository of government and civic apps and information, but also the application code.
 * [Socrata Open Data Applications](http://pinterest.com/socrata/open-data-applications/) -- repository of examples of how
   Open Data is enabling civic applications.
-* [GotToVote!](http://gottovote.co.ke/) -- was built as a Code4Kenya data journalism project
-  to demonstrate how data-driven tools can help ordinary citizens
-  decipher and then act on the news they read / watch, by finding out
-  how a national event such as the elections affects their personal
-  lives or local communities
+* [GotToVote!](http://gottovote.co.ke/) --  A data-driven tool to help citizens
+  decipher and act on news-related issues by demonstrating
+  how a national event, such as elections, personally affects them. Built as a Code4Kenya data journalism project, it provides citizens with local election results and contextualizes those results with information from their communities about trends or reports on fraud and irregularities.
+  
 
 ### Other
 
