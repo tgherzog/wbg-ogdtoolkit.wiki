@@ -91,8 +91,7 @@
 
 * [Apps for Development](http://appsfordevelopment.challengepost.com/) -- In 2010, The World Bank successfully launched the Open Data Initiative, which made an array of datasets free to all users, and challenged software developers and development practitioners to use that data to create innovative
   tools, applications and mash-ups.
-* [BrightScope](http://www.brightscope.com/about/plan-management-dashboard/) -- brings transparency to opaque markets. Primarily
-  operates in two major segments: Retirement Plans and Wealth Management
+* [BrightScope](http://www.brightscope.com/about/plan-management-dashboard/) -- This tool brings transparency to opaque markets by allowing employers, employees and others to benchmark BrightScope's benefit plans to those of a customized peer group of competitor companies. It automatically pulls in key financial data needed for analytics, and primarily operates in two major segments: Retirement plans and wealth management.
 * [DataViva](http://dataviva.info/) -- is opening up data for the entire formal sector of the
 Brazilian economy through more than 100 million interactive
 visualizations.
