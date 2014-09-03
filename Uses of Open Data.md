@@ -19,35 +19,26 @@
 * [mWater](http://mwater.co/) -- A free suite of tools that use GPS, cloud-based computing and mobile technology to create an integrated approach to manage water and sanitation services, and to prevent waterborne diseases and their impacts on communities.
 * [Save the Rain](http://save-the-rain.com/SR2/) -- Addressing The World Bank's alarming
   predictions about the worldwide drop in annual rainfall, this app demonstrates how everyone can help solve the problem. Using maps and a novel "rooftop rainwater harvesting" approach, users can estimate the amount of rainwater they can save each year by changing just a few habits.
-* [Ecofacts](http://www.jengibre.com.ar/ecofacts/) -- small app to learn about energy consumption, climate
-  change and what you can do about it
+* [Ecofacts](http://www.jengibre.com.ar/ecofacts/) -- A small app that provides information about energy consumption and climate change, and how you could make a difference.
 
 ### Budget and Spending
 
-* [OpenSpending](http://www.openspending.org/) -- This app  tracks government financial
+* [OpenSpending](http://www.openspending.org/) -- This app tracks government financial
   transactions throughout the world and presents them in useful and
-  engaging formats that appeal to everyone from schoolchildren to data
-  geeks. It contains an open database of public financial information; a
+  engaging formats that appeal to schoolchildren as well as data
+  geeks. It features an open database of public financial information; a
   community of users and contributors; and a set of open resources with
-  technical, fiscal, and political data to supports those who work with
-  financial information.
+  technical, fiscal and political data.
 * [Moldova BOOST](http://moldova.wb-boost.org/) -- collects and compiles detailed data on Moldovan
-  public expenditures from national treasury systems and presents it in
-  a simple user-friendly format
-* [African Budget Data Explorer](http://twaweza.org/uploads/flash/budget-visualization-000/Twaweza.html#/home/viewType=Bubbles&split=Function&spending=Actual&year=2010-11) -- This initiative uses an
-  "explorable" time series of visualizations of African budgets that
-  enable users to "follow the money," unpack and understand budget
-  priorities and, ideally, inform election priorities and voice opinions
-  to ensure services are responsive to budget.
+  public expenditures from national treasury systems and presents them in
+  a simple, user-friendly format.
+* [African Budget Data Explorer](http://twaweza.org/uploads/flash/budget-visualization-000/Twaweza.html#/home/viewType=Bubbles&split=Function&spending=Actual&year=2010-11) -- This initiative uses an "explorable" time series of visualizations of African budgets that enable users to "follow the money," unpack and understand budget priorities, inform election priorities and voice opinions to ensure services are responsive to budgets.
 
 ### Health and Education
 
 * [CheckMySchool](http://www.checkmyschool.org/main-page) -- In an effort to improve public education
-  services, this participatory monitoring program combines digital
-  technology and community mobilization to promote accountability and
-  transparency. It provides easy access to information, provides a
-  platform for online and offline feedback, and helps citizens and
-  government offices collaboratively resolve education issues.
+  services, this participatory monitoring program combines digital technology and community mobilization to promote accountability and transparency. It provides easy access to information and a
+  platform for feedback, and helps citizens and government offices collaboratively resolve education issues.
 * [Merge of HealthFacility](https://www.google.com/fusiontables/DataSource?docid=1iBYvn8Cu-cpPDB2M4rpKhFIobfUlcycIGEo1E-4#map:id=3) -- a health facilities location
   application from the Ghana Open Data Initiative (GODI) at NITA
 
