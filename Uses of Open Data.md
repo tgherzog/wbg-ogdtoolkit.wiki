@@ -79,8 +79,7 @@
 
 ### Open Government
 
-* [Civic Commons](http://commons.codeforamerica.org/apps) -- repository of government and civic apps for
-  Open Data and Open Government
+* [Civic Commons](http://commons.codeforamerica.org/apps) -- An information product that helps governments and institutions share knowledge, solutions and best practices to make better use of technology and advance Open Data and Open Government. It supports a community of civic technologists by sharing not only a repository of government and civic apps and information, but also the application code.
 * [Socrata Open Data Applications](http://pinterest.com/socrata/open-data-applications/) -- repository of examples of how
   Open Data is enabling civic applications.
 * [GotToVote!](http://gottovote.co.ke/) -- was built as a Code4Kenya data journalism project
