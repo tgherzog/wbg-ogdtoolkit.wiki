@@ -39,18 +39,13 @@
 * [CheckMySchool](http://www.checkmyschool.org/main-page) -- In an effort to improve public education
   services, this participatory monitoring program combines digital technology and community mobilization to promote accountability and transparency. It provides easy access to information and a
   platform for feedback, and helps citizens and government offices collaboratively resolve education issues.
-* [Merge of HealthFacility](https://www.google.com/fusiontables/DataSource?docid=1iBYvn8Cu-cpPDB2M4rpKhFIobfUlcycIGEo1E-4#map:id=3) -- a health facilities location
-  application from the Ghana Open Data Initiative (GODI) at NITA
+* [Merge of HealthFacility](https://www.google.com/fusiontables/DataSource?docid=1iBYvn8Cu-cpPDB2M4rpKhFIobfUlcycIGEo1E-4#map:id=3) -- A health facilities location
+  application from the Ghana Open Data Initiative (GODI) at [National Information Technology Agenda??] (NITA).
 
 ### Public Service Delivery
 
 * [Spikes Cavell](http://www.spikescavell.net/default.aspx) -- Equips decision makers in the public sector and
-  higher education institutions with the business intelligence, tools
-  and analysis they need to reduce costs, increase transparency and
-  benchmark performance to improve procurement of goods and services.
-  Its online platform addresses incomplete or  inappropriately
-  classified data or data distributed across partially integrated
-  systems by transforming it into business intelligence.
+  higher education institutions with the business intelligence, tools and analysis they need to reduce costs, increase transparency and benchmark performance to improve procurement of goods and services. Its platform addresses incomplete or inappropriately classified data or data distributed across partially integrated systems by transforming it into business intelligence.
 * [Elgin (UK street works)](http://www.elgin.org.uk/) -- Roadworks Information Unlimited
   delivers real-time access to local roadworks information for nearly
   100 local authorities as well as motorways and trunk routes across
