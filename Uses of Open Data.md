@@ -14,19 +14,11 @@
 
 ### Environment
 
-* [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) -- Scientists, application developers, civil
-  organizations and development practitioners used World Bank data to
-  develop apps that show how Open Data can improve understanding of
-  climate change and lead to new insights. Winners submitting the most
-  innovative apps to the World Bank's Open Climate Data Initiative
-  shared a $55,000 prize.
-* [mWater](http://mwater.co/) -- A free suite of tools that use GPS cloud-based computing and mobile technology to create an integrated approach to manage water and sanitation services to improve community health for data on water, sanitation and health
-* [Save the Rain](http://save-the-rain.com/SR2/) -- Although the World Bank has made alarming
-  predictions about the worldwide drop in annual rainfall, this app
-  helps users understand how everyone can help. Using maps and a novel
-  "rooftop rainwater harvesting" approach, users can estimate the amount
-  of rainwater they can save each year just by changing a few of their
-  habits.
+* [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) -- Scientists, application developers, civil organizations and development practitioners used World Bank data to
+  develop apps using Open Data to improve the understanding of climate change. Winners submitting the most innovative apps to the World Bank's Open Climate Data Initiative shared a $55,000 prize.
+* [mWater](http://mwater.co/) -- A free suite of tools that use GPS, cloud-based computing and mobile technology to create an integrated approach to manage water and sanitation services, and to prevent waterborne diseases and their impacts on communities.
+* [Save the Rain](http://save-the-rain.com/SR2/) -- Addressing The World Bank's alarming
+  predictions about the worldwide drop in annual rainfall, this app demonstrates how everyone can help solve the problem. Using maps and a novel "rooftop rainwater harvesting" approach, users can estimate the amount of rainwater they can save each year by changing just a few habits.
 * [Ecofacts](http://www.jengibre.com.ar/ecofacts/) -- small app to learn about energy consumption, climate
   change and what you can do about it
 
