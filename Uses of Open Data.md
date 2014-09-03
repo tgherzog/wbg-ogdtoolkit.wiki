@@ -45,29 +45,20 @@
 ### Public Service Delivery
 
 * [Spikes Cavell](http://www.spikescavell.net/default.aspx) -- Equips decision makers in the public sector and
-  higher education institutions with the business intelligence, tools and analysis they need to reduce costs, increase transparency and benchmark performance to improve procurement of goods and services. Its platform addresses incomplete or inappropriately classified data or data distributed across partially integrated systems by transforming it into business intelligence.
-* [Elgin (UK street works)](http://www.elgin.org.uk/) -- Roadworks Information Unlimited
-  delivers real-time access to local roadworks information for nearly
-  100 local authorities as well as motorways and trunk routes across
-  England and Wales via websites, navigation systems and mobile devices.
-  Users can view precisely where and when roadworks are taking place,
-  who is responsible and assess transportation impacts.
-* [PoliceUK](http://www.police.uk/) -- By providing snapshots of recent street-level crime and outcomes, by category, using maps and
-  data from local policing teams and beat meetings, this app enables the public to engage with the police and promotes community activism in support of crime prevention.
+  higher education institutions with the tools and analysis they need to reduce costs, increase transparency and benchmark performance to improve procurement of goods and services. Its platform addresses incomplete or inappropriately classified data or data distributed across partially integrated systems by transforming it into business intelligence.
+* [Elgin (UK street works)](http://www.elgin.org.uk/) -- Roadworks Information Unlimited delivers real-time access to roadworks information for nearly 100 local authorities as well as motorways and trunk routes across England and Wales via websites, navigation systems and mobile devices. Users can view where and when roadwork is taking place, who is responsible and assess transportation impacts.
+* [PoliceUK](http://www.police.uk/) -- By providing snapshots of street-level crime and outcomes, by category, using maps and data from local policing teams and beat meetings, this app enables citizens to engage with police and promotes community activism in support of crime prevention.
 
 ### Open Government
 
 * [Civic Commons](http://commons.codeforamerica.org/apps) -- An information product that helps governments and institutions share knowledge, solutions and best practices to make better use of technology and advance Open Data and Open Government. It supports a community of civic technologists by sharing not only a repository of government and civic apps and information, but also the application code.
-* [Socrata Open Data Applications](http://pinterest.com/socrata/open-data-applications/) -- repository of examples of how
-  Open Data is enabling civic applications.
+* [Socrata Open Data Applications](http://pinterest.com/socrata/open-data-applications/) -- A repository of examples of how Open Data is enabling civic applications.
 * [GotToVote!](http://gottovote.co.ke/) --  A data-driven tool to help citizens
-  decipher and act on news-related issues by demonstrating
-  how a national event, such as elections, personally affects them. Built as a Code4Kenya data journalism project, it provides citizens with local election results and contextualizes those results with information from their communities about trends or reports on fraud and irregularities.
+  decipher and act on news-related issues by showing how a national event, such as elections, personally affects them. Built as a Code4Kenya data journalism project, it provides citizens with local election results contextualized with information from their communities about trends or reports on fraud and irregularities.
   
 
 ### Other
 
-* [Apps for Development](http://appsfordevelopment.challengepost.com/) -- In 2010, The World Bank successfully launched the Open Data Initiative, which made an array of datasets free to all users, and challenged software developers and development practitioners to use that data to create innovative
-  tools, applications and mash-ups.
-* [BrightScope](http://www.brightscope.com/about/plan-management-dashboard/) -- This tool brings transparency to opaque markets by allowing employers, employees and others to benchmark BrightScope's benefit plans to those of a customized peer group of competitor companies. It automatically pulls in key financial data needed for analytics, and primarily operates in two major segments: Retirement plans and wealth management.
+* [Apps for Development](http://appsfordevelopment.challengepost.com/) -- In 2010, The World Bank successfully launched the Open Data Initiative by making an array of datasets free to all users and challenging software developers and development practitioners to use that data to create innovative tools, applications and mash-ups.
+* [BrightScope](http://www.brightscope.com/about/plan-management-dashboard/) -- This tool brings transparency to opaque markets by allowing employers, employees and others to benchmark BrightScope's benefit plans to those of a customized peer group of competitor companies. It automatically pulls in key financial data for analytics, and primarily operates in two major segments: Retirement plans and wealth management.
 * [DataViva](http://dataviva.info/) -- With more than 100 million interactive visualizations, this tool opens up government data, including exports, locations and occupations, for the entire formal sector of the Brazilian economy, and creates a basis for dialog between the public and private sectors.
