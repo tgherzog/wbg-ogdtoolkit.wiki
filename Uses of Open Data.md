@@ -20,7 +20,7 @@
   climate change and lead to new insights. Winners submitting the most
   innovative apps to the World Bank's Open Climate Data Initiative
   shared a $55,000 prize.
-* [mWater](http://mwater.co/) -- mobile technology for water, sanitation and health
+* [mWater](http://mwater.co/) -- A mobile technology resource for data on water, sanitation and health
 * [Save the Rain](http://save-the-rain.com/SR2/) -- Although the World Bank has made alarming
   predictions about the worldwide drop in annual rainfall, this app
   helps users understand how everyone can help. Using maps and a novel
