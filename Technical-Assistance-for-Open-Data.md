@@ -25,7 +25,7 @@
 * [Ford Foundation](http://www.fordfoundation.org/) - Funds capacity building and technical assistance efforts that increase the participation of marginalized communities in building and maintaining democratic, accountable governments. Strengthens networks that build and mobilize grassroots efforts for social change. Support includes funding for a nonprofit software company that is advancing social justice by pioneering the development of open source software for information collection and interactive mapping; and funding for a grassroots campaign to enhance online civic engagement strategies and conduct social media projects that improve care for elders and those with disabilities in the U.S. 
 * [Gates Foundation](http://www.gatesfoundation.org/Pages/home.aspx)
 * [Open Society Foundations](http://www.soros.org/)
-* [Knight Foundation](http://www.knightfoundation.org/)
+* [Knight Foundation](http://www.knightfoundation.org/) - Supports transformational ideas that promote quality journalism, advance media innovation, engage communities and foster the arts. Ideas considered include open information systems that empower communities; establishing standards for free flow of information; and projects that turn Open Data into useful products. Supports efforts such as The Sunlight Foundation and Wikipedia Zero, and provides early-stage venture funding for media innovation. Works in the 26 U.S. communities in which the Knight brothers owned newspapers. 
 * [Hewlett Foundation](http://www.hewlett.org/)
 * [International Development Research Centre (IDRC)](http://www.idrc.ca/) (?)
 
