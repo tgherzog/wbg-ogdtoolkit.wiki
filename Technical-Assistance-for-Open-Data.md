@@ -22,7 +22,7 @@
 *TBD: Add short summaries*
 
 * [The World Bank](http://www.worldbank.org/ogd)
-* [Ford Foundation](http://www.fordfoundation.org/) - Funds capacity building and technical assistance efforts that help increase the participation of marginalized communities in building and maintaining democratic, accountable governments at all civic and political levels. Support includes strengthening networks that build and mobilize grassroots bases for social change; funding a nonprofit software company that is pioneering the development of open source software for information collection and interactive mapping to advance social justice; and funding a "Caring Across Generations" campaign to enhance online civic engagement strategies and conduct social media projects. 
+* [Ford Foundation](http://www.fordfoundation.org/) - Funds capacity building and technical assistance efforts that increase the participation of marginalized communities in building and maintaining democratic, accountable governments at all civic and political levels and strengthening networks that build and mobilize grassroots bases for social change. Support includes funding a nonprofit software company that is pioneering the development of open source software for information collection and interactive mapping to advance social justice; and funding a grassroots campaign to enhance online civic engagement strategies and conduct social media projects to improve how we care for elders and those with disabilities in the U.S. 
 * [Gates Foundation](http://www.gatesfoundation.org/Pages/home.aspx)
 * [Open Society Foundations](http://www.soros.org/)
 * [Knight Foundation](http://www.knightfoundation.org/)
