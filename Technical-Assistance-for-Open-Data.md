@@ -12,7 +12,7 @@
 *TBD: Add short summaries*
 
 * The World Bank
-* [UN Department of Economic and Social Affairs](http://www.unpan.org/DPADM)
+* [UN Department of Economic and Social Affairs](http://www.unpan.org/DPADM) - Supports the United Nations Programme on Public Administration & Development and assists UN Member States in fostering transparent, accountable, citizen-centered public governance, administration and services by using innovation and technology. Facilitates access to information, methodologies, assessments, and policy proposals and the dissemination of good practices. Services include support for intergovernmental processes; comparative policy research and analysis; information sharing; and advisory services.
 * [Open Knowledge Foundation](http://okfn.org/)
 * [Open Data Institute](http://theodi.org/)
 * [Open Data Roster of Experts Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0Ag2jK9SJ96ppdGtoQUpjWklwN2ZRQTRpRy1GSE5qSlE&usp=sharing) *[TBD-Tim-Summary]*
