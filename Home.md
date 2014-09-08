@@ -18,3 +18,21 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
 * [[Demand and Engagement]]
 * [[Supply and Quality of Data]]
 * [[Readiness Assessment Tool]]
+
+# Project Schedule
+
+("worst case" scenario; hope to accelerate if possible)
+
+Milestone                    | Assignee    | Date
+---------------------------- | ----------- | ------:
+Draft 1 Complete             | Linda       | Oct 14
+Draft 1 Feedback Due         | Tim         | Oct 20
+Draft 2 Complete             | Linda       | Nov 3
+Draft 2 Feedback Due         | Review Team | Nov 20
+Draft 3 Complete             | Linda       | Dec 8
+Draft 3 Feedback Due (Minor) | Review Team | Dec 15
+Final Content                | Linda       | Dec 29
+
+* Linda on leave: 11/7-12
+* Thanksgiving: 11/27-28
+* Christmas: 12/24-26
