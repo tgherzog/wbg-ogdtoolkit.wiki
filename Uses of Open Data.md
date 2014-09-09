@@ -15,14 +15,14 @@
 ### Environment
 
 * [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) -- Scientists, application developers, civic organizations and development practitioners used World Bank data to develop these apps, which improve the understanding of climate change. Developers who submitted the most innovative apps to the World Bank's Open Climate Data Initiative shared a $55,000 prize.
-* [mWater](http://mwater.co/) -- A free suite of tools that uses GPS, cloud-based computing and mobile technology to create an integrated approach that manages water and sanitation services and prevents waterborne diseases and their impacts on communities.
-* [Save the Rain](http://save-the-rain.com/SR2/) -- This app shows how individuals can help reduce the impacts of the alarming worldwide drop in annual rainfall predicted by The World Bank. Using maps and a novel "rooftop rainwater harvesting" approach, users estimate the amount of rainwater they can save each year with just a few small changes.
-* [Ecofacts](http://www.jengibre.com.ar/ecofacts/) -- A small app that provides information about energy consumption and climate change, and how their environmental effects can be influenced by citizens and communities.
+* [mWater](http://mwater.co/) -- A free suite of tools that uses GPS, cloud-based computing and mobile technology to create an integrated approach to managing water and sanitation services and preventing waterborne diseases and their impacts on communities.
+* [Save the Rain](http://save-the-rain.com/SR2/) -- This app shows users how they can help reduce the impact of the alarming worldwide drop in annual rainfall predicted by The World Bank. Using maps and a novel "rooftop rainwater harvesting" approach, users estimate the amount of rainwater they can potentially save each year.
+* [Ecofacts](http://www.jengibre.com.ar/ecofacts/) -- A small app that provides information about energy consumption and climate change, and how their effects on the environment can be influenced by citizens and communities.
 
 ### Budget and Spending
 
 * [OpenSpending](http://www.openspending.org/) -- This app tracks government financial
-  transactions world-wide and presents them in useful, engaging formats that appeal to a variety of users, from schoolchildren to data geeks. It features an open database of public financial information; a
+  transactions world-wide and presents them in useful, engaging formats that appeal to a variety of users, from schoolchildren to data geeks. It features an open database of financial information; a
   community of users and contributors; and a set of open resources with technical, fiscal and political data.
 * [Moldova BOOST](http://moldova.wb-boost.org/) -- This app collects and compiles from national treasury systems detailed data on Moldovan public expenditures and presents them in a simple, user-friendly format.
 * [African Budget Data Explorer](http://twaweza.org/uploads/flash/budget-visualization-000/Twaweza.html#/home/viewType=Bubbles&split=Function&spending=Actual&year=2010-11) -- Using an "explorable" time series of visualizations of African budgets, this initiative enables users to "follow the money," unpack and understand budget priorities, inform election priorities and voice their opinions to ensure services are responsive to budgets.
@@ -38,14 +38,14 @@
 ### Public Service Delivery
 
 * [Spikes Cavell](http://www.spikescavell.net/default.aspx) -- An organization that equips decision makers in higher education institutions and the public sector with the tools they need to reduce costs, increase transparency and benchmark performance to improve procurement of goods and services. Its platform addresses incomplete or inappropriately classified data or data distributed across partially integrated systems by transforming it into business intelligence.
-* [Elgin (UK street works)](http://www.elgin.org.uk/) -- Roadworks Information Unlimited delivers real-time access to information on road repair and construction for nearly 100 local authorities, motorways and trunk routes across England and Wales via websites, navigation systems and mobile devices. Users can view where and when road work is taking place and who is responsible and assess transportation impacts.
+* [Elgin (UK street works)](http://www.elgin.org.uk/) -- Roadworks Information Unlimited delivers real-time access to information on road repair and construction for local authorities, motorways and trunk routes across England and Wales via websites, navigation systems and mobile devices. Users can view where and when road work is taking place and who is responsible and assess transportation impacts.
 * [PoliceUK](http://www.police.uk/) -- This app enables citizens to engage with police and promotes community activism in support of crime prevention. It provides snapshots of street-level crime and outcomes, by category, using maps and data from local policing teams and beat meetings.
 
 ### Open Government
 
 * [Civic Commons](http://commons.codeforamerica.org/apps) -- An information product that helps governments and institutions share knowledge, solutions and best practices to make better use of technology and advance Open Data and Open Government. It supports a community of civic technologists by sharing not only a repository of government and civic apps and information, but also its application code.
-* [Socrata Open Data Applications](http://pinterest.com/socrata/open-data-applications/) -- A repository of examples of how Open Data is enabling civic applications.
-* [GotToVote!](http://gottovote.co.ke/) --  A data-driven tool to help citizens decipher and act on news-related issues by showing how national events, such as elections, affects them. Built as a Code4Kenya data journalism project, the tool provides citizens with local election results contextualized with information about community trends and reports on irregularities.
+* [Socrata Open Data Applications](http://pinterest.com/socrata/open-data-applications/) -- A repository of examples that demonstrate how Open Data is enabling civic applications.
+* [GotToVote!](http://gottovote.co.ke/) --  A data-driven tool to help citizens decipher and act on news-related issues by showing how national events, such as elections, affects them personally. Built as a Code4Kenya data journalism project, the tool provides citizens with local election results contextualized with information about community trends and reports on irregularities.
   
 
 ### Other
