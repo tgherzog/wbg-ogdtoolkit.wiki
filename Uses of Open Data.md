@@ -39,7 +39,7 @@
 
 * [Spikes Cavell](http://www.spikescavell.net/default.aspx) -- An organization that equips decision makers in higher education and the public sector with the tools they need to reduce costs, increase transparency and benchmark performance to improve procurement of goods and services. Its platform addresses incomplete or inappropriately classified data or data distributed across partially integrated systems by transforming it into business intelligence.
 * [Elgin (UK street works)](http://www.elgin.org.uk/) -- Roadworks Information Unlimited delivers real-time access to information on road repair and construction for local authorities, motorways and truck routes across England and Wales via websites, navigation systems and mobile devices. Users can view where and when road work is taking place and who is responsible and assess transportation impacts.
-* [PoliceUK](http://www.police.uk/) -- This app enables citizens to engage with police and promotes community activism in support of crime prevention. It provides snapshots of street-level crime and outcomes, by category, using maps and data from local policing teams and beat meetings.
+* [PoliceUK](http://www.police.uk/) -- This app enables citizens to engage with police and promotes community activism in support of crime prevention. It provides snapshots of street-level crime occurrences and outcomes, by category, using maps and data from local policing teams and beat meetings.
 
 ### Open Government
 
