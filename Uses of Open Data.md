@@ -14,7 +14,7 @@
 
 ### Environment
 
-* [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) -- Scientists, application developers, civil organizations and development practitioners used World Bank data to develop these apps, which improve the understanding of climate change. Those submitting the most innovative apps to the World Bank's Open Climate Data Initiative shared a $55,000 prize.
+* [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) -- Scientists, application developers, civic organizations and development practitioners used World Bank data to develop these apps, which improve the understanding of climate change. Those submitting the most innovative apps to the World Bank's Open Climate Data Initiative shared a $55,000 prize.
 * [mWater](http://mwater.co/) -- A free suite of tools that uses GPS, cloud-based computing and mobile technology to create an integrated approach that manages water and sanitation services and prevents waterborne diseases and their impacts on communities.
 * [Save the Rain](http://save-the-rain.com/SR2/) -- This app shows how individuals can help reduce the impacts of the alarming worldwide drop in annual rainfall predicted by The World Bank. Using maps and a novel "rooftop rainwater harvesting" approach, users estimate the amount of rainwater they can save each year with just a few small changes.
 * [Ecofacts](http://www.jengibre.com.ar/ecofacts/) -- A small app that provides information about energy consumption and climate change, and how their environmental effects can be influenced by citizens and communities.
