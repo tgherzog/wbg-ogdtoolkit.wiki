@@ -1,0 +1,31 @@
+>This section discusses the legal/technical dimensions of the definition of Open Data. It will be a slightly expanded version of the current “What is Open Data” section, incorporating more recent work from the [Catalog Handbook](http://tgherzog.github.io/wbg-catalog-manual/#definition), with related links to examples of specific legal policies and more information on technical formats.
+
+>[Original content here](http://data.worldbank.org/about/open-government-data-toolkit/knowledge-repository#what_is_open_data)
+
+***
+
+The term “Open Data” has a [very precise meaning](http://opendefinition.org). Data or content is open if anyone is free to use, reuse or redistribute it, subject, at most, to measures that preserve provenance and openness.
+
+There are two criteria for data to be open: 
+
+1. The data must be **legally open,** which means they must be placed in the public domain or under liberal terms of use with minimal restrictions. They must also be publicly available and accessible on a public server, without password or firewall restrictions.To make Open Data easier to find, most organizations create and manage [open data catalogs](#LINK-examples-of-open-data-catalogs).
+
+2. The data must be **technically open,** which means that they must be published in electronic formats that are [machine-readable and preferably non-proprietary](http://opendatahandbook.org/en/appendices/file-formats.html),
+so that anyone can access and use the data using common, freely-available software tools.  
+
+## Open Data Licenses ##
+
+Organizations and governments use Open Data licenses to clearly explain the conditions under which their data may be used. Examples include:
+
+* Standard, reusable licenses designed to provide consistent and broadly recognized terms of use; for instance, [Creative Commons](http://creativecommons.org), particularly
+[CC-By](http://creativecommons.org/licenses/by/4.0) and [CC0](http://creativecommons.org/publicdomain/zero/1.0/)
+as well as the [Open Database License](http://opendatacommons.org/licenses/odbl/). CC0 is essentially the same as placing data in the public domain.
+
+* Governments and international organizations that have developed their own licenses, such as the
+[UK Open Government License](http://www.nationalarchives.gov.uk/doc/open-government-licence/),
+the [The World Bank Terms of Use](http://data.worldbank.org/summary-terms-of-use), and the
+[French Government License Ouverte](http://www.scribd.com/doc/69411439/French-PSI-Re-Use-Licence-Licence-Ouverte-Open-Licence-ENG)
+
+## Further Reading ##
+
+* [Licensing Open Data: A Practical Guide](http://discovery.ac.uk/files/pdf/Licensing_Open_Data_A_Practical_Guide.pdf)
