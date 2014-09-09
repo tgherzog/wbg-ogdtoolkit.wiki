@@ -6,7 +6,7 @@
 
 The term “Open Data” has a [very precise meaning](http://opendefinition.org). Data or content is open if anyone is free to use, reuse or redistribute it, subject, at most, to measures that preserve provenance and openness.
 
-There are two criteria for data to be open: 
+There are two dimensions of data openness: 
 
 1. The data must be **legally open,** which means they must be placed in the public domain or under liberal terms of use with minimal restrictions. They must also be publicly available and accessible on a public server, without password or firewall restrictions.To make Open Data easier to find, most organizations create and manage [open data catalogs](#LINK-examples-of-open-data-catalogs).
 
