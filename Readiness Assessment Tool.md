@@ -21,6 +21,7 @@ Unofficial translations of the ODRA methodology can be found here:
 
 French PDF / Word
 Russian PDF / Word
-You can also watch a briefing delivered on March 1, 2013 by the tool's primary authors, Andrew Stott and Jeff Kaplan. The recorded session can be watched at the following link (mms://wbmswebcast1.worldbank.org/DEC/2013-03-01/OD_RA_Briefing.wmv). A copy of the presentation is available here.
+
+You can also watch a briefing delivered on March 1, 2013 by the primary authors of the methodology, Andrew Stott and Jeff Kaplan. The recorded session can be viewed at the following [link] (mms://wbmswebcast1.worldbank.org/DEC/2013-03-01/OD_RA_Briefing.wmv). A copy of the presentation is available here.
 
 Request the World Bank to perform a readiness assessment
