@@ -5,7 +5,7 @@
 ****
 The World Bank's Open Government Data Working Group has developed an Open Data Readiness Assessment (ODRA) methodological tool for conducting an action-oriented assessment of the readiness of a government or an individual agency to evaluate, design and implement an Open Data initiative. As part of the Open Government Data Toolkit, this tool is freely available for others to adapt and use.
 
-The tool was developed to help governments determine the actions they can take to establish an Open Data initiative. A document You can download the document as a [PDF file] (http://data.worldbank.org/sites/default/files/1/od_readiness_-_revised_v2.pdf/) or in [Word] (http://www.od_readiness_-_revised_v2.doc). You are also invited to contribute comments on the ODRA tool online at the following link: http://personal.crocodoc.com/7yQvCzX.
+The tool was developed to help governments determine the actions they can take to establish an Open Data initiative. In addition, a supporting document on the ODRA tool can be downloaded as a [PDF file] (http://data.worldbank.org/sites/default/files/1/od_readiness_-_revised_v2.pdf/) or in [Word] (http://www.od_readiness_-_revised_v2.doc). You are also invited to contribute comments on the ODRA tool online at the following link: http://personal.crocodoc.com/7yQvCzX.
 
 ###Recent Assessments###
 
