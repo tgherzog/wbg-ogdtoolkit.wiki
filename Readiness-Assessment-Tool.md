@@ -19,7 +19,9 @@ The most recent ODRA was carried out in Peru. The Spanish version of the report 
 
 Unofficial translations of the ODRA methodology can be found here:
 
-French PDF / Word
+French [PDF]
+(http://data.worldbank.org/sites/default/files/1/evaluation_de_letat_de_preparation_des_administrations_a_un_programme_dopen_data_revised_-_review_translation_v1_final_0.pdf) or [Word]
+
 Russian PDF / Word
 
 You can also watch a briefing delivered on March 1, 2013 by the primary authors of the methodology, Andrew Stott and Jeff Kaplan. The recorded session can be viewed at the following [link] (mms://wbmswebcast1.worldbank.org/DEC/2013-03-01/OD_RA_Briefing.wmv). A copy of the presentation is available here.
