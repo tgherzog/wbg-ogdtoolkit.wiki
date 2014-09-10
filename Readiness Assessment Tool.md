@@ -3,9 +3,9 @@
 > [Original content here](http://data.worldbank.org/about/open-government-data-toolkit/readiness-assessment-tool)
 
 ****
-The World Bank's Open Government Data Working Group has developed an Open Data Readiness Assessment (ODRA) methodological tool for conducting an action-oriented assessment of the readiness of a government or an individual agency to evaluate, design and implement an Open Data initiative. As part of the Open Government Data Toolkit, the tool is freely available for others to adapt and use.
+The World Bank's Open Government Data Working Group has developed an Open Data Readiness Assessment (ODRA) methodological tool for conducting an action-oriented assessment of the readiness of a government or an individual agency to evaluate, design and implement an Open Data initiative. As part of the Open Government Data Toolkit, this tool is freely available for others to adapt and use.
 
-You can download the document as a [PDF file] (http://data.worldbank.org/sites/default/files/1/od_readiness_-_revised_v2.pdf/) or in [Word] (http://www.od_readiness_-_revised_v2.doc). You are also invited to contribute comments on the ODRA tool online at the following link: http://personal.crocodoc.com/7yQvCzX.
+The tool was developed to help governments determine the actions they can take to establish an Open Data initiative. A document You can download the document as a [PDF file] (http://data.worldbank.org/sites/default/files/1/od_readiness_-_revised_v2.pdf/) or in [Word] (http://www.od_readiness_-_revised_v2.doc). You are also invited to contribute comments on the ODRA tool online at the following link: http://personal.crocodoc.com/7yQvCzX.
 
 ###Recent Assessments###
 
@@ -22,7 +22,7 @@ Unofficial translations of the ODRA methodology can be found here:
 French [PDF]
 (http://data.worldbank.org/sites/default/files/1/evaluation_de_letat_de_preparation_des_administrations_a_un_programme_dopen_data_revised_-_review_translation_v1_final_0.pdf) or [Word]
 
-Russian PDF / Word
+Russian [PDF] (http://data.worldbank.org/sites/default/files/1/od_readiness_assessment_methodology_russian.pdf) or [Word]
 
 You can also watch a briefing delivered on March 1, 2013 by the primary authors of the methodology, Andrew Stott and Jeff Kaplan. The recorded session can be viewed at the following [link] (mms://wbmswebcast1.worldbank.org/DEC/2013-03-01/OD_RA_Briefing.wmv). A copy of the presentation is available here.
 
