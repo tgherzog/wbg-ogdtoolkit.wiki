@@ -13,14 +13,14 @@ A joint team of experts representing the regional government and the World Bank 
 
 When officials from the World Bank and the Caribbean Open Institute carried out an [Open Data Readiness Assessment in Antigua and Barbuda] (http://www.ab.gov.ag/article_details.php?id=4223&category=38), they found that Antigua and Barbuda is in a position to move forward quickly with an Open Data initiative. Read the full report [here] (http://www.ab.gov.ag/article_details.php?id=4222&category=114).
 
-The most recent ODRA was carried out in Peru. The Spanish version of the report can be accessed here.
+The most recent ODRA was carried out in Peru. The Spanish version of the report can be accessed [here] (http://data.worldbank.org/sites/default/files/1/odra-peru-final-.pdf).
 
-Other Resources
+###Other Resources###
 
 Unofficial translations of the ODRA methodology can be found here:
 
 French PDF / Word
 Russian PDF / Word
-You can also watch a briefing on the methodology delivered on March 1, 2013 by Andrew Stott and Jeff Kaplan, who are the main authors of the tool. The recorded session can be watched at the following link mms://wbmswebcast1.worldbank.org/DEC/2013-03-01/OD_RA_Briefing.wmv. A copy of the presentation is available here.
+You can also watch a briefing delivered on March 1, 2013 by the tool's primary authors, Andrew Stott and Jeff Kaplan. The recorded session can be watched at the following link (mms://wbmswebcast1.worldbank.org/DEC/2013-03-01/OD_RA_Briefing.wmv). A copy of the presentation is available here.
 
 Request the World Bank to perform a readiness assessment
