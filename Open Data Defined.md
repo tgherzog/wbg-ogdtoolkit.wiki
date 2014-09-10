@@ -24,7 +24,7 @@ as well as the [Open Database License](http://opendatacommons.org/licenses/odbl/
 * Governments and international organizations that have developed their own licenses, such as the
 [UK Open Government License](http://www.nationalarchives.gov.uk/doc/open-government-licence/),
 the [The World Bank Terms of Use](http://data.worldbank.org/summary-terms-of-use), and the
-[French Government License Ouverte](http://www.scribd.com/doc/69411439/French-PSI-Re-Use-Licence-Licence-Ouverte-Open-Licence-ENG)
+[French Government License Ouverte](http://www.scribd.com/doc/69411439/French-PSI-Re-Use-Licence-Licence-Ouverte-Open-Licence-ENG).
 
 ## Further Reading ##
 
