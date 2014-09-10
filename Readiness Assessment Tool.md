@@ -7,9 +7,9 @@ The World Bank's Open Government Data Working Group has developed an Open Data R
 
 You can download the document as a [PDF file] (http://data.worldbank.org/sites/default/files/1/od_readiness_-_revised_v2.pdf/) or in [Word] (http://www.od_readiness_-_revised_v2.doc). You are also invited to contribute comments on the ODRA tool online at the following link: http://personal.crocodoc.com/7yQvCzX.
 
-Recent Assessments
+##Recent Assessments##
 
-A joint team of experts representing the regional government and the World Bank has performed an open data readiness assessment for the Government of Ulyanovsk Oblast in the Russian Federation. Download the full report here.
+A joint team of experts representing the regional government and the World Bank performed an Open Data readiness assessment for the Government of Ulyanovsk Oblast in the Russian Federation. Download the full report here.
 
 Officials from the World Bank and the Caribbean Open Institute have carried out an Open Data Readiness Assessment in Antigua and Barbuda. Overall the assessment found that Antigua and Barbuda is in a position to move forward quickly with an Open Data initiative. Read the full report here.
 
