@@ -11,19 +11,18 @@ There are two dimensions of data openness:
 1. The data must be **legally open,** which means they must be placed in the public domain or under liberal terms of use with minimal restrictions. They must also be publicly available and accessible on a public server, without password or firewall restrictions.To make Open Data easier to find, most organizations create and manage [open data catalogs](#LINK-examples-of-open-data-catalogs).
 
 2. The data must be **technically open,** which means that they must be published in electronic formats that are [machine-readable and preferably non-proprietary](http://opendatahandbook.org/en/appendices/file-formats.html),
-so that anyone can access and use the data using common, freely-available software tools.  
+so that anyone can access and use the data using common, freely available software tools.  
 
 ## Open Data Licenses ##
 
 Organizations and governments use Open Data licenses to clearly explain the conditions under which their data may be used. Examples include:
 
 * Standard, reusable licenses designed to provide consistent and broadly recognized terms of use; for instance, [Creative Commons](http://creativecommons.org), particularly
-[CC-By](http://creativecommons.org/licenses/by/4.0) and [CC0](http://creativecommons.org/publicdomain/zero/1.0/)
+[CC-By](http://creativecommons.org/licenses/by/4.0) and [CC0](http://creativecommons.org/publicdomain/zero/1.0/),
 as well as the [Open Database License](http://opendatacommons.org/licenses/odbl/). CC0 is essentially the same as placing data in the public domain.
 
 * Governments and international organizations that have developed their own licenses, such as the
-[UK Open Government License](http://www.nationalarchives.gov.uk/doc/open-government-licence/),
-the [The World Bank Terms of Use](http://data.worldbank.org/summary-terms-of-use), and the
+[UK Open Government License](http://www.nationalarchives.gov.uk/doc/open-government-licence/), [The World Bank Terms of Use](http://data.worldbank.org/summary-terms-of-use), and the
 [French Government License Ouverte](http://www.scribd.com/doc/69411439/French-PSI-Re-Use-Licence-Licence-Ouverte-Open-Licence-ENG).
 
 ## Further Reading ##
