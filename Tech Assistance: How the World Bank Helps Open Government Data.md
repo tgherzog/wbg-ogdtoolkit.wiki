@@ -1,6 +1,4 @@
-**How the World Bank Helps Open Government Data**
-
-Open government data are public data released in electronic formats that are findable, accessible and free for anyone to use. Although any type of government data can be opened, the most common are statistics, budgets, expenditures, performance and procurement, maps, property records, company registers, transportation, education, health and local public services. Personal privacy and security are considered, however, before any government data is opened.
+Open government data are public data released in electronic formats that are findable, accessible and free for anyone to use. Although any type of government data can be opened, the most common are statistics, budgets, expenditures, performance and procurement, maps, property records, company registers, transportation, education, health and local public services. Personal privacy and security are considered, however, before any government data are opened.
 
 Opening government data can provide numerous benefits to citizens and society, including transparency, improved public services, economic growth, efficiency and improved data quality. The World Bank is involved in the effort to make government data available and easier to use by providing technical assistance in the following areas:
 
