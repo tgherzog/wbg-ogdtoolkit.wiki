@@ -4,11 +4,11 @@ Open government data are public data released in electronic formats that are fin
 
 Opening government data can provide numerous benefits to citizens and society, including transparency, improved public services, economic growth, efficiency and improved data quality. The World Bank is involved in the effort to make government data available and easier to use by providing technical assistance in the following areas:
 
->*Engagement, outreach and training: Conducts information sessions for clients and country offices on open government data and how to make the case for opening them 
-•	Readiness assessments: Conducts short reviews with a country’s key government representatives and data users to assess its current capabilities and develop a plan for action
-•	Advice, technical assistance and financing: Supports our clients’ open agendas and offers advice and training on Open Data strategies, technology and policy best practices
-•	Platforms for innovation: Brings international experts and local talent together to collaborate, motivate and help each other learn new and valuable ways to use data
-•	Capabilities development for civil society: Organizes data journalism boot camps, [provides training to] [??? not sure how WB "simplifies" except through training] simplify the understanding of budget data and produces foreign aid maps to promote effective, responsible use of Open Data
+>Engagement, outreach and training: Conducts information sessions for clients and country offices on open government data and how to make the case for opening them 
+>Readiness assessments: Conducts short reviews with a country’s key government representatives and data users to assess its current capabilities and develop a plan for action
+>Advice, technical assistance and financing: Supports our clients’ open agendas and offers advice and training on Open Data strategies, technology and policy best practices
+>Platforms for innovation: Brings international experts and local talent together to collaborate, motivate and help each other learn new and valuable ways to use data
+>Capabilities development for civil society: Organizes data journalism boot camps, [provides training to] [??? not sure how WB "simplifies" except through training] simplify the understanding of budget data and produces foreign aid maps to promote effective, responsible use of Open Data
 
 A partial list of Open Data initiatives from the World Bank include:
 
