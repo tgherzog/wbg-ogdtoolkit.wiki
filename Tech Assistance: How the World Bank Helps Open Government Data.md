@@ -4,7 +4,7 @@ The World Bank provides technical assistance to client country governments in th
 
 + Readiness assessments: Conducts short reviews with a country's key government representatives and data users to assess its current capabilities and develop a plan for action. [Read more](#LINK-ODRA)
 
-+ Advice, technical assistance and financing: Supports our clients' open agendas and offers advice and training on Open Data strategies, technology and policy best practices
++ Advice, technical assistance and financing: Offers advice and training on Open Data strategies, technology and policy best practices to support client country's open agendas
 
 + Platforms for innovation: Brings international experts and local talent together to collaborate, motivate and help each other learn new and valuable ways to use data
 
