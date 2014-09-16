@@ -10,6 +10,8 @@ The World Bank provides technical assistance to client country governments in th
 
 + Capabilities development for civil society: Organizes data journalism boot camps, [provides training to] [??? not sure how WB "simplifies" except through training], provides training in the treatment and use of budget data, helps to produce foreign aid maps to promote effective, responsible use of Open Data
 
+----
+
 The World Bank also has several initiatives and programs that use Open Data to address specific challenges:
 
 **[Open Data for Resilience Initiative (OpenDRI)] (https://www.gfdrr.org/opendri).** The OpenDRI program is a dynamic and expanding partnership between governments, private companies, academic institutions and international organizations to reduce the impact of disasters by empowering decision-makers with information, knowledge and tools. It fosters a community of practitioners and provides direct technical assistance and capacity building on geo-spatial data management; community-based mapping and data capture; institutional support such as data gap analysis; and technical support for platform deployment.
