@@ -9,7 +9,9 @@
 
 ***
 
-*TBD-TIM-BACKGROUND*
+Open Data policies serve two purposes. For governments, ministries and other "supply side" organizations, Open Data policies provide guidance, instructions, requirements, and tools for implementing open data. Open Data policies may also spell out which types of data may *not* be considered open (and why), and how to safeguard sensitive information. Open Data policies may also establish governance of the Open Data initiative, describe inter-agency working groups, and provide points of contact.
+
+For citizens, civil society organizations, businesses, and other data "consumers," Open Data policies are intended to clearly define which data are (or will be) made public, how and where to acquire data, standards for providing data and metadata (which foster accountability), and how to engage with the government or producing agency. Furthermore, it's often helpful for consumers to have insight into a government's "internal" policies for managing the Open Data initiative in order to better understand the data ecosystem. Since governments are often important consumers of their own data, Open Data policies are often helpful to governments from the standpoint of both consumer and producer.
 
 ### Discussion and Guidance
 
