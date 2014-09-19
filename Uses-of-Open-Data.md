@@ -9,8 +9,11 @@
 
 ***
 
+Open Data must be put to use in order for it to have impact and value. Hence, making data usable is a vital component of a successful Open Data initiative. [Machine readability](#LINK-open-data-defined), [clear licensing](#LINK-open-data-defined), and [complete metadata](#LINK-supply-and-quality) are some of the most important aspects of producing data that citizens can understand and put to use.
 
-*TBD-TIM-BACKGROUND*
+One indicator of success is when developers are able to harness open data to produce new and valuable products and services, or integrate Open Data into existing products and services. In an ideal scenario, this leads to a "virtuous cycle" where new products increased [demand for Open Data](#LINK-demand-and-engagement), which catalyzes the release of more datasets, the development of new use cases, and so forth. A similarly patterned cycle can lead to improvements in data quality.
+
+The list below includes examples of applications built on Open Data, grouped by subject. Many were developed in pursuant to competitions, hackathons or other [demand-side activities](#LINK-demand-and-engagement) intended to promote use of Open Data for specific purposes.
 
 ### Environment
 
