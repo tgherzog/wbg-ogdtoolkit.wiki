@@ -9,9 +9,9 @@
 
 ***
 
-Open Data policies serve two groups of users: Governments and other "supply-side" organizations, and citizens and other data "consumers." Each group gains distinct benefits and assistance from Open Date policies. For governments, ministries and supply-side organizations, Open Data policies provide guidance, instructions, requirements and tools for implementing Open Data. Policies may also spell out which types of data may *not* be considered open and why, and how to safeguard sensitive information. Policies may also establish governance of the Open Data initiative, describe inter-agency working groups and provide points of contact.
+Open Data policies serve two groups of users: Governments and other "supply-side" organizations, and citizens and other data "consumers." Each group gains distinct benefits and assistance from Open Date policies. For governments, ministries and supply-side organizations, these policies provide guidance, instructions, requirements and tools for implementing Open Data. Policies may also spell out which types of data may *not* be considered open and why, and how to safeguard sensitive information. Policies may also establish governance of the Open Data initiative, describe inter-agency working groups and provide points of contact.
 
-For citizens, civil society organizations, businesses and data consumers, Open Data policies clearly define which data are (or will be) made public, how and where to acquire data, standards for providing data and metadata (which foster accountability) and how to engage with the government or producing agency. 
+For citizens, civil society organizations, businesses and data consumers, Open Data policies clearly define which data are (or will be) made public, how and where to acquire data, standards for providing data and metadata, which also foster accountability, and how to engage with the government or producing agency. 
 
 An additional benefit of Open Data policies is the insight they provide into a government's "internal" procedures for managing the Open Data initiative, which helps consumers better understand the data ecosystem. Since governments are often important consumers of their own data, Open Data policies are helpful to governments from the standpoint of both the consumer and producer.
 
