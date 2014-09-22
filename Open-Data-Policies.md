@@ -35,11 +35,14 @@ An additional benefit of Open Data policies is the insight they provide into a g
 
 *TBD Short summaries for each link*
 
-* [US Open Government Directive](http://www.whitehouse.gov/open/documents/open-government-directive)
+* [US Open Government Directive](http://www.whitehouse.gov/open/documents/open-government-directive) (2009)
 * [US Memorandum for the Heads of Executive Departments and
-  Agencies](http://project-open-data.github.io/policy-memo/)
-* [Open Data Policy --- Managing Information as an Asset](http://project-open-data.github.io/) (US)
-* [Open Government Strategy for the City of Boston](http://www.scribd.com/doc/43830342/Open-Government-Strategy-for-the-City-of-Boston)
+  Agencies](http://project-open-data.github.io/policy-memo/) and related [Executive Order](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-) (2013)
+* [US Open Data Policy: Managing Information as an Asset](http://project-open-data.github.io/)
+* [UK Letter to government departments on opening up data](https://www.gov.uk/government/news/letter-to-government-departments-on-opening-up-data) (2010)
+* [New Zealand Declaration on Open and Transparent Government](https://ict.govt.nz/guidance-and-resources/open-government/declaration-open-and-transparent-government/) (2011)
+* [Australia Declaration of Open Government](http://www.finance.gov.au/blog/2010/07/16/declaration-open-government/) (2010)
+* [G8 Open Data Charter](https://www.gov.uk/government/publications/open-data-charter) (2013)
 * [Moldovan Prime Minister's Open Data directive](http://egov.md/upload/OGD_Directive_eng.pdf)
+* [Open Government Strategy for the City of Boston](http://www.scribd.com/doc/43830342/Open-Government-Strategy-for-the-City-of-Boston)
 * [New York City Law on Publishing Open Data](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)
-* [Example Declarations of Open Data/Open Government](http://data.worldbank.org/sites/default/files/1/declarations.pdf) *TBD This document should be unpacked into separate links, some of which are already present here*
