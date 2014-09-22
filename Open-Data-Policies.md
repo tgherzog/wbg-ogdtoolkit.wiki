@@ -29,7 +29,7 @@ An additional benefit of Open Data policies is the insight they provide into a g
 * [OECD: Open Government Data - Towards Empirical Analysis of Open
   Government Data Initiatives](http://www.oecd-ilibrary.org/governance/open-government-data_5k46bj4f03s7-en)
 * [Sunlight Foundation: Guidelines for Open Data Policies](http://sunlightfoundation.com/policy/opendata/)
-* [Briefing on Open Data Declarations](http://data.worldbank.org/sites/default/files/1/briefing-on-open-data-declarations-generic.doc) *TBD: add source, date and location for this document.*
+* [Briefing on Open Data Declarations](docs/briefing-on-open-data-declarations-generic.doc) A "declaration" is intended to provide a clear signal of political intent on the part of a Government in relation to an Open Data Initiative. This briefing provides background and considerations for the formulation of Open Data declarations.
 
 ### Examples
 
