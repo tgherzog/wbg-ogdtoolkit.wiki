@@ -10,7 +10,7 @@ The World Bank provides technical assistance to client country governments in th
 
 + Platforms for innovation: Brings international experts and local talent together to collaborate, motivate and help each other learn new and valuable ways to use data
 
-+ Capabilities development for civil society: Organizes data journalism boot camps, [provides training to] [??? not sure how WB "simplifies" except through training], provides training in the treatment and use of budget data, helps to produce foreign aid maps to promote effective, responsible use of Open Data
++ Capabilities development for civil society: Organizes data journalism boot camps, provides training in the treatment and use of budget data, helps to produce foreign aid maps to promote effective, responsible use of Open Data
 
 ----
 
