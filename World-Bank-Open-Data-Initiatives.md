@@ -34,9 +34,14 @@ Summaries that Linda already drafted based on the existing Menu of Offerings are
 
 ### Open Aid Partnership
 
-(Johannes S. Kiess)
-
 >**[The Open Aid Partnership (OAP)](http://www.openaidmap.org).** OAP unites development partners (i.e., USAID, AFDB, UN-Habitat and the WBG, WBI hosting institution), governments (i.e., Bolivia, Canada, Czech Republic, Estonia, Finland, Kenya, Malawi, Nepal, Netherlands, Spain, Sweden, UK), civil organizations (i.e., Development Initiatives, InterAction, ONE, Publish What You Fund), foundations (i.e., The Foundation Center) and the private sector to improve aid transparency and effectiveness. The OAP collects and opens local development data to engage citizens and stakeholders in evidence-based conversations on development. 
+***
+
+
+The Open Aid Partnership (OAP) is a multi-stakeholder initiative housed in the World Bank Group’s Innovation Labs. The OAP brings together governments, development partners, civil society and media groups to collectively improve aid transparency and effectiveness. Key objectives of the OAP are to build the capacity of in-country partners to collect, curate and publish data on development resources in and open and accessible format, and to use the data to engage citizens and other stakeholders in evidence-based conversations on development. 
+
+You can find out more about this initiative by visiting http://openaidmap.org, or by contacting openaid@worldbank.org.
+
 
 ### TWICT Open Data
 
@@ -44,7 +49,14 @@ Summaries that Linda already drafted based on the existing Menu of Offerings are
 
 ### Global Agriculture and Food Security Program (GAFSP) Map
 
-(Johannes S. Kiess) 
+Open Data Mapping Platform
+
+Description: The GAFSP Coordination Unit approached the Innovation Labs in 2012, seeking support to enhance the existing webpage to improve communication with all stakeholders by offering easy-to-understand visual geographical content to showcase results and to support the Monitoring and Evaluation Plan. The team developed an interactive mapping platform with different features to be integrated into the existing program’s webpage. The platform showcases maps, photos, videos and relevant information to improve communication and to support the monitoring process. Additionally, it helps also to increase transparency, social responsibility, beneficiaries’ engagement and targeting of interventions. 
+Global maps present eligible countries, countries with active projects and amount of funding by country or region. Country maps pinpoint areas selected for interventions with the highest level of accuracy available and present layers with general indicators, such as poverty or malnutrition and project specific indicators, such as irrigated areas.  GAFSP Stories present geography based stories about the projects, their activities and their impact at the local level. Each story combines maps, photos, videos, interviews and relevant information to showcase progress and results and to support the M&E strategy of the GAFSP program. 
+
+Webpage link: http://www.gafspfund.org/gafspmapglobal
+
+Contact: Juan Guzman Hidalgo jguzmanhidalgo@worldbank.org
 
 ### Open Government Data Toolkit, Development Data Group
 
