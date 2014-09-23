@@ -34,13 +34,12 @@ Summaries that Linda already drafted based on the existing Menu of Offerings are
 
 ### Open Aid Partnership
 
->**[The Open Aid Partnership (OAP)](http://www.openaidmap.org).** OAP unites development partners (i.e., USAID, AFDB, UN-Habitat and the WBG, WBI hosting institution), governments (i.e., Bolivia, Canada, Czech Republic, Estonia, Finland, Kenya, Malawi, Nepal, Netherlands, Spain, Sweden, UK), civil organizations (i.e., Development Initiatives, InterAction, ONE, Publish What You Fund), foundations (i.e., The Foundation Center) and the private sector to improve aid transparency and effectiveness. The OAP collects and opens local development data to engage citizens and stakeholders in evidence-based conversations on development. 
-***
-
-
 The Open Aid Partnership (OAP) is a multi-stakeholder initiative housed in the World Bank Group’s Innovation Labs. The OAP brings together governments, development partners, civil society and media groups to collectively improve aid transparency and effectiveness. Key objectives of the OAP are to build the capacity of in-country partners to collect, curate and publish data on development resources in and open and accessible format, and to use the data to engage citizens and other stakeholders in evidence-based conversations on development. 
 
 You can find out more about this initiative by visiting http://openaidmap.org, or by contacting openaid@worldbank.org.
+
+OLD VERSION: [The Open Aid Partnership (OAP)](http://www.openaidmap.org).** OAP unites development partners (i.e., USAID, AFDB, UN-Habitat and the WBG, WBI hosting institution), governments (i.e., Bolivia, Canada, Czech Republic, Estonia, Finland, Kenya, Malawi, Nepal, Netherlands, Spain, Sweden, UK), civil organizations (i.e., Development Initiatives, InterAction, ONE, Publish What You Fund), foundations (i.e., The Foundation Center) and the private sector to improve aid transparency and effectiveness. The OAP collects and opens local development data to engage citizens and stakeholders in evidence-based conversations on development.
+
 
 
 ### TWICT Open Data
