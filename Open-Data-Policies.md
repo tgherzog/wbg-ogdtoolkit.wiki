@@ -20,7 +20,7 @@ An additional benefit of Open Data policies is the insight they provide into a g
 *TBD Short summaries for each link*
 
 * [8 Principles of Open Government Data](http://www.opengovdata.org/home/8principles) - Widely accepted by data users and producers as the definitive components of Open Data, these principles were first established by open government advocates in 2007. In short, the principles state that government data can be considered open if they are made available in a form that is complete; primary; timely; accessible; machine processable; non-discriminatory; non-propietary; and license free.
-* [UK Open Data White Paper: Unleashing the Potential](http://www.cabinetoffice.gov.uk/sites/default/files/resources/CM8353_acc.pdf)
+* [UK Open Data White Paper: Unleashing the Potential](http://www.cabinetoffice.gov.uk/sites/default/files/resources/CM8353_acc.pdf) Published in 2012, this paper presents a detailed approach for the UK's plan to unlock the potential of Open Data. The plan consists of three general steps: enhancing access to and strengthening data usability; building trust in public data; and providing smarter, more effective capabilities to use and share data. Potential outcomes of the plan include getting more data into the public domain, and ensuring that data are accurate, easy to use and obtain, and shared responsibly.  
 * [Australian Gov 2.0 Taskforce Report](http://www.finance.gov.au/publications/gov20taskforcereport/doc/Government20TaskforceReport.pdf)
 * [Open Government Guide](http://www.rcfp.org/open-government-guide)
 * [New Zealand's journey to Open Data](http://www.slideshare.net/enotsluap/i2012-paul-stone-slides-not-seen)
