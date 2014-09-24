@@ -30,7 +30,7 @@ Summaries that Linda already drafted based on the existing Menu of Offerings are
 
 ### ICT in Investment Climate Reform
 
-(John R. Wille) 
+(Not an Open Data project per correspondence with John R. Wille)  Needs removing from the list.
 
 ### Open Aid Partnership
 
