@@ -22,6 +22,6 @@ Unofficial translations of the ODRA methodology can be found here:
 * French: [PDF](docs/odra/odra_v1-fr.pdf) \| [Word](docs/odra/odra_v1-en.docx)
 * Russian: [PDF](docs/odra/odra_v2-ru.pdf) \| [Word](docs/odra/odra_v2-ru.docx)
 
-You can [watch a briefing](mms://wbmswebcast1.worldbank.org/DEC/2013-03-01/OD_RA_Briefing.wmv) (requires [Windows Media Player](http://windows.microsoft.com/en-us/windows/windows-media-player)) delivered on March 1, 2013 by Andrew Stott and Jeff Kaplan, the primary authors of the methodology. The presentation is [available here](docs/odra/2013-03-01_0900_open_data-odra_briefing.pdf).
+You can [watch a briefing](mms://wbmswebcast1.worldbank.org/DEC/2013-03-01/OD_RA_Briefing.wmv) (requires [Windows Media Player](http://windows.microsoft.com/en-us/windows/windows-media-player)) delivered on March 1, 2013 by Andrew Stott and Jeff Kaplan, the primary authors of the ODRA methodology. Their [presentation is available here](docs/odra/2013-03-01_0900_open_data-odra_briefing.pdf).
 
 **[Request the World Bank to perform a readiness assessment](mailto:opengovdata@worldbank.org)**
