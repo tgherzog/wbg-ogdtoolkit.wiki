@@ -9,9 +9,9 @@ A supporting document on the ODRA tool can be downloaded as a [PDF file] (docs/o
 
 ###Recent Assessments###
 
-A joint team of experts representing the regional government and the World Bank performed an Open Data readiness assessment for the Government of Ulyanovsk Oblast in the Russian Federation. Download the [full report here](docs/odra/odra_ulyanovsk_web_final.doc).
+A joint team of experts representing the regional government and the World Bank performed an ODRA for the Government of Ulyanovsk Oblast in the Russian Federation. Download the [full report here](docs/odra/odra_ulyanovsk_web_final.doc).
 
-When officials from the World Bank and the Caribbean Open Institute carried out an [Open Data Readiness Assessment in Antigua and Barbuda] (http://www.ab.gov.ag/article_details.php?id=4223&category=38), they found that Antigua and Barbuda is in a position to move forward quickly with an Open Data initiative. Read the full report [here] (http://www.ab.gov.ag/article_details.php?id=4222&category=114).
+When officials from the World Bank and the Caribbean Open Institute carried out an [ODRA in Antigua and Barbuda] (http://www.ab.gov.ag/article_details.php?id=4223&category=38), they found that Antigua and Barbuda is in a position to move forward quickly with an Open Data initiative. Read the full report [here] (http://www.ab.gov.ag/article_details.php?id=4222&category=114).
 
 The most recent ODRA was carried out in Peru. The Spanish version of the report can be accessed [here](docs/odra/odra-peru-final.pdf).
 
