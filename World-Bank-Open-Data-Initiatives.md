@@ -24,7 +24,7 @@ Summaries that Linda already drafted based on the existing Menu of Offerings are
 
 ### Community of Practice on Fiscal Transparency and Accountability
 
-(Sally M. Torbert)
+Sally M. Torbert <storbert@worldbank.org>, Nicola Smithers <nsmithers@worldbank.org>, Saw Young Min <smin@worldbank.org>, Keith W. McLean <kmclean@worldbank.org>
 
 The Fiscal Transparency, Participation and Accountability Community of Practice (CoP) is an active group of practitioners established in 2013 to create a sustainable space that connects staff across the World Bank Group and outside practitioners engaged in the various dimensions of fiscal transparency, public participation and accountability. This community of practitioners is a resource where people will be able to find, generate, and exchange ideas and lessons learned from practices. This CoP aims to bring in both the supply and demand-side engagements when thinking about fiscal transparency, to be a key resource on knowledge and resources for operational staff, promote visibility on this topic and for structuring a coherent Bank engagement in global engagements and initiatives such as Global Initiative for Fiscal Transparency (GIFT), IMF and others.
 
