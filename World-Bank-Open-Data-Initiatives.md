@@ -4,9 +4,16 @@ For reference here is the [original menu of services](https://www.dropbox.com/s/
 
 Summaries that Linda already drafted based on the existing Menu of Offerings are included in blockquotes as placeholders (for review or replacement).
 
-### Open Data for Resilience Initiative
+### Open Data for Resilience Initiative (OpenDRI)
 
-(OpenDRI)(Bishwa Raj Pandey, Francis Nkoka) 
+(Vivien Deparday, Simone Balog) 
+
+Started in 2011 by GFDRR, OpenDRI applies the concepts of the global open data movement to the challenges of reducing vulnerability to natural hazards and the impacts of climate change. The OpenDRI Team supports World Bank Regional Disaster Risk Management Teams to build capacity and long-term ownership of open data projects with client countries and partners that are tailored to meet specific needs and goals of stakeholders.  
+
+OpenDRI’s suite of complementary programs:
+· Data sharing: To address issues of data sharing throughout governments, OpenDRI engages in dialogue with governments on the value of open data through working groups and provides technical solutions and assistance through GeoNode a free and open source data sharing platform. 
+·  Community mapping: To engage communities in the creation of accurate and timely data about rapidly evolving urban and rural environments, OpenDRI works with governments and local communities to utilize simple, collaborative, crowdsourcing mapping tools such as OpenStreetMap.
+· Risk communication: To communicate risk more effectively to decision-makers in planning, preparedness and responses activities, OpenDRI works with governments and partners to develop InaSAFE software that provides insights into the likely effects of future disaster events by combining data from scientists, local governments and communities​
 
 >**[Open Data for Resilience Initiative (OpenDRI)] (https://www.gfdrr.org/opendri).** The OpenDRI program is a dynamic and expanding partnership between governments, private companies, academic institutions and international organizations to reduce the impact of disasters by empowering decision-makers with information, knowledge and tools. It fosters a community of practitioners and provides direct technical assistance and capacity building on geo-spatial data management; community-based mapping and data capture; institutional support such as data gap analysis; and technical support for platform deployment.
 
