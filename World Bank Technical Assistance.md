@@ -19,6 +19,8 @@ The World Bank also has several initiatives and programs that use Open Data to a
 **[Open Data for Resilience Initiative (OpenDRI)] (https://www.gfdrr.org/opendri).** The OpenDRI program is a dynamic and expanding partnership between governments, private companies, academic institutions and international organizations to reduce the impact of disasters by empowering decision-makers with information, knowledge and tools. It fosters a community of practitioners and provides direct technical assistance and capacity building on geo-spatial data management; community-based mapping and data capture; institutional support such as data gap analysis; and technical support for platform deployment.
 
 **World Bank Group Finances (WBGF).** WBGF provides assistance in three areas: understanding data; understanding big data; and business analytics and building communities around data. Its services include mobile strategy consulting to help clients identify immediate opportunities to connect with key users via point-to-mobile apps; Open Data-driven point-to-ARTF communications with key stakeholders; and data demand, which identifies high-value datasets and measures a constituent's areas of interest. 
+Open Data has economic benefits
+work through other Bank groups so shouldn't call directly
 The WBGF program uses open financial data as a tool to help create jobs and promote the development of new businesses, expand the use of data analytics to understand and address complex development challenges, facilitate the use of data to incfrease operational engagement.
 Running pilots across WBG to answer questions such as can data help predict corruption
 Helping team use Open Data to deliver more powerful results through better reporting, monitoring, and results tracking
