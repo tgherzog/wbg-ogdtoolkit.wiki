@@ -18,18 +18,14 @@ The World Bank also has several initiatives and programs that use Open Data to a
 
 **[Open Data for Resilience Initiative (OpenDRI)] (https://www.gfdrr.org/opendri).** The OpenDRI program is a dynamic and expanding partnership between governments, private companies, academic institutions and international organizations to reduce the impact of disasters by empowering decision-makers with information, knowledge and tools. It fosters a community of practitioners and provides direct technical assistance and capacity building on geo-spatial data management; community-based mapping and data capture; institutional support such as data gap analysis; and technical support for platform deployment.
 
-**World Bank Group Finances (WBGF).** The WBGF program provides services in three key areas: Data release and user engagement – policy, logistics, demand analysis, and implementation guidance to release data and promote its use through community/stakeholder engagement; data for economic growth with focus on private sector – tools to engage the private sector and promote economic growth and social impact through data driven businesses; data for service delivery – helping agencies use data to deliver services more effectively and efficiently.
-
-
+**World Bank Group Finances (WBGF).** The WBGF program provides services in three key areas: Opening data and engaging users, communities and stakeholders to promote its use, include guidance in policy, logistics, demand analysis, and implementation; providing tools to engage the private business sector and promote economic growth and social impact through data-driven businesses; and helping agencies use data to deliver services more effectively and efficiently.
 WBGF provides assistance in three areas: understanding data; understanding big data; and business analytics and building communities around data. Its services include mobile strategy consulting to help clients identify immediate opportunities to connect with key users via point-to-mobile apps; Open Data-driven point-to-ARTF communications with key stakeholders; and data demand, which identifies high-value datasets and measures a constituent's areas of interest. 
 Open Data has economic benefits
 work through other Bank groups so shouldn't call directly
-The WBGF program uses open financial data as a tool to help create jobs and promote the development of new businesses, expand the use of data analytics to understand and address complex development challenges, facilitate the use of data to incfrease operational engagement.
-Running pilots across WBG to answer questions such as can data help predict corruption
-Helping team use Open Data to deliver more powerful results through better reporting, monitoring, and results tracking
-WBG mobile app - Guardian - one of the five most notable digital development apps in the world
+The WBGF program uses open financial data as a tool to help create jobs and promote the development of new businesses, expand the use of data analytics to understand and address complex development challenges, facilitate the use of data to increase operational engagement.
+Helping team use Open Data to deliver more powerful results through better reporting, monitoring and results tracking
+WBGF mobile app - Guardian - one of the five most notable digital development apps in the world
 (For more information, plaldas@worldbank.org, https://finances.worldbank.org.)
- 
 
 **Open Transport.** The next generation of tools for managing and planning transport systems in resource-constrained environments, Open Transport addresses three principles: Open Data standards; open source software; and the benefits of releasing some public transit service data [to achieve economies of scale to support the generation of third-party applications] [??? phrase doesn't make sense - original text reads: "Open Data (benefits to releasing some data: e.g. public transit service information, to achieve economies of scale in generation of third-party applications to support)] . It provides three critical services for evidence-based transport planning and management: Data collection; data storage, management and sharing; and data analysis and visualization.
 
