@@ -9,12 +9,41 @@
 
 ***
 
-When data is made accessible and reusable, it allows governments, institutions, academics and citizens to interact with each other. But the benefits of Open Data are much greater than collaboration; improved information access has the potential to change the way governments work; accelerate economic growth, job creation and entrepreneurship; improve public services; and ensure accountability in government and leadership.  
- 
-Examples of the benefits of Open Data include:
- 
-* **A better-informed public and greater government accountability.** Open Data allows more effective public oversight of governments and reduces corruption by enabling greater transparency. Because Open Data makes it easier to monitor government activities, such as tracking where taxes are spent and the impacts of those expenditures, it also encourages greater citizen participation in government affairs and support of democratic societies. In one country, for example, a release of data revealed the high absence rates and inadequate training of health workers, sparking citizen protests and forcing public service providers to improve the delivery and, ultimately, the quality of their services. 
+Data has significant potential to provide benefits, and has even been [referred to as the new oil](http://www.forbes.com/sites/perryrotella/2012/04/02/is-data-the-new-oil/). When government data is made accessible and reusable, it enables individuals, organizations, and even governments themselves to innovate and collaborate in new ways.
 
-* **Enhanced target marketing and improved operational efficiency.** Open Data provides companies, nonprofits and households with access to reliable information to help them weigh alternatives and project accurate outcomes of their decision-making processes. Because data-driven decisions are based on factual information and analysis, outcomes are measurable and quantifiable. Businesses can track which actions are likely to lead to economic and job growth, and can recognize the options that are more likely to be worthwhile investments. Open statistical and survey data provide information that may help businesses target consumer preferences, companies develop new products, or improve the energy efficiency of a family’s home. 
+Broadly speaking, the benefits of Open Data include:
 
-* **Enhanced national and commercial productivity, efficiency and innovation.** As more data becomes publicly available and the number of data users increases, information can be accessed, shared and analyzed more broadly and quickly. Because Open Data is interoperable, several systems, governments, organizations and individuals can work together, build on datasets, collaborate on solutions, create innovative business opportunities and share best practices that raise productivity. This reduces costly data collection processes and increases the data’s return on investment (ROI) by allowing users to use and share the same data more than once. Users can directly access information, which reduces staff workload. Increased government efficiency can also increase economic effectiveness by improving its ability to use fewer resources while providing more goods and services.
+*These are based on the bullets from the [OGD brochure](https://www.dropbox.com/s/efecxvjopc0p0u4/ogd-brochure.pdf?dl=0).*
+
+* **Transparency.** Open Data supports public oversight of governments and helps to reduce corruption by enabling greater transparency. For instance, Open Data makes it easier to monitor government activities, such as tracking public budget expenditures and impacts. It also encourages greater citizen participation in government affairs and support of democratic societies, for instance, by providing information about voting procedures, locations, and ballot issues.
+* **Public Service Improvement.** Open Data gives citizens the raw materials to engage their governments and contribute to making public services better. For instance, citizens can use open data to contribute to public planning, or provide feedback to government ministries on service quality.
+* **Innovation.** Public data, and their re-use, are key resources for social innovation and economic growth. Open Data provides an avenue for governments to collaborate with citizens in designing more responsive public services. Businesses and entrepreneurs are using Open Data to better understand potential markets and build new data-driven products and services.
+* **Efficiency.** Open Data makes it easier for government ministries to discover and access their own data or data from other ministries, which reduces acquisition costs, redundancy, and overhead. Open Data can also empower citizens with the ability to alert governments to the existences of gaps in public datasets and provide more accurate information.
+
+## Key Research Reports and Projects ##
+
+* [Open data: Unlocking innovation and performance with liquid information](http://www.mckinsey.com/insights/business_technology/open_data_unlocking_innovation_and_performance_with_liquid_information?cid=other-eml-alt-mgi-mck-oth-2910/) (McKinsey Global Institute). This seminal report estimates that Open Data can help unlock $3-5 in economic value annually across seven sectors in the United States alone.
+* [Exploring the emerging impacts of open data in developing countries](http://opendataresearch.org/emergingimpacts). This is a multi-country, multi-year study led by the World Wide Web Foundation to understand how open data is being put to use in different countries and contexts across the developing world.
+
+## Other Research and Resources ##
+
+* [The Economic Impact of Open Data](http://wiki.linkedgov.org/index.php/The_economic_impact_of_open_data) - BROKEN
+* [Open Data and Economic Growth](http://blog.opengovpartnership.org/2012/07/open-data-economic-growth/) - BROKEN
+* [Costs and Benefits of Data Provision](http://ands.org.au/resource/cost-benefit.html)
+* [The Benefits of Open Data -- Evidence from Economic Research](http://openeconomics.net/2012/10/03/the-benefits-of-open-data-evidence-from-economic-research/)
+* [OKF Live Document on Evidence & Anecdotes for Open Gov Data](https://docs.google.com/presentation/d/1_uF9HSJnrS9eFgHi4gMYg1UZ_-8lfGpeutfSBd2ppKs/edit?pli=1#slide=id.p)
+* [A National Information Framework for Public Sector Information and
+  Open Data](http://www.nationalarchives.gov.uk/documents/nif-and-open-data.pdf)
+* [Shakespeare Review: An Independent Review of Public Sector
+  Information](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/198752/13-744-shakespeare-review-of-public-sector-information.pdf)
+* [Market Assessment of Public Sector Information by Deloitte](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/198905/bis-13-743-market-assessment-of-public-sector-information.pdf)
+* [Open Government Promo Video by OGP](http://vimeo.com/29259763)
+* [La Innovación en Servicios en España](http://www.rooter.es/userfiles/Rooter_innovacion_en_servicios.pdf)
+* [Reutilización de información pública y privada
+  en España](http://rooter.es/documents/PAPER_REUTILIZACION_INFORMACION_PUBLICA_PRIVADA_OPENDATA.pdf)
+* [The value of Danish address data: Social benefits from the 2002
+  agreement on procuring address data etc. free of charge](http://data.worldbank.org/sites/default/files/1/value-assessment-danish-address-data-uk-2010-07-07b.pdf) ([Presentation](http://data.worldbank.org/sites/default/files/1/denmark-address-epsiplatform2012-mortenlindmbbl-dkepsi2012effectofloweringpsichargesv02a1-120330052641-phpapp01.pptx))
+* [Sunlight Foundation: Why Open Data?](http://sunlightfoundation.com/blog/tag/why-open-data/)
+* [Statistics and Open Data: Harvesting unused knowledge, empowering citizens and improving public services](http://www.publications.parliament.uk/pa/cm201314/cmselect/cmpubadm/564/564.pdf)
+* [Open Financial Data](http://issuu.com/world.bank.publications/docs/open_financial_data): this report from the World Bank looks at the potential for using open financial data to increase citizen engagement in the delivery of public goods and services.
+* [Open Data as a tool to fight corruption](http://ofti.org/open-data-as-a-tool-to-fight-corruption/)
