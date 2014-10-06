@@ -94,7 +94,12 @@ Contact: Juan Guzman Hidalgo jguzmanhidalgo@worldbank.org
 
 ### Extractive Industries Transparency Initiative (EITI)
 
-(Michael Jarvis) 
+(Michael Jarvis)
+
+Extractive Industries Data
+With a growing flood of data on the sector from the Extractive Industries Transparency Initiative (EITI) and complementary sources globally, the World Bank is one of the few institutions positioned to help harness that flow to better translate disclosure into greater effectiveness and accountability around exploitation of resources. Activities seek to address the quality and supply of data across relevant ministries (for example, exploring how to better integrate into public financial management information systems), as well as the demand side use working with oversight bodies and civil society (capacity building, hackathons, visualizations, creating feedback loops on issues raised by data). This links to an agenda of data standardization and inter-operability. Support to EITI member countries is a priority. As interest and demand for support grows, collectively the work should help address information asymmetries, including across different parts of government, between contracting parties and civil society/communities, and between private sector and government counterparts.
+ 
+Contacts: Marijn Verhoeven (mverhoeven@worldbank.org)  and Michael Jarvis (mjarvis@worldbank.org) of the Governance Global Practice and Andrew Schloeffel (aschloeffel@worldbank.org) of the Energy & Extractive Industries Global Practice
 
 ### Incubating Innovation for Rural Electrification Initiative
 
