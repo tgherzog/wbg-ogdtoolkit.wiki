@@ -5,22 +5,27 @@
 ****
 The World Bank's Open Government Data Working Group developed an Open Data Readiness Assessment (ODRA) methodological tool that can be used to conduct an action-oriented assessment of the readiness of a government or individual agency to evaluate, design and implement an Open Data initiative. As part of the Open Government Data Toolkit, this tool is freely available for others to adapt and use.
 
-A supporting document on the ODRA tool can be downloaded as a [PDF file] (docs/odra/odra_v2-en.pdf) or a [Word document](docs/odra/odra_v2-en.doc). You may also [contribute comments online](http://personal.crocodoc.com/7yQvCzX).
+The ODRA tool can be downloaded using the links below. You may also [contribute comments online](http://personal.crocodoc.com/7yQvCzX).
 
-###Recent Assessments###
+## Download the ODRA ##
 
-A joint team of experts representing the regional government and the World Bank performed an ODRA for the Government of Ulyanovsk Oblast in the Russian Federation. Download the [full report here](docs/odra/odra_ulyanovsk_web_final.doc).
+**English:** [PDF](docs/odra/odra_v2-en.pdf) \| [MS Word](docs/odra/odra_v2-en.doc)
 
-When officials from the World Bank and the Caribbean Open Institute carried out an [ODRA in Antigua and Barbuda] (http://www.ab.gov.ag/article_details.php?id=4223&category=38), they found that Antigua and Barbuda is in a position to move forward quickly with an Open Data initiative. Read the full report [here] (http://www.ab.gov.ag/article_details.php?id=4222&category=114).
+**French:** [PDF](docs/odra/odra_v1-fr.pdf) \| [MS Word](docs/odra/odra_v1-en.docx) (unofficial translations)
 
-The most recent ODRA was carried out in Peru. The Spanish version of the report can be accessed [here](docs/odra/odra-peru-final.pdf).
+**Russian:** [PDF](docs/odra/odra_v2-ru.pdf) \| [MS Word](docs/odra/odra_v2-ru.docx) (unofficial translations)
 
-###Other Resources###
 
-Unofficial translations of the ODRA methodology can be found here:
+## Available Assessments ##
 
-* French: [PDF](docs/odra/odra_v1-fr.pdf) \| [Word](docs/odra/odra_v1-en.docx)
-* Russian: [PDF](docs/odra/odra_v2-ru.pdf) \| [Word](docs/odra/odra_v2-ru.docx)
+**Ulyanovsk, Russian Federation** (January, 2013): [Full Report](docs/odra/odra_ulyanovsk_web_final.doc)
+
+**Antigua & Barbuda** (June, 2013): [Full Report](http://www.ab.gov.ag/article_details.php?id=4222&category=114) \| [Press Release](http://www.ab.gov.ag/article_details.php?id=4223&category=38)
+
+**Peru** (June/July, 2013): [Full Report](docs/odra/odra-peru-final.pdf) - Spanish only
+
+
+## Other Resources ##
 
 You can [watch a briefing](mms://wbmswebcast1.worldbank.org/DEC/2013-03-01/OD_RA_Briefing.wmv) (requires [Windows Media Player](http://windows.microsoft.com/en-us/windows/windows-media-player)) delivered on March 1, 2013 by Andrew Stott and Jeff Kaplan, the primary authors of the ODRA methodology. Their [presentation is available here](docs/odra/2013-03-01_0900_open_data-odra_briefing.pdf).
 
