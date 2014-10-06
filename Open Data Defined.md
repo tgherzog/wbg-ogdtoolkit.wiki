@@ -28,3 +28,4 @@ as well as the [Open Database License](http://opendatacommons.org/licenses/odbl/
 ## Further Reading ##
 
 * [Licensing Open Data: A Practical Guide](http://discovery.ac.uk/files/pdf/Licensing_Open_Data_A_Practical_Guide.pdf)
+* [A Primer on Machine Readability for Online Documents and Data](https://www.data.gov/developers/blog/primer-machine-readability-online-documents-and-data)
