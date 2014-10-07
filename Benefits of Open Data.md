@@ -9,16 +9,16 @@
 
 ***
 
-Data has significant potential to provide benefits, and has even been [referred to as the new oil](http://www.forbes.com/sites/perryrotella/2012/04/02/is-data-the-new-oil/). When government data is made accessible and reusable, it enables individuals, organizations, and even governments themselves to innovate and collaborate in new ways.
+When government data is made accessible and reusable, it enables individuals, organizations, and even governments themselves to innovate and collaborate in new ways. But the potential value of data exceeds its current use. In fact, the value of data has been [compared to crude oil](http://www.forbes.com/sites/perryrotella/2012/04/02/is-data-the-new-oil/). Like oil, data is a resource that can provide significant benefits, although much of its value is contingent on analysis that continues to provide insights into new ways it can be used to benefits society.
 
 Broadly speaking, the benefits of Open Data include:
 
 *These are based on the bullets from the [OGD brochure](https://www.dropbox.com/s/efecxvjopc0p0u4/ogd-brochure.pdf?dl=0).*
 
-* **Transparency.** Open Data supports public oversight of governments and helps to reduce corruption by enabling greater transparency. For instance, Open Data makes it easier to monitor government activities, such as tracking public budget expenditures and impacts. It also encourages greater citizen participation in government affairs and support of democratic societies, for instance, by providing information about voting procedures, locations, and ballot issues.
-* **Public Service Improvement.** Open Data gives citizens the raw materials to engage their governments and contribute to making public services better. For instance, citizens can use open data to contribute to public planning, or provide feedback to government ministries on service quality.
-* **Innovation.** Public data, and their re-use, are key resources for social innovation and economic growth. Open Data provides ways for governments to collaborate with citizens improve public services by giving them access to data about those services. Businesses and entrepreneurs are using Open Data to better understand potential markets and build new data-driven products.
-* **Efficiency.** Open Data makes it easier for government ministries to discover and access their own data or data from other ministries, which reduces acquisition costs, redundancy, and overhead. Open Data can also empower citizens with the ability to alert governments to the existences of gaps in public datasets and provide more accurate information.
+* **Transparency.** Open Data supports public oversight of governments and helps reduce corruption by enabling greater transparency. For instance, Open Data makes it easier to monitor government activities, such as tracking public budget expenditures and impacts. It also encourages greater citizen participation in government affairs and supports democratic societies by providing information about voting procedures, locations and ballot issues.
+* **Public Service Improvement.** Open Data gives citizens the raw materials they need to engage their governments and contribute to improving public services. For instance, citizens can use Open Data to contribute to public planning, or provide feedback to government ministries on service quality.
+* **Innovation.** Public data, and their re-use, are key resources for social innovation and economic growth. Open Data provides ways for governments to collaborate with citizens and improve public services by giving them access to data about those services. Businesses and entrepreneurs are using Open Data to better understand potential markets and build new data-driven products.
+* **Efficiency.** Open Data makes it easier for government ministries to discover and access their own data or data from other ministries, which reduces acquisition costs, redundancy and overhead. Open Data can also empower citizens with the ability to alert governments to gaps in public datasets and to provide more accurate information.
 
 ## Key Research Reports and Projects ##
 
