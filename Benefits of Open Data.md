@@ -22,8 +22,8 @@ Broadly speaking, the benefits of Open Data include:
 
 ## Key Research Reports and Projects ##
 
-* [Open data: Unlocking innovation and performance with liquid information](http://www.mckinsey.com/insights/business_technology/open_data_unlocking_innovation_and_performance_with_liquid_information?cid=other-eml-alt-mgi-mck-oth-2910/) (McKinsey Global Institute). This seminal report estimates that Open Data can help unlock $3-5 in economic value annually across seven sectors in the United States alone.
-* [Exploring the emerging impacts of open data in developing countries](http://opendataresearch.org/emergingimpacts). This is a multi-country, multi-year study led by the World Wide Web Foundation to understand how open data is being put to use in different countries and contexts across the developing world.
+* [Open data: Unlocking innovation and performance with liquid information](http://www.mckinsey.com/insights/business_technology/open_data_unlocking_innovation_and_performance_with_liquid_information?cid=other-eml-alt-mgi-mck-oth-2910/) (McKinsey Global Institute). This seminal report estimates that Open Data can help unlock $3-5 trillion in economic value annually across seven sectors in the United States alone.
+* [Exploring the emerging impacts of open data in developing countries](http://opendataresearch.org/emergingimpacts). This is a multi-country, multi-year study led by the World Wide Web Foundation to understand how Open Data is being put to use in different countries and contexts across the developing world.
 
 ## Other Research and Resources ##
 
