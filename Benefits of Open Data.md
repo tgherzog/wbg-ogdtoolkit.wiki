@@ -30,7 +30,7 @@ Broadly speaking, the benefits of Open Data include:
 * [The Economic Impact of Open Data](http://wiki.linkedgov.org/index.php/The_economic_impact_of_open_data) - BROKEN
 * [Open Data and Economic Growth](http://blog.opengovpartnership.org/2012/07/open-data-economic-growth/) - BROKEN
 * [Costs and Benefits of Data Provision](http://ands.org.au/resource/cost-benefit.html)
-* [The Benefits of Open Data -- Evidence from Economic Research](http://openeconomics.net/2012/10/03/the-benefits-of-open-data-evidence-from-economic-research/)
+* [The Benefits of Open Data -- Evidence from Economic Research](http://openeconomics.net/2012/10/03/the-benefits-of-open-data-evidence-from-economic-research/) (Australian National Data Service) - A 2011 study by the Centre for Strategic Economic Studies at Victoria University of the costs and benefits to public sector organizations that make their data freely available. The study focused on both the separate and collective costs and benefits to the organization and the users as well as the wider benefits to the economy.
 * [OKF Live Document on Evidence & Anecdotes for Open Gov Data](https://docs.google.com/presentation/d/1_uF9HSJnrS9eFgHi4gMYg1UZ_-8lfGpeutfSBd2ppKs/edit?pli=1#slide=id.p)
 * [A National Information Framework for Public Sector Information and
   Open Data](http://www.nationalarchives.gov.uk/documents/nif-and-open-data.pdf)
