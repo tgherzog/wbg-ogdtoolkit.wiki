@@ -9,7 +9,7 @@
 
 ***
 
-When government data are made accessible and reusable, they enable individuals, organizations and even governments themselves to innovate and collaborate in new ways. But the potential benefits of data exceed their current use; in fact, the value of data has been [compared to that of crude oil](http://www.forbes.com/sites/perryrotella/2012/04/02/is-data-the-new-oil/). Like crude oil, data are a resource, and the analysis of data continues to discover into new ways that they can provide significant benefits to citizens and society.
+When government data are made accessible and reusable, they enable individuals, organizations and even governments themselves to innovate and collaborate in new ways. But the potential benefits of data exceed their current use; in fact, the value of data has been [compared to that of crude oil](http://www.forbes.com/sites/perryrotella/2012/04/02/is-data-the-new-oil/). Like crude oil, data are vital resources, and the analysis of data continues to discover into new ways that they can provide significant benefits to citizens and society.
 
 Broadly speaking, the benefits of Open Data include:
 
