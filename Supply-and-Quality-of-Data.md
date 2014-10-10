@@ -10,3 +10,4 @@
   * *Machine readability* could be considered a dimension of quality, but we discuss this in depth in the "Definition of Open Data" section.
 * What best practices are there to ensure quality?
 * What control processes are there to ensure quality? (administration, anonymization)
+  * Feedback mechanisms from end user on data usability?
