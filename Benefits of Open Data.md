@@ -9,11 +9,10 @@
 
 ***
 
-When government data are made accessible and reusable, they enable individuals, organizations and even governments themselves to innovate and collaborate in new ways. But the potential benefits of data exceed their current use; in fact, the value of data has been [compared to that of crude oil](http://www.forbes.com/sites/perryrotella/2012/04/02/is-data-the-new-oil/). Like crude oil, data are vital resources, and the analysis of data continues to discover into new ways that they can provide significant benefits to citizens and society.
+Data has significant potential to provide benefits. In fact, data has been [referred to as the new oil](http://www.forbes.com/sites/perryrotella/2012/04/02/is-data-the-new-oil), because while both data and oil have intrinsic value, they both must be "refined" or otherwise transformed to realize their full potential. When government data are made accessible and reusable, they enable individuals, organizations, and even governments themselves to innovate and collaborate in new ways.
 
 Broadly speaking, the benefits of Open Data include:
 
-*These are based on the bullets from the [OGD brochure](https://www.dropbox.com/s/efecxvjopc0p0u4/ogd-brochure.pdf?dl=0).*
 
 * **Transparency.** Open Data supports public oversight of governments and helps reduce corruption by enabling greater transparency. For instance, Open Data makes it easier to monitor government activities, such as tracking public budget expenditures and impacts. It also encourages greater citizen participation in government affairs and supports democratic societies by providing information about voting procedures, locations and ballot issues.
 * **Public Service Improvement.** Open Data gives citizens the raw materials they need to engage their governments and contribute to the improvement of public services. For instance, citizens can use Open Data to contribute to public planning, or provide feedback to government ministries on service quality.
@@ -27,7 +26,6 @@ Broadly speaking, the benefits of Open Data include:
 
 ## Other Research and Resources ##
 
-* [The Economic Impact of Open Data](http://wiki.linkedgov.org/index.php/The_economic_impact_of_open_data) - BROKEN
 * [Open Data and Economic Growth](http://www.opengovpartnership.org/blog/blog-editor/2012/07/20/open-data-and-economic-growth-which-link-if-any) (Open Government Partnership) - This blog discusses how Open Data can be a robust driver of economic growth, and cites three main channels along which such growth can occur: Business innovation, business creation and business efficiency.  
 * [Costs and Benefits of Data Provision](http://ands.org.au/resource/cost-benefit.html) (Australian National Data Service) - This 2011 study examines the costs and benefits to public sector organizations that make their data freely available. The study, by the Centre for Strategic Economic Studies at Victoria University, focuses on separate and collective costs and benefits to the organizations and users as well as the wider benefits to the economy.
 * [The Benefits of Open Data -- Evidence from Economic Research](http://openeconomics.net/2012/10/03/the-benefits-of-open-data-evidence-from-economic-research/) (Open Economics Working Group, OKF) - This group advocates for economics to be built on transparent foundations and for economic data and analysis to be made available to all of society, not just economists. It interprets economic research on Open Data and identifies best practices and legal, regulatory and technical standards for open economic data. Its blog features positive effects that opening data has had in economics and shows how economists can mainstream the openness concept. 
