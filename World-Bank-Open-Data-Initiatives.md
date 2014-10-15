@@ -101,6 +101,8 @@ With a growing flood of data on the sector from the Extractive Industries Transp
  
 Contacts: Marijn Verhoeven (mverhoeven@worldbank.org)  and Michael Jarvis (mjarvis@worldbank.org) of the Governance Global Practice and Andrew Schloeffel (aschloeffel@worldbank.org) of the Energy & Extractive Industries Global Practice
 
+Website: <https://eiti.org>
+
 ### Incubating Innovation for Rural Electrification Initiative
 
 (Anders Pedersen) 
