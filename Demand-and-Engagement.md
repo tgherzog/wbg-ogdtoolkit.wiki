@@ -19,9 +19,6 @@ To help developing countries address the demand side of Open Data, the World Ban
 
 ## Stage 1: Early Engagement
 
-**Catalyzing Supply/Demand Side Actors to Support Opened Data; Surfacing
-Data**
-
 During the early stage, engagement strategies typically focus on identifying early stakeholders on both the demand and supply sides, and encouraging those stakeholders to take the first critical steps towards an Open Data initiative. On the supply side, engagement might mean identifying data managers in key government ministries and helping to understand what data they already have. On the demand side, engagement might try to identify organizations that have both the incentive and the means to use open data right away. For both audiences, early stage engagement often entails some time spent explaining Open Data to those who may not be familiar with the concept.
 
 * **'Open Data Sensitization' Roundtable --** an overview of open
