@@ -23,13 +23,13 @@ To help developing countries address the demand side of Open Data, the World Ban
 
 During the early stage, engagement strategies typically focus on identifying early stakeholders on both the demand and supply sides, and encouraging those stakeholders to take the first critical steps towards an Open Data initiative. On the supply side, engagement might mean identifying data managers in key government ministries and helping to understand what data they already have. On the demand side, engagement might try to identify organizations that have both the incentive and the means to use open data right away. For both audiences, early stage engagement often entails some time spent explaining Open Data to those who may not be familiar with the concept.
 
-* **'Open Data Sensitization' Roundtable --** an overview of open
-  data processes crystallized from World Bank and partner experiences.
-  Examples include sessions at the first and second [International
-  Open Government Data Conferences](http://www.data.gov/communities/conference), [Open Government Conference
-  in Moscow](http://xn--e1aajfpcds8ay4h.xn--80abeamcuufxbhgound0h9cl.xn--p1ai/en/), and at the [Regional Conference on Open Data for
-  Latin America and the Caribbean](http://confdatosabiertos.uy/home).
-
+> * **'Open Data Sensitization' Roundtable --** an overview of open
+>   data processes crystallized from World Bank and partner experiences.
+>   Examples include sessions at the first and second [International
+>   Open Government Data Conferences](http://www.data.gov/communities/conference), [Open Government Conference
+>   in Moscow](http://xn--e1aajfpcds8ay4h.xn--80abeamcuufxbhgound0h9cl.xn--p1ai/en/), and at the [Regional Conference on Open Data for
+>   Latin America and the Caribbean](http://confdatosabiertos.uy/home).
+>
 > * **The 'Business Case for Open Data' Roundtable --** a high-level
 >   roundtable to encourage use, analysis, and ownership of Open Data, and
 >   to catalyze leadership on both supply/demand sides. This information
