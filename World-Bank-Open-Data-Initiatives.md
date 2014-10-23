@@ -121,7 +121,13 @@ Website: <https://eiti.org>
 
 ### Open Data in for Social Accountability and Good Governance
 
-(Saki Kumagai) 
+Saki Kumagai, Social Development Specialist, Governance GP, Skumagai@worldbank.org
+
+Demand side of Open Data—towards open data for enhanced citizen engagement and social accountability
+
+Open data is powerful when data are translated and presented in understandable and meaningful manners to citizens, and used to hold their government and service providers to account. Open data itself is an end to enhance transparency. But it also is a means to an end to benefit economically and socially from the data and information disclosed—for example, to enhance citizen engagement (CE) through open data-enabled citizen-state interface and to achieve social accountability (SA) outcomes, such as more effective service delivery, reduction of corruption, and empowerment of citizens to participate in government decision-making. The early experiences of open data initiatives indicate that this transition from transparency to CE or SA does not occur automatically. 
+
+Having a focus on this transition from transparency to CE and SA through open data, social development and public sector specialists in the Governance Global Practice and Social, Urban, Rural & Resilience Global Practices support government clients on their open data initiatives—from country level to project level—in collaboration with specialists across Global Practices (GPs)—noteworthy examples include India, Nepal, Nigeria, Russia, and Rwanda.  
 
 ### Code for Nepal
 
