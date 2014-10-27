@@ -87,45 +87,45 @@ At this stage, the objective is to harness Open Data in specific ways to address
 
 * **'Utility' Hackathons.** Utility hackathons are organized
   around particular development challenges, where data has already been
-  surfaced (including through "data liberation scrape-a-thons"). Technologists typically
-  use existing data to develop to  build utility apps that solve
+  surfaced (including through data liberation scrape-a-thons). Technologists typically
+  use existing data to develop and build utility apps that solve
   development problems, with an emphasis on public service delivery.
-  Winners may receive seed grants to build out and deploy resultant 'utility
-  apps', and are offered post-hackathon mentoring and advice to
-  accelerate development/deployment, and - importantly - seek to
-  repurpose the resultant 'utility apps' in other country/regions to
-  meet analogous needs. Example 'utility hackathons' have cut across key
+  Winners may receive seed grants to build out and deploy resultant "utility
+  apps," are offered post-hackathon mentoring and advice to
+  accelerate development/deployment and -- importantly -- seek to
+  repurpose the resultant utility apps in other country/regions to
+  meet analogous needs. Example utility hackathons have cut across key
   development areas, such as [domestic violence](http://www.worldbank.org/en/news/feature/2013/01/22/domestic-violence-hackathon-smartphone-lifesaver), [water
-  quality and access](http://www.scribd.com/doc/97458967/Water-Hackathon-Lessons-Learned), and [sanitation](http://www.sanitationhackathon.org/).
-* **Apps Challenges and Competitions.** Competitions have strong similarities to hackathons, but typically emphasize competitive elements with prizes and/or recognition awarded by a judging panel. The rules of the competition typically specify what kinds of products or applications are considered eligible, in order to meet the sponsor's goals. Examples include the [Open Data Challenge](http://opendatachallenge.org/), [Apps for Development](http://appsfordevelopment.challengepost.com), [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners), and the [Food Security Open Data Challenge](http://blog.usaid.gov/2012/05/food-security-open-data-challenge).
+  quality and access](http://www.scribd.com/doc/97458967/Water-Hackathon-Lessons-Learned, and [sanitation](http://www.sanitationhackathon.org/).
+* **Apps Challenges and Competitions.** Competitions have strong similarities to hackathons, but typically emphasize competitive elements with prizes and/or recognition awarded by a judging panel. The rules of the competition typically specify what kinds of products or applications are considered eligible to meet the sponsor's goals. Examples include the [Open Data Challenge](http://opendatachallenge.org/), [Apps for Development](http://appsfordevelopment.challengepost.com), [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) and the [Food Security Open Data Challenge](http://blog.usaid.gov/2012/05/food-security-open-data-challenge).
 * **Prototype Funds.** A partnership-driven process to connect
-  well-developed "utility app" and data usage projects (i.e.
+  well-developed utility app and data usage projects (i.e.,
   post-redesign/re-development stage, through prior mentorship and
-  feedback) to "Angel investor"-type funding to build out and deploy
-  scalable models. An example partnership-driven engagement is
+  feedback) to "angel investor"-type funding to build out and deploy
+  scalable models. An example of partnership-driven engagement is
   the [million Africa News Innovation Challenge](http://africannewschallenge.org/).
 
 
 ## Stage 4: Further Development
 
-Once the Open Data Initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts in earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa), and supporting data user communities both locally and nationally.
+Once the Open Data Initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts in earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa) and supporting data user communities both locally and nationally.
 
 * **Code for \[Your Country\].** This is a partnership-driven,
-  6-month "Code Fellowship" program which collaboratively integrates top
-  civic coders into government ministries, to deploy coding skills for
+  six-month "Code Fellowship" program which collaboratively integrates top
+  civic coders into government ministries to deploy coding skills for
   improved public service delivery, and into media and civil society
   organizations to strengthen the creation of data-driven content,
-  products, and services for mass public consumption, analysis, and use.
+  products and services for mass public consumption, analysis and use.
   This initiative also aims to improve transparent, accountable
   governance by supporting the surfacing and opening of demand-driven,
   actionable data and strengthening both data-driven analysis and
-  decision-making at all levels. An example partnership-driven
+  decision-making at all levels. An example of partnership-driven
   engagement is [Code4Kenya](http://www.code4kenya.org/).
-* **International and Regional Open Data Conferences.** These conferences are sponsored by different organizations, and are held around the world. They serve to provide learning opportunities for both data providers and consumers, and to connect affiliated communities of practice. Examples include sessions at the first and second [International
+* **International and Regional Open Data Conferences.** These conferences are sponsored by different organizations and are held around the world. They offer learning opportunities for both data providers and consumers and connect affiliated communities of practice. Examples include sessions at the first and second [International
   Open Government Data Conferences](http://www.data.gov/communities/conference), [Open Government Conference
-  in Moscow](http://xn--e1aajfpcds8ay4h.xn--80abeamcuufxbhgound0h9cl.xn--p1ai/en/), and at the [Regional Conference on Open Data for
+  in Moscow](http://xn--e1aajfpcds8ay4h.xn--80abeamcuufxbhgound0h9cl.xn--p1ai/en/) and at the [Regional Conference on Open Data for
   Latin America and the Caribbean](http://confdatosabiertos.uy/home).
-* **Open Data Communities.** Organized user communities can provide sustained support and engagement over the long term. They can be locally-based only or be part of international consortia. Examples include [Hacks/Hackers](http://hackshackers.com), the [Open Knowledge Network](https://okfn.org/network), and [Code for Africa](http://www.codeforafrica.org).
+* **Open Data Communities.** Organized user communities can provide sustained support and engagement over the long term. They can be locally based only or part of international consortia. Examples include [Hacks/Hackers](http://hackshackers.com), the [Open Knowledge Network](https://okfn.org/network) and [Code for Africa](http://www.codeforafrica.org).
 
  
 
