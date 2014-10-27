@@ -50,32 +50,32 @@ During the early stage, engagement strategies typically focus on identifying the
 
 ## Stage 2: Capacity Development
 
-For any data (including open data) to be useful, consumers must know how to acquire and understand them, and then
-apply them to specific challenges and needs. These skills are often generally referred to as "data literacy." At this stage, engagement strategies attempt to increase literacy and technical capacity among potential users, including journalists, non-profit organizations, academics, and software developers. The degree and style of technical training usually varies depending on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#LINK-further-development).
+For any data to be useful, consumers must have "data literacy:" They must know how to acquire and understand data, and then
+apply them to specific challenges and needs. At this stage, engagement strategies attempt to increase data literacy and technical capacity among potential users, including journalists, non-profit organizations, academics and software developers. The degree and style of technical training varies depending on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#LINK-further-development).
 
-* **Open Data Literacy Bootcamps.** These 3-day intensive,
-  'learning-by-doing' workshops focused on core skills development for
-  journalists, civil society, and civic coders. Each participant is
-  assigned a desktop computer in a large classroom for hands-on, guided
-  practicals. Sessions include: Demonstrations of Open Data portals; Training on
-  Excel/spreadsheet & creating pivot tables; Scraping local county /
-  national data from local Open Data portals _[WHY WOULD YOU NEED TO SCRAPE AN OPEN DATA PORTAL?]_; Cleaning this data _[WHY?]_;
-  Creating visualizations; Intro to GIS Mapping; and ultimately crafting
-  narratives around data, into to building apps, and action plans using
+* **Open Data Literacy Bootcamps.** These three-day intensive,
+  "learn-by-doing" workshops focus on core skills development for
+  journalists, civil society and civic coders. Each participant is
+  assigned a desktop computer in a classroom for hands-on, guided
+  practicals. Sessions include demonstrations of Open Data portals; training on
+  Excel/spreadsheets and creating pivot tables; scraping local county and
+  national data from local Open Data portals _[WHY WOULD YOU NEED TO SCRAPE AN OPEN DATA PORTAL?]_; cleaning this data _[WHY?]_;
+  creating visualizations; introduction to GIS mapping; and ultimately crafting
+  narratives around data, an introduction to building apps and action plans using
   these skills and the data. Example engagements include Data Literacy
-  Bootcamps in [Bolivia](http://bolivia.databootcamp.org/), Ghana (National Budget Data),[Ghana
+  Bootcamps in [Bolivia](http://bolivia.databootcamp.org/), Ghana (National Budget Data), [Ghana
   (Extractive Industries
   Data)](http://ghana.databootcamp.org/), [Jordan](http://jordan.databootcamp.org/), [Nepal](http://nepal.databootcamp.org/), [Malawi](http://malawi.databootcamp.org/), [Moldova](http://www.opendta.org/Pages/Events/Moldova-Innovation-Week-2012--Open-Development-Technology-Alliance.aspx), [South
-  Africa](https://sites.google.com/site/databootcampsa/),[Tanzania](https://sites.google.com/site/databootcamptz/), and [Tunisia](https://sites.google.com/site/databootcamptunisia/).
+  Africa](https://sites.google.com/site/databootcampsa/),[Tanzania](https://sites.google.com/site/databootcamptz/) and [Tunisia](https://sites.google.com/site/databootcamptunisia/).
 
-* **Open Data Master Classes.** Longer (5-day) Bootcamp-style
+* **Open Data Master Classes.** Five-day bootcamp-style
   training for mid-career demand-side practitioners, which dive even
-  deeper into 'Data Literacy' experiential learning and skills building
+  deeper into data literacy experiential learning and skills building
   with data analysis. *[WHAT IS THE INTENDED AUDIENCE HERE?]*
-* **E-Learning on 'Open Data Literacy' --** currently under
-  collaborative development, for launch in 2013 [UPDATE?]. This 'Open Data
-  Literacy' e-learning course will be a weeks-long virtual course which
-  demos an even broader array of the above 'Data Literacy' tools. It
+* **E-Learning on 'Open Data Literacy' --** Currently under
+  collaborative development for launch in 2013 [UPDATE?], this Open Data
+  literacy e-learning course will be a weeks-long virtual course which
+  demos an even broader array of the previously discussed data literacy tools. It
   will be offered as both a facilitated and self-guided course, to
   maximize utility for a broad audience. The courses will be free, open
   source and made available on multiple e-learning platforms.
@@ -83,7 +83,7 @@ apply them to specific challenges and needs. These skills are often generally re
 
 ## Stage 3: Use & Reuse
 
-At this stage the objective is to harness open data in specific ways to address particular challenges and opportunities, and put Open Data to use in ways that generate tangible value and results. Governments may already have policy priorities in which they are looking for solutions involving Open Data, and engagement at this stage can be designed to develop the beginnings of those solutions. In other cases, the private sector may have its own ideas, and the goal may be to simply encourage innovation towards any public purpose imaginable.
+At this stage, the objective is to harness Open Data in specific ways to address particular challenges and opportunities, and put Open Data to use in ways that generate tangible value and results. Governments may already have policy priorities in which they are looking for solutions involving Open Data, and engagement at this stage can be designed to develop the beginnings of those solutions. In other cases, the private sector may have its own ideas, and the goal may be to simply encourage innovation towards any public purpose imaginable.
 
 * **'Utility' Hackathons.** Utility hackathons are organized
   around particular development challenges, where data has already been
