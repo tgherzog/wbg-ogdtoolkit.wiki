@@ -17,7 +17,6 @@ The following list includes examples of applications built on Open Data, grouped
 
 ### Environment
 
-* [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) -- Scientists, application developers, civic organizations and development practitioners used World Bank data to develop these apps, which improve the understanding of climate change. Developers who submitted the most innovative apps to the World Bank's Open Climate Data Initiative shared a $55,000 prize.
 * [mWater](http://mwater.co/) -- A free suite of tools that uses GPS, cloud-based computing and mobile technology to create an integrated approach to managing water and sanitation services and preventing waterborne diseases and their impacts on communities.
 * [Save the Rain](http://save-the-rain.com/SR2/) -- This app shows users how they can help reduce the impact of the alarming worldwide drop in annual rainfall predicted by The World Bank. Using maps and a novel "rooftop rainwater harvesting" approach, users estimate the amount of rainwater they can potentially save each year.
 * [Ecofacts](http://www.jengibre.com.ar/ecofacts/) -- A small app that provides information about energy consumption and climate change, and how their effects on the environment can be influenced by citizens and communities.
@@ -53,6 +52,5 @@ The following list includes examples of applications built on Open Data, grouped
 
 ### Other
 
-* [Apps for Development](http://appsfordevelopment.challengepost.com/) -- In 2010, The World Bank successfully launched the Open Data Initiative by making an array of datasets free to all users, and challenging software developers and development practitioners to use that data to create innovative tools, applications and mash-ups.
 * [BrightScope](http://www.brightscope.com/about/plan-management-dashboard/) -- This tool brings transparency to opaque markets by allowing employers, employees and others to benchmark its benefit plans to those of a customized peer group of competitor companies. It automatically collects key financial data for analytics and primarily operates in two major segments: Retirement plans and wealth management.
 * [DataViva](http://dataviva.info/) -- With more than 100 million interactive visualizations, this tool opens government data -- including exports, locations and occupations -- for the entire formal sector of the Brazilian economy and creates a foundation for dialog between public and private sectors.
