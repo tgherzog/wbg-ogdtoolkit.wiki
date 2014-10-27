@@ -21,125 +21,110 @@ To help developing countries address the demand side of Open Data, the World Ban
 
 ## Stage 1: Early Engagement
 
-During the early stage, engagement strategies typically focus on identifying early stakeholders on both the demand and supply sides, and encouraging those stakeholders to take the first critical steps towards an Open Data initiative. On the supply side, engagement might mean identifying data managers in key government ministries and helping to understand what data they already have. On the demand side, engagement might try to identify organizations that have both the incentive and the means to use open data right away. For both audiences, early stage engagement often entails some time spent explaining Open Data to those who may not be familiar with the concept.
+During the early stage, engagement strategies typically focus on identifying early stakeholders that are either data providers or consumers, and encouraging them to take the first critical steps towards an Open Data initiative. On the provider side, engagement might mean identifying data managers in key government ministries and helping to understand what data they already have. On the consumer side, engagement might try to identify organizations that have both the incentive and the means to use open data right away. For both audiences, early stage engagement often entails some time spent explaining Open Data to those who may not be familiar with the concept.
 
-> * **'Open Data Sensitization' Roundtable --** an overview of open
->   data processes crystallized from World Bank and partner experiences.
->   Examples include sessions at the first and second [International
->   Open Government Data Conferences](http://www.data.gov/communities/conference), [Open Government Conference
->   in Moscow](http://xn--e1aajfpcds8ay4h.xn--80abeamcuufxbhgound0h9cl.xn--p1ai/en/), and at the [Regional Conference on Open Data for
->   Latin America and the Caribbean](http://confdatosabiertos.uy/home).
->
-> * **The 'Business Case for Open Data' Roundtable --** a high-level
->   roundtable to encourage use, analysis, and ownership of Open Data, and
->   to catalyze leadership on both supply/demand sides. This information
->   resonate with particular audiences and twinned with support
->   opportunities from the Bank and close partners, including the 'Data
->   Literacy Bootcamp' detailed below. Examples include [Media
->   Leaders Roundtables on 'Open Data and the Future of News'](http://allafrica.com/stories/201201300873.html) in
->   Ghana, Kenya, Nepal, Tanzania, and South Africa.
-
-> * **Data Liberation Scrape-a-thon --** an 'early engagement' 2-day
->   program which convenes international coders (and sources local civic
->   coders) to scrape as much existing (unstructured) government data off
->   current websites, structuring it (CSV format); and using it populate a
->   nascent or temporary open data platform. The goal is to start to gain
->   traction on early open data process by capitalizing on what's already
->   available, and leveraging it to build momentum toward further opening
->   by individual ministries. Examples include support for
->   the [Hacks/Hackers Open News Scrape-a-thon in Chile](http://www.meetup.com/HacksHackersChile/photos/all_photos/?photoAlbumId=15810502), where
->   'scraped' data is hosted for free on civically owned and communally
->   managed repositories, such
->   as[OpenAfricaData.org](http://africaopendata.org/) and [OpenDataLatinoAmerica.org](http://www.opendatalatinoamerica.org/home/).
+* **"Open Data Sensitization" Workshops.** Designed for a variety of audiences, this event typically provides an overview of open data best practices and benefits, along with the past experiences of other countries, regions, and partners. Recent examples include the [Open Data Stakeholder Engagement Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff-opendata-initiative), which was held at the announcement of Nigeria's Open Data Initiative in January, 2014.
+* **The 'Business Case for Open Data' Roundtable.** a high-level
+  roundtable to encourage use, analysis, and ownership of Open Data, and
+  to catalyze leadership on both supply/demand sides. This information
+  resonates with particular audiences *[WHICH AUDIENCES?]* and twinned with support
+  opportunities from the Bank and close partners, including the 'Data
+  Literacy Bootcamp' detailed below. Examples include [Media
+  Leaders Roundtables on 'Open Data and the Future of News'](http://allafrica.com/stories/201201300873.html) in
+  Ghana, Kenya, Nepal, Tanzania, and South Africa.
+* **Data Liberation Scrape-a-thon.** A 2-day
+  program which convenes international coders (and sources local civic
+  coders) to collect existing, unstructured government data from
+  current websites, re-structure it in machine-readable formats (CSV); and use it to populate a
+  nascent or temporary open data platform. The goal is to start to gain
+  traction on early open data process by capitalizing on what's already
+  available, and leveraging it to build momentum toward further opening
+  by individual ministries. Examples include support for
+  the [Hacks/Hackers Open News Scrape-a-thon in Chile](http://www.meetup.com/HacksHackersChile/photos/all_photos/?photoAlbumId=15810502), where
+  'scraped' data is hosted for free on civically owned and communally
+  managed repositories, such
+  as[OpenAfricaData.org](http://africaopendata.org/) and [OpenDataLatinoAmerica.org](http://www.opendatalatinoamerica.org/home/).
 
  
 
 ## Stage 2: Capacity Development
 
-**Capacity Development on 'Opened' Data Literacy & Aftercare, to
-Ensure Continued, Strategic Engagement**
+For any data (including open data) to be useful, consumers must know how to acquire and understand them, and then
+apply them to specific challenges and needs. These skills are often generally referred to as "data literacy." At this stage, engagement strategies attempt to increase literacy and technical capacity among potential users, including journalists, non-profit organizations, academics, and software developers. The degree and style of technical training usually varies depending on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#further-development).
 
-> * **Open Data Literacy Bootcamps --** a 3-day intensive,
->   'learning-by-doing' workshop focused on core skills development for
->   journalists, civil society, and civic coders. Each participant will be
->   assigned a desktop computer in a large classroom for hands-on, guided
->   practicals. Sessions include: Demos of Open Data portals; Training on
->   Excel/spreadsheet & creating pivot tables; Scraping local county /
->   national data from local Open Data portals; Cleaning this data;
->   Creating visualizations; Intro to GIS Mapping; and ultimately crafting
->   narratives around data, into to building apps, and action plans using
->   these skills and the data. Example engagements include Data Literacy
->   Bootcamps in [Bolivia](http://bolivia.databootcamp.org/), Ghana (National Budget Data),[Ghana
->   (Extractive Industries
->   Data)](http://ghana.databootcamp.org/), [Jordan](http://jordan.databootcamp.org/), [Nepal](http://nepal.databootcamp.org/), [Malawi](http://malawi.databootcamp.org/), [Moldova](http://www.opendta.org/Pages/Events/Moldova-Innovation-Week-2012--Open-Development-Technology-Alliance.aspx), [South
->   Africa](https://sites.google.com/site/databootcampsa/),[Tanzania](https://sites.google.com/site/databootcamptz/), and [Tunisia](https://sites.google.com/site/databootcamptunisia/).
+* **Open Data Literacy Bootcamps.** These 3-day intensive,
+  'learning-by-doing' workshops focused on core skills development for
+  journalists, civil society, and civic coders. Each participant is
+  assigned a desktop computer in a large classroom for hands-on, guided
+  practicals. Sessions include: Demonstrations of Open Data portals; Training on
+  Excel/spreadsheet & creating pivot tables; Scraping local county /
+  national data from local Open Data portals [WHY WOULD YOU NEED TO SCRAPE AN OPEN DATA PORTAL?]; Cleaning this data [WHY?];
+  Creating visualizations; Intro to GIS Mapping; and ultimately crafting
+  narratives around data, into to building apps, and action plans using
+  these skills and the data. Example engagements include Data Literacy
+  Bootcamps in [Bolivia](http://bolivia.databootcamp.org/), Ghana (National Budget Data),[Ghana
+  (Extractive Industries
+  Data)](http://ghana.databootcamp.org/), [Jordan](http://jordan.databootcamp.org/), [Nepal](http://nepal.databootcamp.org/), [Malawi](http://malawi.databootcamp.org/), [Moldova](http://www.opendta.org/Pages/Events/Moldova-Innovation-Week-2012--Open-Development-Technology-Alliance.aspx), [South
+  Africa](https://sites.google.com/site/databootcampsa/),[Tanzania](https://sites.google.com/site/databootcamptz/), and [Tunisia](https://sites.google.com/site/databootcamptunisia/).
 
-> * **Open Data Master Classes --** a longer (5-day) Bootcamp-style
->   training for mid-career demand-side practitioners, which dives even
->   deeper into 'Data Literacy' experiential learning and skills building
->   with data analysis.
-
-> * **E-Learning on 'Open Data Literacy' --** currently under
->   collaborative development, for launch in 2013. This 'Open Data
->   Literacy' e-learning course will be a weeks-long virtual course which
->   demos an even broader array of the above 'Data Literacy' tools. It
->   will be offered as both a facilitated and self-guided course, to
->   maximize utility for a broad audience. The courses will be free, open
->   source and made available on multiple e-learning platforms.
-
-> * **Sustained Aftercare --** above engagements are followed by
->   capacity development with the same cohort over months, in
->   collaboration with local and regional partners for high impact and
->   cost-effective sustainability, and iterative skills building to ensure
->   utility. For example, participants are organized into (or invited to
->   join) local HacksHackers chapters, to bring together journalists
->   (hacks) with technologists (hackers) for monthly meet-ups to
->   collaborate on digital experiments to integrate data-driven journalism
->   into the news.
-
+* **Open Data Master Classes.** Longer (5-day) Bootcamp-style
+  training for mid-career demand-side practitioners, which dive even
+  deeper into 'Data Literacy' experiential learning and skills building
+  with data analysis. [WHAT IS THE INTENDED AUDIENCE HERE?]
+* **E-Learning on 'Open Data Literacy' --** currently under
+  collaborative development, for launch in 2013 [UPDATE?]. This 'Open Data
+  Literacy' e-learning course will be a weeks-long virtual course which
+  demos an even broader array of the above 'Data Literacy' tools. It
+  will be offered as both a facilitated and self-guided course, to
+  maximize utility for a broad audience. The courses will be free, open
+  source and made available on multiple e-learning platforms.
  
 
 ## Stage 3: Use + Ownership + Reuse
 
-**Data Use + Ownership + Data Reuse by the Public**
+At this stage the objective is to harness open data in specific ways to address particular challenges and opportunities, and put Open Data to use in ways that generate tangible value and results. Governments may already have policy priorities in which they are looking for solutions involving Open Data, and engagement at this stage can be designed to develop the beginnings of those solutions. In other cases, the private sector may have its own ideas, and the goal may be to simply encourage innovation towards any public purpose imaginable.
 
-> * **'Utility' Hackathons --** 'utility hackathons' are organized
->   around particular development challenges, where data has already been
->   surfaced (including through 'data liberation scrape-a-thons'). Hackers
->   use existing data to develop and build utility apps to solve
->   development problems, with an emphasis on public service delivery.
->   Winners receive seed grants to build out and deploy resultant 'utility
->   apps', and are offered post-hackathon mentoring and advice to
->   accelerate development/deployment, and - importantly - seek to
->   repurpose the resultant 'utility apps' in other country/regions to
->   meet analogous needs. Example 'utility hackathons' have cut across key
->   development areas, such as [domestic violence](http://www.worldbank.org/en/news/feature/2013/01/22/domestic-violence-hackathon-smartphone-lifesaver), [water
->   quality and access](http://www.scribd.com/doc/97458967/Water-Hackathon-Lessons-Learned), and [sanitation](http://www.sanitationhackathon.org/).
+* **'Utility' Hackathons.** Utility hackathons are organized
+  around particular development challenges, where data has already been
+  surfaced (including through "data liberation scrape-a-thons"). Technologists typically
+  use existing data to develop to  build utility apps that solve
+  development problems, with an emphasis on public service delivery.
+  Winners may receive seed grants to build out and deploy resultant 'utility
+  apps', and are offered post-hackathon mentoring and advice to
+  accelerate development/deployment, and - importantly - seek to
+  repurpose the resultant 'utility apps' in other country/regions to
+  meet analogous needs. Example 'utility hackathons' have cut across key
+  development areas, such as [domestic violence](http://www.worldbank.org/en/news/feature/2013/01/22/domestic-violence-hackathon-smartphone-lifesaver), [water
+  quality and access](http://www.scribd.com/doc/97458967/Water-Hackathon-Lessons-Learned), and [sanitation](http://www.sanitationhackathon.org/).
+* **[Apps Challenges and Competitions].** Competitions have strong similarities to hackathons, but typically emphasize competitive elements with prizes and/or recognition awarded by a judging panel. The rules of the competition typically specify what kinds of products or applications are considered eligible, in order to meet the sponsor's goals. Examples include the [Open Data Challenge](http://opendatachallenge.org/), [Apps for Development](http://appsfordevelopment.challengepost.com), [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners), and the [Food Security Open Data Challenge](http://blog.usaid.gov/2012/05/food-security-open-data-challenge).
+* **Prototype Funds.** A partnership-driven process to connect
+  well-developed "utility app" and data usage projects (i.e.
+  post-redesign/re-development stage, through prior mentorship and
+  feedback) to "Angel investor"-type funding to build out and deploy
+  scalable models. An example partnership-driven engagement is
+  the [million Africa News Innovation Challenge](http://africannewschallenge.org/).
 
-> * **Prototype Funds --** a partnership-driven process to connect
->   well-developed 'utility app' and data usage projects (i.e.
->   post-redesign/re-development stage, through prior mentorship and
->   feedback) to 'Angel List'-type funding to build out and deploy
->   scalable models. An example partnership-driven engagement is
->   the [ million Africa News Innovation Challenge](http://africannewschallenge.org/).
 
- 
+## Stage 4: Further Development {#further-development}
 
-## Stage 4: Further Development
+Once the Open Data Initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts in earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa), and supporting data user communities both locally and nationally.
 
-**Further 'Open Data Ecosystem' Development**
-
-> * **Code for \[Your Country\].** This is a partnership-driven,
->   6-month 'Code Fellowship' program which collaboratively integrates top
->   civic coders into government ministries, to deploy coding skills for
->   improved public service delivery, and into media and civil society
->   organizations to strengthen the creation of data-driven content,
->   products, and services for mass public consumption, analysis, and use.
->   This initiative also aims to improve transparent, accountable
->   governance by supporting the surfacing and opening of demand-driven,
->   actionable data and strengthening both data-driven analysis and
->   decision-making at all levels. An example partnership-driven
->   engagement is [Code4Kenya](http://www.code4kenya.org/).
+* **Code for \[Your Country\].** This is a partnership-driven,
+  6-month "Code Fellowship" program which collaboratively integrates top
+  civic coders into government ministries, to deploy coding skills for
+  improved public service delivery, and into media and civil society
+  organizations to strengthen the creation of data-driven content,
+  products, and services for mass public consumption, analysis, and use.
+  This initiative also aims to improve transparent, accountable
+  governance by supporting the surfacing and opening of demand-driven,
+  actionable data and strengthening both data-driven analysis and
+  decision-making at all levels. An example partnership-driven
+  engagement is [Code4Kenya](http://www.code4kenya.org/).
+* **International and Regional Open Data Conferences.** These conferences are sponsored by different organizations, and are held around the world. They serve to provide learning opportunities for both data providers and consumers, and to connect affiliated communities of practice. Examples include sessions at the first and second [International
+  Open Government Data Conferences](http://www.data.gov/communities/conference), [Open Government Conference
+  in Moscow](http://xn--e1aajfpcds8ay4h.xn--80abeamcuufxbhgound0h9cl.xn--p1ai/en/), and at the [Regional Conference on Open Data for
+  Latin America and the Caribbean](http://confdatosabiertos.uy/home).
+* **Open Data Communities.** Organized user communities can provide sustained support and engagement over the long term. They can be locally-based only or be part of international consortia. Examples include [Hacks/Hackers](http://hackshackers.com), the [Open Knowledge Network](https://okfn.org/network), and [Code for Africa](http://www.codeforafrica.org).
 
  
 
