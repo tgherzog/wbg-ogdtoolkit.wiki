@@ -12,11 +12,12 @@
 
 ***
 
-Central and local governments around the world are increasingly opening a range of data and making them available for free, often as part of continuing global efforts to further the reality of open government. While this has resulted in wide approval from development practitioners, government sponsors and technologists, much of the general public has been left behind. As a result, the level of informed public debate on data-driven issues –- from budgets, to service delivery, to the practical effectiveness of donor aid –- is low, even in many of the "opened" sectors.
+Central and local governments around the world are increasingly opening a range of data and making them available for free, often as part of continuing global efforts to further the reality of open government. While this has resulted in wide approval from development practitioners, government sponsors and technologists, the general public has often not been suitably engaged in the effort. As a result, the level of informed public debate on data-driven issues –- from budgets, to service delivery, to the practical effectiveness of donor aid –- is low, even in many of the "opened" sectors.
 
 Increasing the level of awareness of Open Data is of particular interest to government agencies, civil society organizations, technologists and journalists. The primary question is, now that this data has been opened, how can they capture the attention and imagination of the full spectrum of users? How can we focus on the other side -- the demand side -- of the Open Data phenomenon? How can we grow communities of data users and encourage data "ownership" by the media, civic hackers, community groups, NGOs, labor unions, professional associations, universities and others?
 
-To help developing countries address the demand side of Open Data, the World Bank offers a menu of services to promote and support Open Data literacy, which will catalyze, engage and inspire strategic multi-stakeholder groups to see the value and potential of Open Data and what it means for local, national and regional development in a practical, hands-on way.
+Engagement strategies and activities typically vary depending on the stage and maturity of the Open Data Initiative. The four stages below present a strategy for engaging a variety of stakeholders as an Open Data program develops, with the overall goals of inspiring and empowering citizens to use open data and maximizing value to the public in practical ways.
+
 
 
 ## Stage 1: Early Engagement
@@ -24,7 +25,7 @@ To help developing countries address the demand side of Open Data, the World Ban
 During the early stage, engagement strategies typically focus on identifying early stakeholders that are either data providers or consumers, and encouraging them to take the first critical steps towards an Open Data initiative. On the provider side, engagement might mean identifying data managers in key government ministries and helping to understand what data they already have. On the consumer side, engagement might try to identify organizations that have both the incentive and the means to use open data right away. For both audiences, early stage engagement often entails some time spent explaining Open Data to those who may not be familiar with the concept.
 
 * **"Open Data Sensitization" Workshops.** Designed for a variety of audiences, this event typically provides an overview of open data best practices and benefits, along with the past experiences of other countries, regions, and partners. Recent examples include the [Open Data Stakeholder Engagement Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff-opendata-initiative), which was held at the announcement of Nigeria's Open Data Initiative in January, 2014.
-* **The 'Business Case for Open Data' Roundtable.** a high-level
+* **The "Business Case for Open Data" Roundtable.** a high-level
   roundtable to encourage use, analysis, and ownership of Open Data, and
   to catalyze leadership on both supply/demand sides. This information
   resonates with particular audiences *[WHICH AUDIENCES?]* and twinned with support
@@ -50,7 +51,7 @@ During the early stage, engagement strategies typically focus on identifying ear
 ## Stage 2: Capacity Development
 
 For any data (including open data) to be useful, consumers must know how to acquire and understand them, and then
-apply them to specific challenges and needs. These skills are often generally referred to as "data literacy." At this stage, engagement strategies attempt to increase literacy and technical capacity among potential users, including journalists, non-profit organizations, academics, and software developers. The degree and style of technical training usually varies depending on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#further-development).
+apply them to specific challenges and needs. These skills are often generally referred to as "data literacy." At this stage, engagement strategies attempt to increase literacy and technical capacity among potential users, including journalists, non-profit organizations, academics, and software developers. The degree and style of technical training usually varies depending on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#LINK-further-development).
 
 * **Open Data Literacy Bootcamps.** These 3-day intensive,
   'learning-by-doing' workshops focused on core skills development for
@@ -58,7 +59,7 @@ apply them to specific challenges and needs. These skills are often generally re
   assigned a desktop computer in a large classroom for hands-on, guided
   practicals. Sessions include: Demonstrations of Open Data portals; Training on
   Excel/spreadsheet & creating pivot tables; Scraping local county /
-  national data from local Open Data portals [WHY WOULD YOU NEED TO SCRAPE AN OPEN DATA PORTAL?]; Cleaning this data [WHY?];
+  national data from local Open Data portals _[WHY WOULD YOU NEED TO SCRAPE AN OPEN DATA PORTAL?]_; Cleaning this data _[WHY?]_;
   Creating visualizations; Intro to GIS Mapping; and ultimately crafting
   narratives around data, into to building apps, and action plans using
   these skills and the data. Example engagements include Data Literacy
@@ -96,7 +97,7 @@ At this stage the objective is to harness open data in specific ways to address 
   meet analogous needs. Example 'utility hackathons' have cut across key
   development areas, such as [domestic violence](http://www.worldbank.org/en/news/feature/2013/01/22/domestic-violence-hackathon-smartphone-lifesaver), [water
   quality and access](http://www.scribd.com/doc/97458967/Water-Hackathon-Lessons-Learned), and [sanitation](http://www.sanitationhackathon.org/).
-* **[Apps Challenges and Competitions].** Competitions have strong similarities to hackathons, but typically emphasize competitive elements with prizes and/or recognition awarded by a judging panel. The rules of the competition typically specify what kinds of products or applications are considered eligible, in order to meet the sponsor's goals. Examples include the [Open Data Challenge](http://opendatachallenge.org/), [Apps for Development](http://appsfordevelopment.challengepost.com), [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners), and the [Food Security Open Data Challenge](http://blog.usaid.gov/2012/05/food-security-open-data-challenge).
+* **Apps Challenges and Competitions.** Competitions have strong similarities to hackathons, but typically emphasize competitive elements with prizes and/or recognition awarded by a judging panel. The rules of the competition typically specify what kinds of products or applications are considered eligible, in order to meet the sponsor's goals. Examples include the [Open Data Challenge](http://opendatachallenge.org/), [Apps for Development](http://appsfordevelopment.challengepost.com), [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners), and the [Food Security Open Data Challenge](http://blog.usaid.gov/2012/05/food-security-open-data-challenge).
 * **Prototype Funds.** A partnership-driven process to connect
   well-developed "utility app" and data usage projects (i.e.
   post-redesign/re-development stage, through prior mentorship and
@@ -105,7 +106,7 @@ At this stage the objective is to harness open data in specific ways to address 
   the [million Africa News Innovation Challenge](http://africannewschallenge.org/).
 
 
-## Stage 4: Further Development {#further-development}
+## Stage 4: Further Development
 
 Once the Open Data Initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts in earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa), and supporting data user communities both locally and nationally.
 
