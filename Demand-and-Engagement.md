@@ -12,17 +12,17 @@
 
 ***
 
-Central and local governments around the world are increasingly opening a range of data and making them available for free, often as part of continuing global efforts to further the reality of open government. While this has resulted in wide approval from development practitioners, government sponsors and technologists, the general public has often not been suitably engaged in the effort. As a result, the level of informed public debate on data-driven issues –- from budgets, to service delivery, to the practical effectiveness of donor aid –- is low, even in many of the "opened" sectors.
+Central and local governments around the world are increasingly opening a range of data and making them available for free, often as part of continuing global efforts to further the reality of open government. While this has resulted in wide approval from development practitioners, government sponsors and technologists, the general public has often not been widely engaged in the effort. As a result, the level of informed public debate on data-driven issues –- from budgets, to service delivery, to the practical effectiveness of donor aid –- is low, even in many of the "opened" sectors.
 
-Increasing the level of awareness of Open Data is of particular interest to government agencies, civil society organizations, technologists and journalists. The primary question is, now that this data has been opened, how can they capture the attention and imagination of the full spectrum of users? How can we focus on the other side -- the demand side -- of the Open Data phenomenon? How can we grow communities of data users and encourage data "ownership" by the media, civic hackers, community groups, NGOs, labor unions, professional associations, universities and others?
+Increasing the level of awareness and value of Open Data is of particular interest to government agencies, civil society organizations, technologists and journalists. The primary question is, now that this data has been opened, how can we capture the attention and imagination of the full spectrum of users? How can we focus on the other side -- the demand side -- of the Open Data phenomenon? How can we grow communities of data users and encourage data "ownership" by the media, civic hackers, community groups, NGOs, labor unions, professional associations, universities and others?
 
-Engagement strategies and activities typically vary depending on the stage and maturity of the Open Data Initiative. The following four stages -- Early Engagement, Capacity Development, Use + Ownership + Reuse and Further Development -- present a strategy for engaging a variety of stakeholders as an Open Data program develops, with the overall goals of inspiring and empowering citizens to use open data and maximizing value to the public in practical ways.
+Engagement strategies and activities, and their effectiveness, vary depending on the stage and maturity of the Open Data initiative, and the audience you are addressing. The following four stages -- Early Engagement, Capacity Development, Use & Reuse and Further Development -- present a strategy for engaging a variety of stakeholders as an Open Data program develops, which will in turn help inspire and empower citizens to use Open Data, as well as maximize value to the public in practical ways.
 
 
 
 ## Stage 1: Early Engagement
 
-During the early stage, engagement strategies typically focus on identifying early stakeholders that are either data providers or consumers, and encouraging them to take the first critical steps towards an Open Data initiative. On the provider side, engagement might mean identifying data managers in key government ministries and helping to understand what data they already have. On the consumer side, engagement might try to identify organizations that have both the incentive and the means to use open data right away. For both audiences, early stage engagement often entails some time spent explaining Open Data to those who may not be familiar with the concept.
+During the early stage, engagement strategies typically focus on identifying the audience (stakeholders?) and encouraging them to take the first critical steps towards an Open Data initiative. These idnviduals would be that are either data providers or consumers, On the provider side, engagement might mean identifying data managers in key government ministries and helping them understand what data they already have. On the consumer side, engagement might try to identify organizations that have both the incentive and the means to use Open Data immediately. For both audiences, early stage engagement often entails time spent explaining Open Data to those unfamiliar with the concept.
 
 * **"Open Data Sensitization" Workshops.** Designed for a variety of audiences, this event typically provides an overview of open data best practices and benefits, along with the past experiences of other countries, regions, and partners. Recent examples include the [Open Data Stakeholder Engagement Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff-opendata-initiative), which was held at the announcement of Nigeria's Open Data Initiative in January, 2014.
 * **The "Business Case for Open Data" Roundtable.** a high-level
@@ -81,7 +81,7 @@ apply them to specific challenges and needs. These skills are often generally re
   source and made available on multiple e-learning platforms.
  
 
-## Stage 3: Use + Ownership + Reuse
+## Stage 3: Use & Reuse
 
 At this stage the objective is to harness open data in specific ways to address particular challenges and opportunities, and put Open Data to use in ways that generate tangible value and results. Governments may already have policy priorities in which they are looking for solutions involving Open Data, and engagement at this stage can be designed to develop the beginnings of those solutions. In other cases, the private sector may have its own ideas, and the goal may be to simply encourage innovation towards any public purpose imaginable.
 
