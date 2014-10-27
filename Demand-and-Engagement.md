@@ -22,29 +22,29 @@ Engagement strategies and activities, and their effectiveness, vary depending on
 
 ## Stage 1: Early Engagement
 
-During the early stage, engagement strategies typically focus on identifying the audience (stakeholders?) either data providers or consumers and encouraging them to take the first critical steps towards an Open Data initiative. On the provider side, engagement might mean identifying data managers in key government ministries and helping them understand what data they already have. On the consumer side, engagement might try to identify organizations that have both the incentive and the means to use Open Data immediately. For both audiences, early stage engagement often entails time spent explaining Open Data to those unfamiliar with the concept.
+During the early stage, engagement strategies typically focus on identifying the audience (stakeholders?) of either data providers or consumers, and encouraging them to take the first critical steps towards an Open Data initiative. On the provider side, engagement might mean identifying data managers in key government ministries and helping them understand what data they already have. On the consumer side, engagement might try to identify organizations that have both the incentive and the means to use Open Data immediately. For both audiences, early stage engagement often entails time spent explaining Open Data to those unfamiliar with the concept.
 
-* **"Open Data Sensitization" Workshops.** Designed for a variety of audiences, this event typically provides an overview of open data best practices and benefits, along with the past experiences of other countries, regions, and partners. Recent examples include the [Open Data Stakeholder Engagement Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff-opendata-initiative), which was held at the announcement of Nigeria's Open Data Initiative in January, 2014.
-* **The "Business Case for Open Data" Roundtable.** a high-level
-  roundtable to encourage use, analysis, and ownership of Open Data, and
-  to catalyze leadership on both supply/demand sides. This information
-  resonates with particular audiences *[WHICH AUDIENCES?]* and twinned with support
-  opportunities from the Bank and close partners, including the 'Data
-  Literacy Bootcamp' detailed below. Examples include [Media
+* **"Open Data Sensitization" Workshops.** Designed for a variety of audiences, these events provide an overview of Open Data best practices and benefits, along with insights into the past experiences of other countries, regions and partners. Examples include the [Open Data Stakeholder Engagement Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff-opendata-initiative), which was held at the announcement of Nigeria's Open Data Initiative in January 2014.
+* **The "Business Case for Open Data" Roundtable.** This a high-level
+  roundtable to encourage use, analysis and (ownership??) of Open Data, and
+  to catalyze leadership on both supply and demand sides. This information
+  resonates with particular audiences *[WHICH AUDIENCES?]* and is twinned with support
+  opportunities from the Bank and close partners, including the Data
+  Literacy Bootcamp detailed in Stage 2. Examples include [Media
   Leaders Roundtables on 'Open Data and the Future of News'](http://allafrica.com/stories/201201300873.html) in
-  Ghana, Kenya, Nepal, Tanzania, and South Africa.
-* **Data Liberation Scrape-a-thon.** A 2-day
-  program which convenes international coders (and sources local civic
-  coders) to collect existing, unstructured government data from
-  current websites, re-structure it in machine-readable formats (CSV); and use it to populate a
-  nascent or temporary open data platform. The goal is to start to gain
-  traction on early open data process by capitalizing on what's already
+  Ghana, Kenya, Nepal, Tanzania and South Africa.
+* **Data Liberation Scrape-a-thon.** A two-day
+  program which convenes international coders and sources local civic
+  coders to collect existing, unstructured government data from
+  current websites, re-structure them in machine-readable formats (CSV), and use them to populate a
+  nascent or temporary Open Data platform. The program provides an opportunity to gain
+  traction on the early Open Data process by capitalizing on what's already
   available, and leveraging it to build momentum toward further opening
   by individual ministries. Examples include support for
   the [Hacks/Hackers Open News Scrape-a-thon in Chile](http://www.meetup.com/HacksHackersChile/photos/all_photos/?photoAlbumId=15810502), where
-  'scraped' data is hosted for free on civically owned and communally
+  "scraped" data is hosted for free on civically owned and communally
   managed repositories, such
-  as[OpenAfricaData.org](http://africaopendata.org/) and [OpenDataLatinoAmerica.org](http://www.opendatalatinoamerica.org/home/).
+  as [OpenAfricaData.org](http://africaopendata.org/) and [OpenDataLatinoAmerica.org](http://www.opendatalatinoamerica.org/home/).
 
  
 
