@@ -71,7 +71,7 @@ apply them to specific challenges and needs. These skills are often generally re
 * **Open Data Master Classes.** Longer (5-day) Bootcamp-style
   training for mid-career demand-side practitioners, which dive even
   deeper into 'Data Literacy' experiential learning and skills building
-  with data analysis. [WHAT IS THE INTENDED AUDIENCE HERE?]
+  with data analysis. *[WHAT IS THE INTENDED AUDIENCE HERE?]*
 * **E-Learning on 'Open Data Literacy' --** currently under
   collaborative development, for launch in 2013 [UPDATE?]. This 'Open Data
   Literacy' e-learning course will be a weeks-long virtual course which
