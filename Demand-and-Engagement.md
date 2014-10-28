@@ -27,16 +27,16 @@ During the early stage, engagement strategies typically focus on identifying the
 * **"Open Data Sensitization" Workshops.** Designed for a variety of audiences, these events provide an overview of Open Data best practices and benefits, along with insights from countries, regions and partners about their experiences. Examples include the [Open Data Stakeholder Engagement Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff-opendata-initiative), which was held during the January 2014 announcement of Nigeria's Open Data Initiative.
 * **The "Business Case for Open Data" Roundtable.** This high-level
   roundtable encourages use, analysis and (??ownership) of Open Data, and
-  to catalyze leadership on both supply and demand sides. This information
+  attempts to catalyze leadership on both supply and demand sides. Information provided at this roundtable
   resonates with particular audiences *[WHICH AUDIENCES?]* and is twinned with support
-  opportunities from the Bank and close partners, including the Data
+  opportunities from the Bank and its close partners, including the Data
   Literacy Bootcamp detailed in Stage 2. Examples include [Media
-  Leaders Roundtables on 'Open Data and the Future of News'](http://allafrica.com/stories/201201300873.html) in
+  Leaders Roundtables on 'Open Data and the Future of News'](http://allafrica.com/stories/201201300873.html) held in
   Ghana, Kenya, Nepal, Tanzania and South Africa.
 * **Data Liberation Scrape-a-thon.** A two-day
-  program which convenes international coders and sources local civic
+  program that convenes international coders and sources local civic
   coders to collect existing, unstructured government data from
-  current websites, re-structure them in machine-readable formats (CSV), and use them to populate a
+  current websites, re-structure them in machine-readable formats (CSV) and use them to populate a
   nascent or temporary Open Data platform. The program provides an opportunity to gain
   traction on the early Open Data process by capitalizing on what's already
   available, and leveraging it to build momentum toward further opening
