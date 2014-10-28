@@ -110,7 +110,7 @@ At this stage, the objective is to harness Open Data in specific ways to address
 
 ## Stage 4: Further Development
 
-Once the Open Data initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts of earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa) and supporting data user communities both locally and nationally. The following are examples of programs and other activities that advocate user sponsorship, fostering or participation to help sustain initiatives:
+Once the Open Data initiative is firmly established, engagement strategies focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts of earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa) and supporting data user communities both locally and nationally. The following are examples of programs and other activities that advocate user sponsorship, fostering or participation to help sustain initiatives:
 
 * **Code for \[Your Country\].** This is a partnership-driven,
   six-month "Code Fellowship" program, which collaboratively integrates top
