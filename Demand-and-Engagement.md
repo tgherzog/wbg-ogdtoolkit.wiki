@@ -22,7 +22,7 @@ The maturity level of an Open Data initiative and the audience to which that ini
 
 ## Stage 1: Early Engagement
 
-During the early stage, engagement strategies typically focus on identifying the audience (??stakeholders?) of either data providers or consumers, and encouraging them to take the first critical steps towards an Open Data initiative. On the provider side, engagement might mean identifying data managers in key government ministries and helping them understand what data they already have. On the consumer side, engagement strategies might try to identify organizations that have both the incentive and the means to use Open Data immediately. For both audiences, early stage engagement often entails time spent explaining Open Data to those unfamiliar with the concept. The following events and programs are examples of effective strategies:
+During the early stage, engagement strategies typically focus on identifying the audience (??stakeholders?) of either data providers or consumers, and encouraging them to take the first critical steps towards an Open Data initiative. On the provider side, engagement might mean identifying data managers in key government ministries and helping them understand what data they already have. On the consumer side, engagement strategies might try to identify organizations that have both the incentive and the means to use Open Data immediately. For both audiences, early stage engagement often entails time spent explaining Open Data to those unfamiliar with the concept. The following events and programs are examples of effective Stage 1 strategies:
 
 * **"Open Data Sensitization" Workshops.** Designed for a variety of audiences, these events provide an overview of Open Data best practices and benefits, along with insights from countries, regions and partners about their experiences. Examples include the [Open Data Stakeholder Engagement Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff-opendata-initiative), which was held during the January 2014 announcement of Nigeria's Open Data Initiative.
 * **The "Business Case for Open Data" Roundtable.** This high-level
@@ -51,17 +51,17 @@ During the early stage, engagement strategies typically focus on identifying the
 ## Stage 2: Capacity Development
 
 For any data to be useful, consumers need "data literacy:" They must know how to acquire and understand data, and have the ability to
-apply them to specific challenges and needs. At this stage, engagement strategies should increase data literacy and technical capacity among potential users, including journalists, non-profit organizations, academics and software developers. The degree and style of technical training depends on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#LINK-further-development).
+apply them to specific challenges and needs. At this stage, engagement strategies should increase data literacy and technical capacity among potential users, including journalists, non-profit organizations, academics and software developers. The degree and style of technical training depends on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#LINK-further-development). The following courses and workshops typically address these objectives:
 
-* **Open Data Literacy Bootcamps.** These three-day intensive,
+* **Open Data Literacy Bootcamps.** These intensive three-day
   "learn-by-doing" workshops focus on core skills development for
   journalists, civil society and civic coders. Each participant is
   assigned a desktop computer in a classroom for hands-on, guided
   practicals. Sessions include demonstrations of Open Data portals; training on
   Excel/spreadsheets and creating pivot tables; scraping local county and
   national data from local Open Data portals _[WHY WOULD YOU NEED TO SCRAPE AN OPEN DATA PORTAL?]_; cleaning this data _[WHY?]_;
-  creating visualizations; introduction to GIS mapping; and ultimately crafting
-  narratives around data, an introduction to building apps and action plans using
+  creating visualizations; an introduction to GIS mapping; and ultimately crafting
+  narratives around data, including an introduction to building apps and action plans using
   these skills and the data. Example engagements include Data Literacy
   Bootcamps in [Bolivia](http://bolivia.databootcamp.org/), Ghana (National Budget Data), [Ghana
   (Extractive Industries
@@ -69,13 +69,13 @@ apply them to specific challenges and needs. At this stage, engagement strategie
   Africa](https://sites.google.com/site/databootcampsa/),[Tanzania](https://sites.google.com/site/databootcamptz/) and [Tunisia](https://sites.google.com/site/databootcamptunisia/).
 
 * **Open Data Master Classes.** Five-day bootcamp-style
-  training for mid-career demand-side practitioners, which dive even
+  training for mid-career demand-side practitioners, which dives even
   deeper into data literacy experiential learning and skills building
   with data analysis. *[WHAT IS THE INTENDED AUDIENCE HERE?]*
-* **E-Learning on 'Open Data Literacy' --** Currently under
-  collaborative development for launch in 2013 [UPDATE?], this Open Data
-  literacy e-learning course will be a weeks-long virtual course which
-  demos an even broader array of the previously discussed data literacy tools. It
+* **E-Learning on Open Data Literacy --** Currently under
+  collaborative development for launch in 2013 [UPDATE?], this weeks-long Open Data
+  literacy e-learning course will 
+  demo an even broader array of the previously discussed data literacy tools. It
   will be offered as both a facilitated and self-guided course, to
   maximize utility for a broad audience. The courses will be free, open
   source and made available on multiple e-learning platforms.
