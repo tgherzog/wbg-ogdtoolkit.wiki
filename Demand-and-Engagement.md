@@ -105,7 +105,7 @@ At this stage, the objective is to harness Open Data in specific ways to address
   those at the post-redesign/re-development stage, through prior mentorship and
   feedback) to "angel investor"-type funding to build out and deploy
   scalable models. An example of partnership-driven engagement is
-  the [million Africa News Innovation Challenge](http://africannewschallenge.org/).
+  the (??million-dollar?) [million Africa News Innovation Challenge](http://africannewschallenge.org/).
 
 
 ## Stage 4: Further Development
