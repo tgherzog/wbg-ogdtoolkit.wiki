@@ -16,7 +16,7 @@ Central and local governments around the world are increasingly opening a range 
 
 Increasing the level of awareness of Open Data and its potential value is of particular interest to government agencies, civil society organizations, technologists and journalists. As data is opened, however, capturing the attention and imagination of the full spectrum of data users and consumers remains a challenge. How do we engage the other side -- the demand side -- of the Open Data phenomenon? How can we grow communities of data users and encourage data "ownership" by the media, civic hackers, community groups, NGOs, labor unions, professional associations, universities and others?
 
-The stage and maturity of the Open Data initiative and the audience for that initiative Engagement strategies and activities vary depending on . The following four stages -- Early Engagement, Capacity Development, Use & Reuse and Further Development -- present a strategy for engaging a variety of stakeholders as an Open Data program develops, which will in turn help inspire and empower citizens to use Open Data, as well as maximize value to the public in practical ways.
+The stage and maturity level of an Open Data initiative and the audience to which that initiative is targeted are the primary factors that determine which engagement strategies and activities will be most effective. To engage a variety of stakeholders as an Open Data program develops, the following strategy should also help inspire and empower citizens to use Open Data, as well as maximize value to the public in practical ways. The strategy is comprised of four stages: Early Engagement, Capacity Development, Use & Reuse and Further Development. 
 
 
 
