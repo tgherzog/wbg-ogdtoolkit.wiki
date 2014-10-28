@@ -40,7 +40,7 @@ During the early stage, engagement strategies typically focus on identifying the
   nascent or temporary Open Data platform. The program provides an opportunity to gain
   traction on the early Open Data process by capitalizing on what's already
   available, and leveraging it to build momentum toward further opening
-  by individual ministries. Examples include support for
+  by individual ministries. One such program supports
   the [Hacks/Hackers Open News Scrape-a-thon in Chile](http://www.meetup.com/HacksHackersChile/photos/all_photos/?photoAlbumId=15810502), where
   "scraped" data is hosted for free on civically owned and communally
   managed repositories, such
@@ -50,8 +50,8 @@ During the early stage, engagement strategies typically focus on identifying the
 
 ## Stage 2: Capacity Development
 
-For any data to be useful, consumers must have "data literacy:" They must know how to acquire and understand data, and then
-apply them to specific challenges and needs. At this stage, engagement strategies attempt to increase data literacy and technical capacity among potential users, including journalists, non-profit organizations, academics and software developers. The degree and style of technical training varies depending on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#LINK-further-development).
+For any data to be useful, consumers need "data literacy:" They must know how to acquire and understand data, and have the ability to
+apply them to specific challenges and needs. At this stage, engagement strategies should increase data literacy and technical capacity among potential users, including journalists, non-profit organizations, academics and software developers. The degree and style of technical training depends on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#LINK-further-development).
 
 * **Open Data Literacy Bootcamps.** These three-day intensive,
   "learn-by-doing" workshops focus on core skills development for
