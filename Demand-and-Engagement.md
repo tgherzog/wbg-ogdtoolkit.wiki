@@ -24,9 +24,9 @@ The maturity level of an Open Data initiative and the audience to which that ini
 
 During the early stage, engagement strategies typically focus on identifying the audience (??stakeholders?) of either data providers or consumers, and encouraging them to take the first critical steps towards an Open Data initiative. On the provider side, engagement might mean identifying data managers in key government ministries and helping them understand what data they already have. On the consumer side, engagement strategies might try to identify organizations that have both the incentive and the means to use Open Data immediately. For both audiences, early stage engagement often entails time spent explaining Open Data to those unfamiliar with the concept. The following events and programs are examples of effective strategies:
 
-* **"Open Data Sensitization" Workshops.** Designed for a variety of audiences, these events provide an overview of Open Data best practices and benefits, along with insights from countries, regions and partners about their experiences. Examples include the [Open Data Stakeholder Engagement Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff-opendata-initiative), which was held at the announcement of Nigeria's Open Data Initiative in January 2014.
-* **The "Business Case for Open Data" Roundtable.** This a high-level
-  roundtable to encourage use, analysis and (ownership??) of Open Data, and
+* **"Open Data Sensitization" Workshops.** Designed for a variety of audiences, these events provide an overview of Open Data best practices and benefits, along with insights from countries, regions and partners about their experiences. Examples include the [Open Data Stakeholder Engagement Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff-opendata-initiative), which was held during the January 2014 announcement of Nigeria's Open Data Initiative.
+* **The "Business Case for Open Data" Roundtable.** This high-level
+  roundtable encourages use, analysis and (??ownership) of Open Data, and
   to catalyze leadership on both supply and demand sides. This information
   resonates with particular audiences *[WHICH AUDIENCES?]* and is twinned with support
   opportunities from the Bank and close partners, including the Data
