@@ -83,7 +83,7 @@ apply them to specific challenges and needs. At this stage, engagement strategie
 
 ## Stage 3: Use & Reuse
 
-At this stage, the objective is to harness Open Data in specific ways to address particular challenges and opportunities, and use Open Data to generate tangible value and results. Governments may already have policy priorities in which they are looking for solutions involving Open Data, and engagement at this stage can be designed to develop the beginnings of those solutions. In other cases, the private sector may have its own ideas, and the goal may be to simply encourage innovation towards any public purpose imaginable.
+At this stage, the objective is to harness Open Data in specific ways to address particular challenges and opportunities, and use Open Data to generate tangible value and results. Governments may already have policy priorities in which they are looking for solutions involving Open Data, and engagement at this stage can be designed to develop the beginnings of those solutions. In other cases, the private sector may have its own ideas, and the goal may be to simply encourage innovation towards any public purpose imaginable. The following events and engagements target specific challenges and attempt to identify appropriate solutions:
 
 * **'Utility' Hackathons.** Utility hackathons are organized
   around particular development challenges where data has already been
@@ -108,7 +108,7 @@ At this stage, the objective is to harness Open Data in specific ways to address
 
 ## Stage 4: Further Development
 
-Once the Open Data initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts of earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa) and supporting data user communities both locally and nationally.
+Once the Open Data initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts of earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa) and supporting data user communities both locally and nationally. The following are examples of programs and other activities that advocate user sponsorship, fostering or participation to help sustain initiatives:
 
 * **Code for \[Your Country\].** This is a partnership-driven,
   six-month "Code Fellowship" program, which collaboratively integrates top
