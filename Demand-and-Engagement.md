@@ -111,21 +111,21 @@ At this stage, the objective is to harness Open Data in specific ways to address
 Once the Open Data initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts of earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa) and supporting data user communities both locally and nationally.
 
 * **Code for \[Your Country\].** This is a partnership-driven,
-  six-month "Code Fellowship" program which collaboratively integrates top
+  six-month "Code Fellowship" program, which collaboratively integrates top
   civic coders into government ministries to deploy coding skills for
   improved public service delivery, and into media and civil society
   organizations to strengthen the creation of data-driven content,
   products and services for mass public consumption, analysis and use.
-  This initiative also aims to improve transparent, accountable
-  governance by supporting the surfacing and opening of demand-driven,
+  This initiative also improves transparent, accountable
+  governance by supporting the (??surfacing) and opening of demand-driven,
   actionable data and strengthening both data-driven analysis and
   decision-making at all levels. An example of partnership-driven
   engagement is [Code4Kenya](http://www.code4kenya.org/).
-* **International and Regional Open Data Conferences.** These conferences are sponsored by different organizations and are held around the world. They offer learning opportunities for both data providers and consumers and connect affiliated communities of practice. Examples include sessions at the first and second [International
+* **International and Regional Open Data Conferences.** These conferences are sponsored by different organizations and held around the world. They offer learning opportunities for both data providers and consumers and connect affiliated communities of practice. Examples include sessions at the first and second [International
   Open Government Data Conferences](http://www.data.gov/communities/conference), [Open Government Conference
-  in Moscow](http://xn--e1aajfpcds8ay4h.xn--80abeamcuufxbhgound0h9cl.xn--p1ai/en/) and at the [Regional Conference on Open Data for
+  in Moscow](http://xn--e1aajfpcds8ay4h.xn--80abeamcuufxbhgound0h9cl.xn--p1ai/en/) and the [Regional Conference on Open Data for
   Latin America and the Caribbean](http://confdatosabiertos.uy/home).
-* **Open Data Communities.** Organized user communities can provide sustained support and engagement over the long term. They can be locally based only or part of international consortia. Examples include [Hacks/Hackers](http://hackshackers.com), the [Open Knowledge Network](https://okfn.org/network) and [Code for Africa](http://www.codeforafrica.org).
+* **Open Data Communities.** Organized user communities can provide sustained support and engagement over the long term. They can be locally based or part of international consortia. Examples include [Hacks/Hackers](http://hackshackers.com), the [Open Knowledge Network](https://okfn.org/network) and [Code for Africa](http://www.codeforafrica.org).
 
  
 
