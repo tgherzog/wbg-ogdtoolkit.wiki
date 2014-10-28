@@ -53,7 +53,7 @@ During the early stage, engagement strategies typically focus on identifying the
 ## Stage 2: Capacity Development
 
 For any data to be useful, consumers must have "data literacy:" They must know how to acquire and understand data, and have the ability to
-apply them to specific challenges and needs. At this stage, engagement strategies should increase data literacy and technical capacity among potential users, including journalists, non-profit organizations, academics and software developers. The degree and style of technical training depends on the audience. Ideally, consumers would take part in multiple and repeated training opportunities as their needs require, and connect to [local interest groups and communities of practice](#LINK-further-development). The following courses and workshops typically address these objectives:
+apply them to specific challenges and needs. At this stage, engagement strategies should increase data literacy and technical capacity among potential users, including journalists, non-profit organizations, academics and software developers. The degree and style of technical training depends on the audience. Ideally, consumers would take part in multiple training opportunities as their needs require, and connect to [local interest groups and communities of practice](#LINK-further-development). The following courses and workshops typically address these objectives:
 
 * **Open Data Literacy Bootcamps.** These intensive three-day
   "learn-by-doing" workshops focus on core skills development for
