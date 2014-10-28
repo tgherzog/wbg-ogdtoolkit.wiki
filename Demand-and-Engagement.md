@@ -94,13 +94,13 @@ At this stage, the objective is to harness Open Data in specific ways to address
   apps," and may be offered post-hackathon mentoring and advice to
   accelerate development/deployment and -- more importantly -- 
   repurpose those utility apps in other country/regions to
-  meet analogous needs. Examples of utility hackathons have cut across key
+  meet analogous needs. Examples of utility hackathons cut across key
   development areas, such as [domestic violence](http://www.worldbank.org/en/news/feature/2013/01/22/domestic-violence-hackathon-smartphone-lifesaver), [water
-  quality and access](http://www.scribd.com/doc/97458967/Water-Hackathon-Lessons-Learned, and [sanitation](http://www.sanitationhackathon.org/).
-* **Apps Challenges and Competitions.** Competitions have strong similarities to hackathons, but typically emphasize competitive elements with prizes and/or recognition awarded by a judging panel. The rules of the competition typically specify what kinds of products or applications are considered eligible to meet the sponsor's goals. Examples include the [Open Data Challenge](http://opendatachallenge.org/), [Apps for Development](http://appsfordevelopment.challengepost.com), [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) and the [Food Security Open Data Challenge](http://blog.usaid.gov/2012/05/food-security-open-data-challenge).
+  quality and access](http://www.scribd.com/doc/97458967/Water-Hackathon-Lessons-Learned) and [sanitation](http://www.sanitationhackathon.org/).
+* **Apps Challenges and Competitions.** Competitions are similar to hackathons, but typically emphasize competitive elements with prizes and/or recognition awarded by a judging panel. The rules of the competition specify the products or applications considered eligible to meet the sponsor's goals. Examples include the [Open Data Challenge](http://opendatachallenge.org/), [Apps for Development](http://appsfordevelopment.challengepost.com), [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) and the [Food Security Open Data Challenge](http://blog.usaid.gov/2012/05/food-security-open-data-challenge).
 * **Prototype Funds.** A partnership-driven process to connect
   well-developed utility app and data usage projects (i.e.,
-  post-redesign/re-development stage, through prior mentorship and
+  those at the post-redesign/re-development stage, through prior mentorship and
   feedback) to "angel investor"-type funding to build out and deploy
   scalable models. An example of partnership-driven engagement is
   the [million Africa News Innovation Challenge](http://africannewschallenge.org/).
@@ -108,7 +108,7 @@ At this stage, the objective is to harness Open Data in specific ways to address
 
 ## Stage 4: Further Development
 
-Once the Open Data Initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts in earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa) and supporting data user communities both locally and nationally.
+Once the Open Data initiative is firmly established, engagement strategies typically focus on ensuring that the initiative remains sustainable. This can mean reinforcing the efforts of earlier stages, propagating the initiative to other levels of government (from national to sub-national or vice versa) and supporting data user communities both locally and nationally.
 
 * **Code for \[Your Country\].** This is a partnership-driven,
   six-month "Code Fellowship" program which collaboratively integrates top
