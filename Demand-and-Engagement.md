@@ -83,18 +83,18 @@ apply them to specific challenges and needs. At this stage, engagement strategie
 
 ## Stage 3: Use & Reuse
 
-At this stage, the objective is to harness Open Data in specific ways to address particular challenges and opportunities, and put Open Data to use in ways that generate tangible value and results. Governments may already have policy priorities in which they are looking for solutions involving Open Data, and engagement at this stage can be designed to develop the beginnings of those solutions. In other cases, the private sector may have its own ideas, and the goal may be to simply encourage innovation towards any public purpose imaginable.
+At this stage, the objective is to harness Open Data in specific ways to address particular challenges and opportunities, and use Open Data to generate tangible value and results. Governments may already have policy priorities in which they are looking for solutions involving Open Data, and engagement at this stage can be designed to develop the beginnings of those solutions. In other cases, the private sector may have its own ideas, and the goal may be to simply encourage innovation towards any public purpose imaginable.
 
 * **'Utility' Hackathons.** Utility hackathons are organized
-  around particular development challenges, where data has already been
-  surfaced (including through data liberation scrape-a-thons). Technologists typically
+  around particular development challenges where data has already been
+  surfaced, such as through data liberation scrape-a-thons. Technologists typically
   use existing data to develop and build utility apps that solve
   development problems, with an emphasis on public service delivery.
-  Winners may receive seed grants to build out and deploy resultant "utility
-  apps," are offered post-hackathon mentoring and advice to
-  accelerate development/deployment and -- importantly -- seek to
-  repurpose the resultant utility apps in other country/regions to
-  meet analogous needs. Example utility hackathons have cut across key
+  Winners may receive seed grants to build out and deploy "utility
+  apps," and may be offered post-hackathon mentoring and advice to
+  accelerate development/deployment and -- more importantly -- 
+  repurpose those utility apps in other country/regions to
+  meet analogous needs. Examples of utility hackathons have cut across key
   development areas, such as [domestic violence](http://www.worldbank.org/en/news/feature/2013/01/22/domestic-violence-hackathon-smartphone-lifesaver), [water
   quality and access](http://www.scribd.com/doc/97458967/Water-Hackathon-Lessons-Learned, and [sanitation](http://www.sanitationhackathon.org/).
 * **Apps Challenges and Competitions.** Competitions have strong similarities to hackathons, but typically emphasize competitive elements with prizes and/or recognition awarded by a judging panel. The rules of the competition typically specify what kinds of products or applications are considered eligible to meet the sponsor's goals. Examples include the [Open Data Challenge](http://opendatachallenge.org/), [Apps for Development](http://appsfordevelopment.challengepost.com), [Apps for Climate](http://data.worldbank.org/developers/app-competitions/apps-for-climate-winners) and the [Food Security Open Data Challenge](http://blog.usaid.gov/2012/05/food-security-open-data-challenge).
