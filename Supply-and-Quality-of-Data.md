@@ -44,7 +44,12 @@
 
 # Contracting Data #
 
+* <http://standard.open-contracting.org>
+
 # Budget Data #
+
+* [BOOST](http://wbi.worldbank.org/boost/boost-initiative)
+* <http://community.openspending.org>
 
 # Transport Data #
 
@@ -56,7 +61,7 @@
 
 # Aid Data #
 
-* <http://aiddata.org/iati-standard>
+* [IATI](http://www.aidtransparency.net/)
 
 # Metadata #
 
