@@ -4,6 +4,14 @@
 
 ***
 
+### Add to Outline ###
+
+* Who is this section for?
+* Overview: what does "quality" mean?
+* Add descriptions for each kind of data
+
+***
+
 
 # Generally Applicable Practices #
 
