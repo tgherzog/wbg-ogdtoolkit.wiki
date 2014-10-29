@@ -56,14 +56,13 @@
 * [Dublin Core](http://dublincore.org/) and [DCAT](http://www.w3.org/TR/vocab-dcat/)
 * See also: [metadata standards](http://en.wikipedia.org/wiki/Metadata_standards)
 
+***
 ## Parking Lot ##
 
-* How to select data (which fruits are low-hanging)?
+* How to select data (which fruits are low-hanging)? *--perhaps put this in the ODRA section?*
   * Link to country pages from WDI, UN, etc
 
-***
 
-# Notes: do not include #
 
 * What defines or constitutes quality? (coverage, documentation, impartiality, consistency, disaggregation)
   * *Machine readability* could be considered a dimension of quality, but we discuss this in depth in the "Definition of Open Data" section.
