@@ -8,11 +8,7 @@
 # Generally Applicable Practices #
 
 * [Data Portal Quick-Setup Guides by data.gov.uk](http://data.gov.uk/category/tags/open-data-portal) *-- pertains generally to how datasets are managed and administered within a portal*
-* IMF Guidance
-  * [SDDS](http://dsbb.imf.org/Pages/SDDS/Overview.aspx)
-  * [GDDS](http://dsbb.imf.org/Pages/GDDS/Home.aspx)
-  * [DQAF](http://dsbb.imf.org/Pages/DQRS/DQAF.aspx)
-  * [Reports on Observance of Standards & Codes](http://www.imf.org/external/NP/rosc/rosc.aspx) (ROSC) - summarize the extent to which countries observe certain internationally recognized standards and codes
+
 
 
 # Anonymization #
@@ -29,8 +25,14 @@
 # Statistics and National Accounts #
 
 * [United Nations List of Statistical Standards](http://unstats.un.org/unsd/iiss/List-of-Statistical-Standards.ashx) *-- a catalog of a) statistical classifications, b) definitions & concepts, and c) methodologies and procedures*
+* [UK Guidlines for Measuring Statistical Quality](http://www.ons.gov.uk/ons/guide-method/method-quality/quality/guidelines-for-measuring-statistical-quality/index.html)
+* [Quality of Statistical Output Checklist](http://www.cbs.nl/NR/rdonlyres/4119715F-7437-4379-9A70-90A0893F949E/0/2009ChecklistQualityofStatisticalOutput.pdf)
 * [World Bank Statistical Capacity Indicator](http://go.worldbank.org/UI0WGV6KW0)
-
+* IMF Guidance
+  * [SDDS](http://dsbb.imf.org/Pages/SDDS/Overview.aspx)
+  * [GDDS](http://dsbb.imf.org/Pages/GDDS/Home.aspx)
+  * [DQAF](http://dsbb.imf.org/Pages/DQRS/DQAF.aspx)
+  * [Reports on Observance of Standards & Codes](http://www.imf.org/external/NP/rosc/rosc.aspx) (ROSC) - summarize the extent to which countries observe certain internationally recognized standards and codes
 
 # Contracting Data #
 
