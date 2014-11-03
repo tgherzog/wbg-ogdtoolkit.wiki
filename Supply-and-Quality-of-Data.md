@@ -12,9 +12,13 @@
 
 ***
 
+*LINDA TO EDIT*
+
 This section provides guidance on the management and curation of data to ensure that they meet Open Data best practices, as well as the established standards of professional data communities. This section is specifically intdended for individuals and organizations that are involved in the production of data, such as government ministries and statistical agencies. It may also be interesting to data consumers who are interested in understanding how public data are produced.
 
 # General Standards of Quality #
+
+*LINDA TO EDIT: Keep in mind though that these definitions are verbatim or paraphrases of the original documents, and we probably shouldn't stray too much from them*
 
 While "quality" can be an ambiguous concept, the understanding of what quality means in the realm of data has been well defined for some time. EuroStat's [definition of quality in statistics](http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/ess%20quality%20definition.pdf) provides a set of 6 quality dimensions that, although originally intended for statistical data, can be applied to many types of data:
 
@@ -46,6 +50,8 @@ While the principles of quality above generally apply to all data types, the sta
 
 ## Statistics and National Accounts ##
 
+*TIM TO REVISE*
+
 National Accounts present the income, output and expenditure categories across an economy for various entities such as households, businesses and government. These statistics are generally produced and/or coordinated by National Statistics Offices (NSOs) in each country according to detailed standards and methodologies. 
 
 * [United Nations List of Statistical Standards](http://unstats.un.org/unsd/iiss/List-of-Statistical-Standards.ashx) *-- a catalog of a) statistical classifications, b) definitions & concepts, and c) methodologies and procedures*
@@ -60,12 +66,16 @@ National Accounts present the income, output and expenditure categories across a
 
 ## Contracts Data ##
 
+*LINDA TO REVISE*
+
 Contracting refers to the processes by which public institutions procure goods and services: for instance, data about issued tenders or requests for proposals (RFPs), contracts awarded, recipient firms, performance evaluation and completion.
 
 *This is a working in progress under the Open Contracting Partnership, which has developed a [set of principles](http://www.open-contracting.org/global_principles) and is working on a [data standard](http://www.open-contracting.org/open_contracting_data_standards).*
 
 
 ## Budget Data ##
+
+*LINDA TO REVISE*
 
 Budget data refer to public sector spending, disaggregated by level of government, functional or programmatic category, fiscal year and source of finance.
 
@@ -74,21 +84,29 @@ Budget data refer to public sector spending, disaggregated by level of governmen
 
 ## Transport Data ##
 
+*LINDA TO REVISE*
+
 Transport data may refer to high-level infrastructure, usage and capacity (extent of roads, number of vehicles in a population, fuel consumption). However, in this context transport data more often refers to data about public or mass transit, such as the availability of trains, buses, taxis and schedules.
 
 [General Transit Feed Specification](https://developers.google.com/transit/gtfs) (GTFS) defines a common format for public transportation schedules and associated geographic information. This allows users or developers to build apps such as <http://thetransitapp.com>
 
 # Geospatial Data #
 
+*TIM TO REVISE*
+
 Geospatial data identifies the geographic aspects of things, such as the location of buildings or polling locations, boundaries of neighborhoods and cities, or the location of forest concessions to name a very few.
 
 ## Microdata ##
+
+*LINDA TO REVISE - Let me know if it's too opaque*
 
 Microdata refer survey responses from individuals, households or businesses, one application of which is to produce aggregate statistics. Because there is an implicit (and often legal) expectation of confidentiality, microdata are subject to especially high standards concerning their distribution, and almost always undergo techniques to [anonymize the data](#anonymization).
 
 * [World Bank Microdata Practices & Tools](http://microdata.worldbank.org/index.php/practices-and-tools) *-- Methodologies for microdata*
 
 ## Aid Data ##
+
+*LINDA TO REVISE*
 
 Aid Data refer to the resources and activities through which institutions finance international development.
 
@@ -99,10 +117,14 @@ Aid Data refer to the resources and activities through which institutions financ
 
 ## Data Governance ##
 
+*TIM TO REVISE*
+
 * [Data Portal Quick-Setup Guides by data.gov.uk](http://data.gov.uk/category/tags/open-data-portal) *-- pertains generally to how datasets are managed and administered within a portal*
 
 
 ## Anonymization ##
+
+*TIM TO REVISE*
 
 * [Manual for statistical disclosure control (data anonymization) for
   microdata](http://neon.vb.cbs.nl/casc/Handbook.htm) *-- anonymization of statistics*
@@ -114,6 +136,7 @@ Aid Data refer to the resources and activities through which institutions financ
 
 ## Metadata ##
 
+*TIM TO REVISE*
 
 * [Data Documentation Initiative](http://www.ddialliance.org/)
 * [Dublin Core](http://dublincore.org/) and [DCAT](http://www.w3.org/TR/vocab-dcat/)
