@@ -62,7 +62,7 @@ National Accounts present the income, output and expenditure categories across a
 
 Contracting refers to the processes by which public institutions procure goods and services: for instance, data about issued tenders or requests for proposals (RFPs), contracts awarded, recipient firms, performance evaluation and completion.
 
-*This is a working in progress under the Open Contracting Partnership, which has developed a [set of principles](http://www.open-contracting.org/global_principles) and is working on a [data standard](http://www.open-contracting.org/open_contracting_data_standards).
+*This is a working in progress under the Open Contracting Partnership, which has developed a [set of principles](http://www.open-contracting.org/global_principles) and is working on a [data standard](http://www.open-contracting.org/open_contracting_data_standards).*
 
 
 ## Budget Data ##
