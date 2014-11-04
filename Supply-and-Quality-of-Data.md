@@ -111,7 +111,13 @@ Microdata refer survey responses from individuals, households or businesses, one
 Practices and tools
 Operating the Microdata Library involves the acquisition, preparation, documentation, cataloging, dissemination and preservation of datasets and their associated material describing how the data were collected and compiled - the metadata. For all these tasks, we follow agreed international standards and good practices.
 
+Initially, preparing datasets for inclusion in the Microdata Library has focused on datasets managed or held by the World Bank and a few other agencies where the preparation, documentation and cataloging have been carried out in accordance with the Data Documentation Initiative (DDI) standard. The World Bank datasets consist of household surveys - carried out for specific operations, for example, to complete an impact evaluation, evaluate the impact, research studies, and surveys carried out as part of the living standard measurement study (LSMS) - and other surveys carried out as part of global programs to assess the impact of migration and to monitor the investment climate.
 
+The policy in developing the Library has been to only include those data sets where complete metadata are available and where access to data sets can also be provided. Procedures for getting access to the data are set out in the Terms of Use. For those data sets held and managed by the World Bank, open access will be provided as far as possible in line with the open data initiative. For other datasets, where the Bank does not have ownership of the data, the procedures for obtaining access and the conditions of use are determined by the owner.
+
+The Library will continue to acquire new data sets for inclusion as they become available and as other agencies are prepared to publish metadata in the catalog.
+
+Future acquisitions will focus on the backlog of datasets held and managed by the World Bank and discussions will be held with other dataset owners to identify material that will be suitable for inclusion. It is expected that new acquisitions will be added to the Library on a regular basis.
 
 ## Aid Data ##
 
