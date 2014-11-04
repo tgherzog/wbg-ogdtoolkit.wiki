@@ -103,9 +103,6 @@ Project Principles
 
 OpenSpending is guided by its community principles.
 
-    Open materials. All material created within the project will be open data and open content built with open tools. All project data is made available under the Open Database License or another Open Data Commons license.
-    Open community. Anyone interested in financial data can contribute. We’re friendly to newcomers and old hands alike—everyone was new once, and we value all levels of experience.
-    Doing. Our focus is on the concrete, not the abstract, and on making rather than theorizing.
 
 
 ## Transport Data ##
