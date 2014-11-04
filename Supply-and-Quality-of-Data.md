@@ -44,7 +44,7 @@ A similar set of dimensions, published in the [Project Open Data document](http:
 
 # Data Standards #
 
-While the principles of quality above generally apply to all data types, the standards and details by which data are produced and evaluated vary according to the type of data in question. The sections below summarize the standards relevant to each data type.
+While the principles of quality described in the previous paragraphs generally apply to all data types, the standards and details by which data are produced and evaluated vary according to the type of data in question. The following sections summarize the standards relevant to each data type.
 
 
 
@@ -68,9 +68,9 @@ National Accounts present the income, output and expenditure categories across a
 
 *LINDA TO REVISE*
 
-Contracting refers to the processes by which public institutions procure goods and services: for instance, data about issued tenders or requests for proposals (RFPs), contracts awarded, recipient firms, performance evaluation and completion.
+Contracting refers to the processes by which public institutions procure goods and services, for example, data about issued tenders or requests for proposals (RFPs), contracts awarded, recipient firms, performance evaluation and completion.
 
-*This is a working in progress under the Open Contracting Partnership, which has developed a [set of principles](http://www.open-contracting.org/global_principles) and is working on a [data standard](http://www.open-contracting.org/open_contracting_data_standards).*
+*This is a work in progress under the Open Contracting Partnership, which has developed a [set of principles](http://www.open-contracting.org/global_principles) and is working on a [data standard](http://www.open-contracting.org/open_contracting_data_standards).*
 
 
 ## Budget Data ##
