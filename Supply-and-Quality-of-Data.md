@@ -14,7 +14,7 @@
 
 *LINDA TO EDIT*
 
-This section provides guidance on the management and curation of data to ensure that they meet Open Data best practices, as well as the established standards of professional data communities. It is intended for individuals and organizations that are involved in the production of data, such as government ministries and statistical agencies, but data consumers who want to understand how public data are produced may also find this section informative.
+This section provides guidance on the management and curation of data to ensure that they meet Open Data best practices and the established standards of professional data communities. It is intended for individuals and organizations involved in the production of data, such as government ministries and statistical agencies, but data consumers who want to understand how public data are produced also may find this section informative.
 
 # General Standards of Quality #
 
@@ -98,20 +98,12 @@ Geospatial data identifies the geographic aspects of things, such as the locatio
 
 *LINDA TO REVISE - Let me know if it's too opaque*
 
-Microdata refer survey responses from individuals, households or businesses, one application of which is to produce aggregate statistics. Because there is an implicit (and often legal) expectation of confidentiality, microdata are subject to especially high standards concerning their distribution, and almost always undergo techniques to [anonymize the data](#anonymization).
+Microdata are survey responses from individuals, households or businesses, one application of which is to produce aggregate statistics. Because there is an implicit and often legal expectation of confidentiality, microdata are subject to especially high standards concerning their distribution, and almost always undergo techniques to [anonymize the data](#anonymization).
 
 * [World Bank Microdata Practices & Tools](http://microdata.worldbank.org/index.php/practices-and-tools) *-- Methodologies for microdata*
+Operating the World Bank Microdata Library involves the acquisition, preparation, documentation, cataloging, dissemination and preservation of datasets and their associated material describing how the data were collected and compiled -- i.e., the metadata. For these tasks, The Bank follows agreed international standards and good practices. Initially, preparing datasets for inclusion in the Microdata Library focused on datasets managed or held by the Bank and a few other agencies where the preparation, documentation and cataloging were carried out in accordance with the Data Documentation Initiative (DDI) standard. The Bank datasets consist of household surveys - carried out for specific operations, for example, to complete an impact evaluation, evaluate the impact, research studies, and surveys carried out as part of the living standard measurement study (LSMS) - and other surveys carried out as part of global programs to assess the impact of migration and to monitor the investment climate.
 
-Practices and tools
-Operating the Microdata Library involves the acquisition, preparation, documentation, cataloging, dissemination and preservation of datasets and their associated material describing how the data were collected and compiled - the metadata. For all these tasks, we follow agreed international standards and good practices.
-
-Initially, preparing datasets for inclusion in the Microdata Library has focused on datasets managed or held by the World Bank and a few other agencies where the preparation, documentation and cataloging have been carried out in accordance with the Data Documentation Initiative (DDI) standard. The World Bank datasets consist of household surveys - carried out for specific operations, for example, to complete an impact evaluation, evaluate the impact, research studies, and surveys carried out as part of the living standard measurement study (LSMS) - and other surveys carried out as part of global programs to assess the impact of migration and to monitor the investment climate.
-
-The policy in developing the Library has been to only include those data sets where complete metadata are available and where access to data sets can also be provided. Procedures for getting access to the data are set out in the Terms of Use. For those data sets held and managed by the World Bank, open access will be provided as far as possible in line with the open data initiative. For other datasets, where the Bank does not have ownership of the data, the procedures for obtaining access and the conditions of use are determined by the owner.
-
-The Library will continue to acquire new data sets for inclusion as they become available and as other agencies are prepared to publish metadata in the catalog.
-
-Future acquisitions will focus on the backlog of datasets held and managed by the World Bank and discussions will be held with other dataset owners to identify material that will be suitable for inclusion. It is expected that new acquisitions will be added to the Library on a regular basis.
+The policy in developing the Library has been to only include those data sets where complete metadata are available and access to data sets can be provided. Procedures for getting access to the data are set out in the Terms of Use. For those data sets held and managed by the World Bank, open access will be provided as far as possible in line with the open data initiative. For other datasets, where the Bank does not have ownership of the data, the procedures for obtaining access and the conditions of use are determined by the owner. Future acquisitions will focus on the backlog of datasets held and managed by the World Bank and discussions will be held with other dataset owners to identify material that will be suitable for inclusion. 
 
 ## Aid Data ##
 
@@ -121,9 +113,7 @@ Aid Data refer to the resources and activities through which institutions financ
 
 * [IATI](http://www.aidtransparency.net/)
 
-Developing countries face huge challenges in accessing up-to-date information about aid, development and humanitarian flows – information that they need to plan and manage those resources effectively. Similarly, citizens in developing countries and in donor countries lack the information they need to hold their governments to account for the use of those resources. IATI aims to address these challenges by making information about aid spending easier to access, use and understand.
-
-IATI is a voluntary, multi-stakeholder initiative that seeks to improve the transparency of aid, development and humanitarian resources in order to increase their effectiveness in tackling poverty. IATI brings together donor and recipient countries, civil society organisations and other experts in aid information who share the aspirations of the original IATI Accra Statement and are committed to working together to increase the transparency of aid.
+Developing countries face huge challenges in accessing up-to-date information about aid, development and humanitarian flows –- information that they need to plan and manage those resources effectively. Similarly, citizens in developing countries and donor countries lack the information they need to hold their governments to account for the use of those resources. IATI addresses these challenges by making information about aid spending easier to access, use and understand. IATI is a voluntary, multi-stakeholder initiative that seeks to improve the transparency of aid, development and humanitarian resources to increase their effectiveness in tackling poverty. IATI brings together donor and recipient countries, civil society organizations and other experts in aid information who share the aspirations of the original IATI Accra Statement and are committed to working together to increase the transparency of aid.
 
 
 # More Guidance on Quality and Techniques #
