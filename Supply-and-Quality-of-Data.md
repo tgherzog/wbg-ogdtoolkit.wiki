@@ -108,6 +108,11 @@ Microdata refer survey responses from individuals, households or businesses, one
 
 * [World Bank Microdata Practices & Tools](http://microdata.worldbank.org/index.php/practices-and-tools) *-- Methodologies for microdata*
 
+Practices and tools
+Operating the Microdata Library involves the acquisition, preparation, documentation, cataloging, dissemination and preservation of datasets and their associated material describing how the data were collected and compiled - the metadata. For all these tasks, we follow agreed international standards and good practices.
+
+
+
 ## Aid Data ##
 
 *LINDA TO REVISE*
