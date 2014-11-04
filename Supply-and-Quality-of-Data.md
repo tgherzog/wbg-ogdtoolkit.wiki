@@ -77,7 +77,8 @@ National Accounts present the income, output and expenditure categories across a
 
 Budget data refer to public sector spending, disaggregated by level of government, functional or programmatic category, fiscal year and source of finance.
 
-* [BOOST](http://wbi.worldbank.org/boost/boost-initiative)
+
+* [BOOST Initiative](http://wbi.worldbank.org/boost/boost-initiative) -- (applies to budget data, too) a comprehensive public spending database established in 57 countries, the BOOST initiative is a Bank-wide collaborative effort to facilitate access to budget data, help build open budgets and improve decision-making processes, transparency and accountability. The BOOST platform uses government data and a 26-digit template to make highly granular fiscal data easier to understand and accessible to key users such as legislatures and civil society. Expenditure data are distributed on core fiscal dimensions (i.e., admin, function, economic, fund sources, economic type) and can be linked with additional datasets to support broader efficiency and equity analyses. 
 * <http://community.openspending.org>
 
 ## Transport Data ##
