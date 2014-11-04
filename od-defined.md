@@ -1,10 +1,4 @@
->This section discusses the legal/technical dimensions of the definition of Open Data. It will be a slightly expanded version of the current “What is Open Data” section, incorporating more recent work from the [Catalog Handbook](http://tgherzog.github.io/wbg-catalog-manual/#definition), with related links to examples of specific legal policies and more information on technical formats.
-
->[Original content here](http://data.worldbank.org/about/open-government-data-toolkit/knowledge-repository#what_is_open_data)
-
-***
-
-The term “Open Data” has a [very precise meaning](http://opendefinition.org). Data or content is open if anyone is free to use, reuse or redistribute it, subject, at most, to measures that preserve provenance and openness.
+The term "Open Data" has a [very precise meaning](http://opendefinition.org). Data or content is open if anyone is free to use, reuse or redistribute it, subject, at most, to measures that preserve provenance and openness.
 
 There are two dimensions of data openness: 
 

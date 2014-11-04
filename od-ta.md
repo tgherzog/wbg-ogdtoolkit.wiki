@@ -1,10 +1,3 @@
-> Restructure this section  as follows:
-> 1. Organizations that provide technical assistance (WB, POD, OKFN, ODI), plus the Open Data Roster of Experts (with an explanation)
-> 2. Organizations that provide financial support; include direct links to project pages or relevant materials
-
-> [Original content here](http://data.worldbank.org/about/open-government-data-toolkit/knowledge-repository#help)
-
-****
 
 
 ## Technical Assistance Providers ##

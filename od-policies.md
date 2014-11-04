@@ -1,13 +1,3 @@
-> This section will be reorganized as follows:
-
-> 1. Short background defining an Open Data policy and its significance
-> 2. Links to discussions and guidance of Open Data policies, such as Sunlight Foundation, New Zealand and Socrata
-> 3. Links to examples of Open Data policies, such as UK, Project Open Data (US) and Boston
-> 4. Basic “template” for an Open Data policy
-
-> [Original content here](http://data.worldbank.org/about/open-government-data-toolkit/knowledge-repository#approaches)
-
-***
 
 Open Data policies serve two groups of users: Governments and other "supply-side" organizations on one side, and citizens and other data consumers on another. Each group gains distinct benefits and assistance from Open Data policies. For governments, ministries and supply-side organizations, they provide guidance, instructions, requirements and tools for implementing Open Data. Policies often spell out which types of data may *not* be considered open and why, and how to safeguard sensitive information. They may also establish governance of the Open Data initiative, describe inter-agency working groups, and provide points of contact.
 

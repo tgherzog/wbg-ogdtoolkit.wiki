@@ -1,13 +1,3 @@
-> Original content here
-
-> This section replaces “Open Data Applications” and will be reorganized as follows:
-
-> 1. Short background that summarizes why use cases and “apps” are important; how governments make their Open Data “application friendly;” includes link to “Demand & Engagement,” which in turn would cover competitions
-> 2. Application examples sorted by sectors: environment, public budgeting, health, education, agriculture, etc.
-> 3. Possibly a separate section for mobile apps
-> 4. Possibly a separate section for (sector independent) data visualizations
-
-***
 
 For Open Data to have impact and value, it must be put to use. Hence, making data usable is a vital component of a successful Open Data initiative. Usable data frequently share several important features, including [machine readability](#LINK-open-data-defined), [clear licensing](#LINK-open-data-defined) and [complete metadata](#LINK-supply-and-quality).
 

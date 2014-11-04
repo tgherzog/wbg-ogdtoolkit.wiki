@@ -1,6 +1,3 @@
-> This section will be a standard FAQs of common questions and concise answers with links to other Toolkit and external resources. This can be developed based on the FAQs sections in various Open Data guidelines.
-
-*****
 
 #### Q. What is the difference between “open data” and “open source”?
 
@@ -12,4 +9,4 @@ A. No. Some date that calls itself publicly available is available only to quali
 
 #### Q. What are the minimum software and hardware/technical requirements to set up an Open Data platform?
 
-A. TBD
+A. *TBD*

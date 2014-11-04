@@ -1,17 +1,26 @@
-> This section starts by defining a catalog and its role in an Open Data program, and explains why governments may have more than one catalog for different types or sources of data and how they are typically linked. Includes summary discussions/links of different kinds of catalogs (e.g., country, ministerial, city, state, sector) with a longer list of other catalogs sorted by category.
 
-> [Original content here](http://data.worldbank.org/about/open-government-data-toolkit/knowledge-repository#examples)
+The data catalog is the centerpiece of any Open Data initiative. At a minimum, catalogs allow users to easily search for
+and download available datasets in Open Data formats; display terms of use (i.e., licensing) clearly; and provide
+attribution, metadata and other documentation. Catalogs typically have many other features, as discussed in [Technology
+Options](#LINK).
 
+Governments and entities with more than one data catalog for different types or sources of data can link their catalogs.
+A data catalog may cover a single city or agency, or it may span an entire government and include multiple agencies.
+Catalogs can incorporate separate, smaller catalogs through a process called federation, in which a catalog can
+automatically read and update its metadata from external sources. For instance, a government-wide data catalog may
+incorporate individually managed catalogs from several different ministries or agencies.
 
-***
+Country-level data catalogs contain data at the national level and below, and are often federated. City and subnational
+catalogs are similar in design but with a smaller scope. Individual agencies or sectors may operate their own data
+catalogs with a specific thematic focus. Other catalogs contain specific kinds of data, such as statistical indicators,
+geospatial data or microdata, such as business and household surveys. Federated catalogs facilitate this kind of
+segmentation while ensuring that users can find all available data in a single place.
 
-The data catalog is the centerpiece of any Open Data initiative. At a minimum, catalogs allow users to easily search for and download available datasets in Open Data formats; display terms of use (i.e., licensing) clearly; and provide attribution, metadata and other documentation. Catalogs typically have many other features, as discussed in [Technology Options](#LINK).
-
-Governments and entities with more than one data catalog for different types or sources of data can link their catalogs. A data catalog may cover a single city or agency, or it may span an entire government and include multiple agencies. Catalogs can incorporate separate, smaller catalogs through a process called federation, in which a catalog can automatically read and update its metadata from external sources. For instance, a government-wide data catalog may incorporate individually managed catalogs from several different ministries or agencies.
-
-Country-level data catalogs contain data at the national level and below, and are often federated. City and subnational catalogs are similar in design but with a smaller scope. Individual agencies or sectors may operate their own data catalogs with a specific thematic focus. Other catalogs contain specific kinds of data, such as statistical indicators, geospatial data or microdata, such as business and household surveys. Federated catalogs facilitate this kind of segmentation while ensuring that users can find all available data in a single place.
-
-Following are some examples of Open Data catalogs grouped by size (national, state, agency, etc.) or subject. These lists are not intended to be complete, as the total number of official Open Data catalogs runs well into the hundreds. More examples can be found at [data.gov](https://www.data.gov/open-gov/), the [Open Data Census](http://national.census.okfn.org/) and the [Open Data Barometer](http://www.opendataresearch.org/project/2013/odb).
+Following are some examples of Open Data catalogs grouped by size (national, state, agency, etc.) or subject. These
+lists are not intended to be complete, as the total number of official Open Data catalogs runs well into the hundreds.
+More examples can be found at [data.gov](https://www.data.gov/open-gov/), the [Open Data
+Census](http://national.census.okfn.org/) and the [Open Data
+Barometer](http://www.opendataresearch.org/project/2013/odb).
 
 ## Country Catalogs
 
