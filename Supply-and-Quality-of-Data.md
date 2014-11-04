@@ -14,30 +14,30 @@
 
 *LINDA TO EDIT*
 
-This section provides guidance on the management and curation of data to ensure that they meet Open Data best practices, as well as the established standards of professional data communities. This section is specifically intdended for individuals and organizations that are involved in the production of data, such as government ministries and statistical agencies. It may also be interesting to data consumers who are interested in understanding how public data are produced.
+This section provides guidance on the management and curation of data to ensure that they meet Open Data best practices, as well as the established standards of professional data communities. It is intended for individuals and organizations that are involved in the production of data, such as government ministries and statistical agencies, but data consumers who want to understand how public data are produced may also find this section informative.
 
 # General Standards of Quality #
 
 *LINDA TO EDIT: Keep in mind though that these definitions are verbatim or paraphrases of the original documents, and we probably shouldn't stray too much from them*
 
-While "quality" can be an ambiguous concept, the understanding of what quality means in the realm of data has been well defined for some time. EuroStat's [definition of quality in statistics](http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/ess%20quality%20definition.pdf) provides a set of 6 quality dimensions that, although originally intended for statistical data, can be applied to many types of data:
+While "quality" can be an ambiguous concept, the understanding of what quality means in the realm of data has been well defined for some time. EuroStat's [definition of quality in statistics](http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/ess%20quality%20definition.pdf) provides a set of six quality dimensions that originally defined statistical data, but can also be applied to many other types of data:
 
 * **Relevance:**  the degree to which statistics meet current and potential users’ needs.
 * **Accuracy and Reliability:** the degree to which data are free of errors arising from various factors. In the context of statistics, accuracy means the closeness of the estimated value to that of the true (unknown) value in the population.
 * **Timeliness and Punctuality:** how soon the data are published relative to what they measure, and how closely data updates adhere to the intended publication schedule.
-* **Accessibility and Clarity:** the ease with which users can access the data, and the degree to which they are explained through metadata.
-* **Comparability:** the degree to which data can be compared across time, regions, or other domains.
+* **Accessibility and Clarity:** the ease with which users can access the data and the degree to which they are explained through metadata.
+* **Comparability:** the degree to which data can be compared across time, regions or other domains.
 * **Coherence:** the degree to which data comport to recognized definitions and methodologies.
 
-A similar set of dimensions, published in the [Project Open Data document](http://project-open-data.github.io/principles), can be used to understand quality specifically in the context of Open Data:
+A similar set of dimensions, published in the [Project Open Data document](http://project-open-data.github.io/principles), can be used to understand quality, specifically in the context of Open Data:
 
-* **Public:** government data are treated with a presumption that favors openness to the extent permitted by law and subject to privacy, confidentiality, security, or other valid restrictions.
-* **Accessible:** Open data are made available in convenient, modifiable, and open formats that can be retrieved, downloaded, indexed, and searched.
-* **Described:** Open data are described fully so that consumers of the data have sufficient information to understand their strengths, weaknesses, analytical limitations, security requirements, as well as how to process them.
-* **Reusable:** Open data are made available under an open license that places no restrictions on their use.
-* **Complete:** Open data are published in primary forms (i.e., as collected at the source), with the finest possible level of granularity that is practicable and permitted by law and other requirements.
-* **Timely:** Open data are made available as quickly as necessary to preserve the value of the data.
-* **Managed Post-Release:** A point of contact is designated to assist with data use and to respond to complaints about adherence to these open data requirements.
+* **Public:** government data are treated with a presumption that favors openness to the extent permitted by law and subject to privacy, confidentiality, security or other valid restrictions.
+* **Accessible:** Open Data are made available in convenient, modifiable and open formats that can be retrieved, downloaded, indexed and searched.
+* **Described:** Open Data are described fully so that consumers of the data have sufficient information to understand their strengths, weaknesses, analytical limitations and security requirements, as well as how to process them.
+* **Reusable:** Open Data are made available under an open license that places no restrictions on their use.
+* **Complete:** Open Data are published in primary forms (i.e., as collected at the source), with the finest possible level of granularity that is practicable and permitted by law and other requirements.
+* **Timely:** Open Data are made available as quickly as necessary to preserve the value of the data.
+* **Managed Post-Release:** A point of contact is designated to assist with data use and respond to complaints about adherence to these Open Data requirements.
 
 
 
