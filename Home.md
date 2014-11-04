@@ -8,13 +8,13 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
   * [Open Data Defined](od-defined)
   * [Benefits of Open Data](od-benefits)
   * [Examples of Open Data Catalogs](od-examples)
-  * [[Uses of Open Data]]
-  * [[Open Data Policies]]
+  * [Uses of Open Data](od-uses)
+  * [Open Data Policies](od-policies)
   * [[Open Data Cookbook]]
-  * [[Open Data Learning Resources]]
-  * [[Technical Assistance for Open Data]]
-  * [[Open Data FAQs]]
-* [[Technology Options]]
+  * [Open Data Learning Resources](od-learning)
+  * [Technical Assistance for Open Data](od-ta)
+  * [Open Data FAQs](od-faq)
+* [[Technology Options]
 * [[Demand and Engagement]]
 * [[Supply and Quality of Data]]
 * [[Readiness Assessment Tool]]
