@@ -78,16 +78,10 @@ National Accounts present the income, output and expenditure categories across a
 Budget data refer to public sector spending, disaggregated by level of government, functional or programmatic category, fiscal year and source of finance.
 
 * [BOOST](http://wbi.worldbank.org/boost/boost-initiative) -- a comprehensive public spending database established in 57 countries, the BOOST initiative is a Bank-wide collaborative effort to facilitate access to budget data, help build open budgets and improve decision-making processes, transparency and accountability. The BOOST platform uses government data and a 26-digit template to make highly granular fiscal data easier to understand and accessible to key users such as legislatures and civil society. Expenditure data are distributed on core fiscal dimensions (i.e., admin, function, economic, fund sources, economic type) and can be linked with additional datasets to support broader efficiency and equity analyses. 
-Although the content of each BOOST is country-specific, all BOOSTs have some common features. Each database typically contains information on the approved budget, revised budget and actual expenditure amounts broken down by government level; administrative unit; economic classification; financing source (budget revenue, domestic or foreign borrowing, etc.) and other categories. BOOST can also serve a powerful tool for building open budgets, by making budget data accessible to key users in a consistent and readily understood framework. This provides a key asset for enhancing accountability.
 
-* <http://community.openspending.org>
-OpenSpending exists to “map the money worldwide” – that is, to track and analyse public financial information globally. Concretely, OpenSpending is:
+Although the content of each BOOST is country-specific, all share some common features. Each database typically contains information on the approved budget, revised budget and actual expenditure amounts broken down by government level; administrative unit; economic classification; financing source (budget revenue, domestic or foreign borrowing, etc.) and other categories. BOOST can also serve a powerful tool for building open budgets, by making budget data accessible to key users in a consistent and readily understood framework. This provides a key asset for enhancing accountability.
 
-    A central, high-quality, open database of public financial information, including budgets, spending, balance sheets, procurement etc
-    A community of users and contributors to this database
-    A set of open resources providing technical, fiscal, and political understanding necessary to work with financial information.
-
-The OpenSpending database is a resource for the many individuals and groups who wish to discuss and investigate public financial information, including journalists, academics, campaigners, and more.
+* <http://community.openspending.org> - OpenSpending tracks and analyzes public financial information globally. OpenSpending is a central, high-quality, open database of public financial information, including budgets, spending, balance sheets and procurement; a community of users and contributors to this database; and a set of open resources providing technical, fiscal and political understanding necessary to work with financial information. The OpenSpending database is a resource for individuals and groups who wish to discuss and investigate public financial information, including journalists, academics and campaigners.
 
 
 ## Transport Data ##
