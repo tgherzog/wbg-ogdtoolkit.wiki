@@ -90,6 +90,10 @@ Transport data may refer to high-level infrastructure, usage and capacity (exten
 
 [General Transit Feed Specification](https://developers.google.com/transit/gtfs) (GTFS) defines a common format for public transportation schedules and associated geographic information. This allows users or developers to build apps such as <http://thetransitapp.com>
 
+GTFS is common format for public transportation schedules and associated geographic information. GTFS "feeds" allow public transit agencies to publish transt data and developers to write applications in an interoperable way.
+
+A GTFS feed is composed of a series of text files collected in a ZIP file. Each file models a particular aspect of transit information: stops, routes, trips, and other schedule data. The details of each file are defined in the GTFS reference. An example feed can be found in the GTFS examples. A transit agency can produce a GTFS feed to share their public transit information with developers, who write tools that consume GTFS feeds to incorporate public transit information into their applications. GTFS can be used to power trip planners, time table publishers, and a variety of applications, too diverse to list here, that use public transit information in some way.
+
 # Geospatial Data #
 
 *TIM TO REVISE*
