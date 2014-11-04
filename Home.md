@@ -5,9 +5,9 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
 * [[Landing Page]]
 * [[Open Data in a Nutshell]]
 * Open Data Essentials
-  * [[Open Data Defined]]
-  * [[Benefits of Open Data]]
-  * [[Examples of Open Data Catalogs]]
+  * [Open Data Defined](od-defined)
+  * [Benefits of Open Data](od-benefits)
+  * [Examples of Open Data Catalogs](od-examples)
   * [[Uses of Open Data]]
   * [[Open Data Policies]]
   * [[Open Data Cookbook]]
