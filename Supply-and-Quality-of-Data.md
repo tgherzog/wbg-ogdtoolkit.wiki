@@ -116,6 +116,10 @@ Aid Data refer to the resources and activities through which institutions financ
 
 * [IATI](http://www.aidtransparency.net/)
 
+Developing countries face huge challenges in accessing up-to-date information about aid, development and humanitarian flows – information that they need to plan and manage those resources effectively. Similarly, citizens in developing countries and in donor countries lack the information they need to hold their governments to account for the use of those resources. IATI aims to address these challenges by making information about aid spending easier to access, use and understand.
+
+IATI is a voluntary, multi-stakeholder initiative that seeks to improve the transparency of aid, development and humanitarian resources in order to increase their effectiveness in tackling poverty. IATI brings together donor and recipient countries, civil society organisations and other experts in aid information who share the aspirations of the original IATI Accra Statement and are committed to working together to increase the transparency of aid.
+
 
 # More Guidance on Quality and Techniques #
 
