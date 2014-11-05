@@ -44,7 +44,7 @@ A similar set of dimensions, published in the [Project Open Data document](http:
 
 # Data Standards #
 
-While the principles of quality described in the previous paragraphs generally apply to all data types, the standards and details by which data are produced and evaluated vary according to the type of data in question. The following sections summarize the standards relevant to each data type.
+While the principles of quality described in the previous paragraphs generally apply to all data types, the standards and details by which data are produced and evaluated vary according to the type of data. The following sections summarize the standards relevant to each data type.
 
 
 
