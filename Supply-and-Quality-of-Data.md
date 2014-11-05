@@ -12,15 +12,11 @@
 
 ***
 
-*LINDA TO EDIT*
-
-This section provides guidance on the management and curation of data to ensure that they meet Open Data best practices and the established standards of professional data communities. It is intended for individuals and organizations involved in the production of data, such as government ministries and statistical agencies, but data consumers who want to understand how public data are produced also may find this section informative.
+This section provides guidance on the management and curation of data to ensure that they meet Open Data best practices and the established standards of professional data communities. It is intended for individuals and organizations involved in the production of data, such as government ministries and statistical agencies, but data consumers who want to understand how public data are produced may also find this section useful.
 
 # General Standards of Quality #
 
-*LINDA TO EDIT: Keep in mind though that these definitions are verbatim or paraphrases of the original documents, and we probably shouldn't stray too much from them*
-
-While "quality" can be an ambiguous concept, the understanding of what quality means in the realm of data has been well defined for some time. EuroStat's [definition of quality in statistics](http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/ess%20quality%20definition.pdf) provides a set of six quality dimensions that originally defined statistical data, but can also be applied to many other types of data:
+While "quality" can be an ambiguous concept, what quality means in the context of data has been well defined for some time. EuroStat's [definition of quality in statistics](http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/ess%20quality%20definition.pdf) provides a set of six quality dimensions that originally defined statistical data, but can also be applied to many other types of data:
 
 * **Relevance:**  the degree to which statistics meet current and potential users’ needs.
 * **Accuracy and Reliability:** the degree to which data are free of errors arising from various factors. In the context of statistics, accuracy means the closeness of the estimated value to that of the true (unknown) value in the population.
@@ -31,20 +27,20 @@ While "quality" can be an ambiguous concept, the understanding of what quality m
 
 A similar set of dimensions, published in the [Project Open Data document](http://project-open-data.github.io/principles), can be used to understand quality, specifically in the context of Open Data:
 
-* **Public:** government data are treated with a presumption that favors openness to the extent permitted by law and subject to privacy, confidentiality, security or other valid restrictions.
-* **Accessible:** Open Data are made available in convenient, modifiable and open formats that can be retrieved, downloaded, indexed and searched.
-* **Described:** Open Data are described fully so that consumers of the data have sufficient information to understand their strengths, weaknesses, analytical limitations and security requirements, as well as how to process them.
-* **Reusable:** Open Data are made available under an open license that places no restrictions on their use.
-* **Complete:** Open Data are published in primary forms (i.e., as collected at the source), with the finest possible level of granularity that is practicable and permitted by law and other requirements.
-* **Timely:** Open Data are made available as quickly as necessary to preserve the value of the data.
-* **Managed Post-Release:** A point of contact is designated to assist with data use and respond to complaints about adherence to these Open Data requirements.
+* **Public:** the degree to which government data are treated with a presumption that favors openness to the extent permitted by law and subject to privacy, confidentiality, security or other valid restrictions.
+* **Accessible:** the degree to which Open Data are made available in convenient, modifiable and open formats that can be retrieved, downloaded, indexed and searched.
+* **Described:** how fully Open Data are described so that consumers of the data have sufficient information to understand their strengths, weaknesses, analytical limitations and security requirements, as well as how to process them.
+* **Reusable:** whether Open Data are made available under an open license that places no restrictions on their use.
+* **Complete:** whether Open Data are published in primary forms (i.e., as collected at the source), with the finest possible level of granularity that is practicable and permitted by law and other requirements.
+* **Timely:** how soon Open Data are made available so as to preserve their value.
+* **Managed Post-Release:** whether a point of contact is designated to assist with data use and respond to complaints about adherence to these Open Data requirements.
 
 
 
 
 # Data Standards #
 
-While the principles of quality described in the previous paragraphs generally apply to all data types, the standards and details by which data are produced and evaluated vary according to the type of data in question. The following sections summarize the standards relevant to each data type.
+While the principles of quality described in the previous sections generally apply to all data types, the standards and details by which data are produced and evaluated vary according to the type of data. The following sections summarize the standards relevant to each data type.
 
 
 
@@ -66,29 +62,29 @@ National Accounts present the income, output and expenditure categories across a
 
 ## Contracts Data ##
 
-*LINDA TO REVISE*
 
-"Contracting" refers to the processes by which public institutions procure goods and services. Contracting data includes information on issued tenders or requests for proposals (RFPs), contracts awarded, performance evaluation and completion and more. To encourage best practices in disclosure in public contracting, the Open Contracting Partnership developed a [set of principles](http://www.open-contracting.org/global_principles), which can be adapted to specific sector and local contexts, and a [data standard](http://www.open-contracting.org/open_contracting_data_standards), which is a work in progress. The principles make contracting more competitive and fair, support global transparency and open government movements, and guide governments and stakeholders in data disclosure to enable understanding, effective monitoring, efficient performance and accountability for outcomes. The data standard will offer tools and services to improve access to connected -- not disjointed -- contracting data.
+"Contracting" refers to the processes by which public institutions procure goods and services. Contracting data includes information on issued tenders or requests for proposals (RFPs), contracts awarded, performance evaluation and completion and more.
+
+To encourage best practices in disclosure in the public contracting sector, the [Open Contracting Partnership](http://www.open-contracting.org) developed a [set of principles](http://www.open-contracting.org/global_principles) that can be adapted to specific sector and local contexts. These principles are designed to make contracting more competitive and fair, support global transparency and open government movements, and guide governments and stakeholders in data disclosure to enable understanding, effective monitoring, efficient performance and accountability for outcomes. The Partnership is also developing a [data standard](http://www.open-contracting.org/open_contracting_data_standards), which will offer tools and services to improve access to connected -- not disjointed -- contracting data.
 
 
 ## Budget Data ##
 
-*LINDA TO REVISE*
 
-Budget data refer to public sector spending, disaggregated by level of government, functional or programmatic category, fiscal year and source of finance.
+Budget data refer to public sector spending, disaggregated by level of government, functional or programmatic category, fiscal year and source of finance. There are two initiatives that provide good examples for how to produce budget data consistent with Open Data best practices:
 
-* [BOOST](http://wbi.worldbank.org/boost/boost-initiative) -- a comprehensive public spending database established in 57 countries, the BOOST initiative is a Bank-wide collaborative effort to facilitate access to budget data and improve decision-making processes and transparency. The BOOST platform uses government data and a 26-digit template to make highly granular fiscal data easier to understand and accessible to key users such as legislatures and civil society. Expenditure data are distributed on core fiscal dimensions, such as function, economic and fund sources, and can be linked with additional datasets to support broader efficiency and equity analyses. BOOST is also used for building open budgets, by making budget data accessible to key users in a consistent and readily understood framework, which helps enhance accountability.
+* [BOOST](http://wbi.worldbank.org/boost/boost-initiative): a Bank-wide collaborative effort to facilitate access to budget data and improve decision-making processes and transparency. The BOOST initiative is a comprehensive public spending database established in 57 countries that uses government data and a 26-digit template to make highly granular fiscal data understandable and accessible to key users such as legislatures and civil society. Expenditure data are distributed on core fiscal dimensions, such as function, economic and fund sources, and can be linked with additional datasets to support broader efficiency and equity analyses. BOOST is also used for building open budgets and enhancing accountability by making budget data accessible to users in a consistent and readily understood framework.
 
-* <http://community.openspending.org> -  OpenSpending is a central, high-quality, open database comprised of public financial information, including budgets, spending and balance sheets; a community of users and contributors to this database; and a set of open resources providing technical, fiscal and political understanding necessary to work with financial information. OpenSpending tracks and analyzes public financial information globally, and its database is a resource for journalists, academics, campaigners and others to discuss and investigate public financial information.
+* [OpenSpending](http://community.openspending.org): a central, high-quality, open database comprised of public financial information including budgets, spending and balance sheets; a community of users and contributors; and a set of open resources providing the technical, fiscal and political understanding needed to work with financial data. OpenSpending tracks and analyzes public financial information globally, and its database is a resource for journalists, academics, campaigners and others to discuss and investigate public financial information.
 
 
 ## Transport Data ##
 
-*LINDA TO REVISE*
+Transport data can provide information on high-level infrastructure, usage and capacity (i.e., extent of roads, number of vehicles in a population, fuel consumption). In this context, however, transport data is related to public or mass transit, such as the availability of trains, buses, taxis and schedules.
 
-Transport data can be defined as information on high-level infrastructure, usage and capacity (i.e., extent of roads, number of vehicles in a population, fuel consumption). In the context of this section, however, transport data is related to public or mass transit, such as the availability of trains, buses, taxis and schedules. [General Transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs) developed a common format, or "feed," [** is this true -- format = feed?] that allows public transit agencies to publish transportation schedules and data and associated geographic information. A GTFS feed consists of a series of text files collected in a ZIP file. Each file models a particular aspect of transit information -- stops, routes, trips and other schedule data -- and defines details of each file. A transit agency can also produce a GTFS feed to share public transit information with developers, who write tools that consume these feeds to incorporate public transit information into applications, such as <http://thetransitapp.com>, in an interoperable way. 
+Transport data producers should be familiar with the [General Transit Feed Specification](https://developers.google.com/transit/gtfs) (GTFS). GTFS is a machine-readable data standard for transportation schedules, data and associated geographic information that encourages re-use. [The TransitApp](http://thetransitapp.com) is an example of an application that takes advantage of GTFS-formatted data published by several cities.
 
-# Geospatial Data #
+## Geospatial Data ##
 
 *TIM TO REVISE*
 
@@ -96,21 +92,27 @@ Geospatial data identifies the geographic aspects of things, such as the locatio
 
 ## Microdata ##
 
-*LINDA TO REVISE - Let me know if it's too opaque*
 
-Microdata are survey responses from individuals, households or businesses, one application of which is to produce aggregate statistics. Because there is an implicit and often legal expectation of confidentiality, microdata are subject to especially high standards concerning their distribution, and almost always undergo techniques to [anonymize the data](#anonymization).
+Microdata is comprised of survey responses from individuals, households or businesses, one application of which is to produce aggregate statistics. Because there is an implicit and often legal expectation of confidentiality, microdata are subject to especially high standards concerning their distribution, and almost always undergo techniques to [anonymize the data](#anonymization).
 
-* [World Bank Microdata Practices & Tools](http://microdata.worldbank.org/index.php/practices-and-tools) *-- Methodologies for microdata*
-Operating the World Bank Microdata Library involves the acquisition, preparation, documentation, cataloging, dissemination and preservation of datasets and associated material describing how the data were collected and compiled -- i.e., the metadata. For these tasks, the Bank follows international standards and best practices. Initially, preparing datasets for inclusion in the Microdata Library focused on datasets managed or held by the Bank and a few other agencies where the preparation, documentation and cataloging were carried out in accordance with the Data Documentation Initiative (DDI) standard. The Bank datasets consist of household surveys carried out for specific operations, such as to complete an impact evaluation, as part of the living standard measurement study (LSMS), and other surveys carried out as part of global programs to assess the impact of migration and monitor the investment climate. The policy in developing the Library has been to include only those datasets where complete metadata are available and access to datasets can be provided. Procedures for getting access to the data are set out in the Terms of Use. For datasets held and managed by the Bank, open access is provided as far as possible in line with Open Data initiatives. For other datasets where the Bank does not own the data, procedures for obtaining access and conditions of use are determined by the owner.  
+These references provide helpful guidance to organizations who manage microdata:
+
+* **[World Bank Microdata Practices & Tools](http://microdata.worldbank.org/index.php/practices-and-tools).**
+  This resource documents the principles and practices employed in the World Bank's
+  [microdata catalog](http://microdata.worldbank.org), including acquisition, disclosure, metadata, cataloging
+  and preservation.
+* **[International Household Survey Network Guidelines](http://www.ihsn.org/home/node/115).** IHSN provides
+  extensive guidance on data archiving and dissemination, including metadata and cataloging.
+  The World Bank's microdata guidance is based significantly on this source. Note, however, that the IHSN
+  guidelines emphasize best practices for dissemination of microdata, and not necessarily microdata as Open Data. 
+  For instance, the IHSN guidelines discuss a range of options for licensing and data access -- including
+  the options to register users and charge fees -- which are not at all consistent with Open Data best practices.
 
 ## Aid Data ##
 
-*LINDA TO REVISE*
 
-Aid Data refer to the resources and activities through which institutions finance international development.
+Aid data refer to the resources and activities through which institutions finance international development. The [International Aid Transparency Initiative](http://www.aidtransparency.net) (IATI) is the primary initiative in this field. The [IATI Standard](http://iatistandard.org) is a publishing standard that allows aid data from different donors concerning various recipients to be compared. To date, more than 280 organizations have published data in the [IATA Registry](http://www.iatiregistry.org/publisher).
 
-* [International Aid Transparency Initiative (IATI)](http://www.aidtransparency.net/)
-Developing countries face huge challenges in accessing up-to-date information about aid, development and humanitarian flows –- information that they need to plan and manage those resources effectively. Similarly, citizens in developing countries and donor countries lack the information they need to hold their governments to account for the use of those resources. IATI addresses these challenges by making information about aid spending easier to access, use and understand. IATI is a voluntary, multi-stakeholder initiative that seeks to improve the transparency of aid, development and humanitarian resources to increase their effectiveness in tackling poverty. IATI brings together donor and recipient countries, civil society organizations and other experts in aid information who share the aspirations of the original IATI Accra Statement and are committed to working together to increase the transparency of aid.
 
 
 # More Guidance on Quality and Techniques #
