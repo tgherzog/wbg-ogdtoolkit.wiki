@@ -98,20 +98,20 @@ Microdata is comprised of survey responses from individuals, households or busin
 These references provide helpful guidance to organizations who manage microdata:
 
 * **[World Bank Microdata Practices & Tools](http://microdata.worldbank.org/index.php/practices-and-tools).**
-  This resource documents the principles and practices employed on the World Bank's
+  This resource documents the principles and practices employed in the World Bank's
   [microdata catalog](http://microdata.worldbank.org), including acquisition, disclosure, metadata, cataloging
   and preservation.
 * **[International Household Survey Network Guidelines](http://www.ihsn.org/home/node/115).** IHSN provides
-  extensive guidance on data archiving and dissemination, including metadata, cataloguing, and dissemination.
+  extensive guidance on data archiving and dissemination, including metadata and cataloging.
   The World Bank's microdata guidance is based significantly on this source. Note, however, that the IHSN
   guidelines emphasize best practices for dissemination of microdata, and not necessarily microdata as Open Data. 
-  For instance, the IHSN guidelines discuss a range of options for licensing and data access--including
-  the options to register users and charge fees--which are not at all consistent with Open Data best practices.
+  For instance, the IHSN guidelines discuss a range of options for licensing and data access -- including
+  the options to register users and charge fees -- which are not at all consistent with Open Data best practices.
 
 ## Aid Data ##
 
 
-Aid data refer to the resources and activities through which institutions finance international development. The [International Aid Transparency Initiative](http://www.aidtransparency.net) (IATI) is the primary initiative in this field.  The [IATI Standard](http://iatistandard.org) is a publishing standard that allows aid data from different donors concerning various recipients to be compared. To date, more than 280 organizations have published data in the [IATA Registry](http://www.iatiregistry.org/publisher).
+Aid data refer to the resources and activities through which institutions finance international development. The [International Aid Transparency Initiative](http://www.aidtransparency.net) (IATI) is the primary initiative in this field. The [IATI Standard](http://iatistandard.org) is a publishing standard that allows aid data from different donors concerning various recipients to be compared. To date, more than 280 organizations have published data in the [IATA Registry](http://www.iatiregistry.org/publisher).
 
 
 
