@@ -119,30 +119,46 @@ Aid data refer to the resources and activities through which institutions financ
 
 ## Data Governance ##
 
-*TIM TO REVISE*
+Data governance has to do with how open data assets are managed both during their initial launch and on an ongoing basis. Governance policies clarify lines of authority within the government and within ministries for managing data, describe the process and requirements for releasing or updating data, and provide a means for users to engage providers over any issues or requests that arise.
 
-* [Data Portal Quick-Setup Guides by data.gov.uk](http://data.gov.uk/category/tags/open-data-portal) *-- pertains generally to how datasets are managed and administered within a portal*
+Data governance is often addressed within the context of [open data policies](essentials.html#policies). Other resources include:
+
+* [Data Portal Quick-Setup Guides by data.gov.uk](http://data.gov.uk/category/tags/open-data-portal).
+  These resources provide an overview of governance arrangements both at a high level (inter-agency) as well as the local level (a single data catalog), and describe the different roles entailed in managing datasets.
+
+* [Project Open Data Implementation Guide](https://project-open-data.cio.gov/implementation-guide/).
+  Part of the U.S. Government's [Project Open Data](https://project-open-data.cio.gov/), this document provides guidance to agencies for implementing the [Executive Order on Open Data](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-). It covers, among other topics, guidance for creating and maintaining an enterprise data inventory (which would both open and non-open data) and a public data listing, guidance on engaging users to release data, and how to document data that cannot be released.
 
 
 ## Anonymization ##
 
-*TIM TO REVISE*
+Anonymization is the process of obscuring or removing information from a dataset that might be used to identify individuals, households, or businesses, so that their anonymity is preserved and protected. Anonymization, and the imperative to protect confidentiality, is especially important for governments releasing public data. Equally important is the need for organizations to clearly articulate their privacy policies concerning data management, both to individuals that provide data and individuals that use that data.  That said, many, many types of government data do not entail confidential information, and thus have little or no need for anonymization techniques.
 
-* [Manual for statistical disclosure control (data anonymization) for
-  microdata](http://neon.vb.cbs.nl/casc/Handbook.htm) *-- anonymization of statistics*
-* [Software plus manual for data anonimization of table data](http://neon.vb.cbs.nl/casc/tau.htm) *-- looks like it duplicates the previous bullet*
+Proper anonymization is highly specific to the type of data and even the individual data set. A few resources are listed below:
+
+* [Handbook on Statistical Disclosure Control](http://neon.vb.cbs.nl/casc/Handbook.htm). Covers several issues releated to anonymization, including regulatory issues, microdata, tabular data, frequency tables, and issues raised by remote access.
+
 * [Anonymization Guide from the UK's Information Commissioner's
-  Office](http://www.ico.gov.uk/for_organisations/data_protection/topic_guides/anonymisation.aspx) *-- anonymization of data generally (not just statistics)*
-* [World Economic Forum study 'Rethinking Personal Data: Strengthening
-  Trust'](http://www3.weforum.org/docs/WEF_IT_RethinkingPersonalData_Report_2012.pdf)
+  Office](http://www.ico.gov.uk/for_organisations/data_protection/topic_guides/anonymisation.aspx). Provides guidance on anonymization techniques and privacy protection for a range of data types, within the context of the United Kingdom's Data Protection Act.
+
+* [Rethinking Personal Data: Strengthening
+  Trust](http://www3.weforum.org/docs/WEF_IT_RethinkingPersonalData_Report_2012.pdf) (World Economic Forum). This report aims to foster dialogue around some of the key questions that need to be resolved to ensure long-term and sustainable value creation. [Several follow up reports](http://www.weforum.org/issues/rethinking-personal-data) have been released during 2013 and 2014.
 
 ## Metadata ##
 
-*TIM TO REVISE*
+Metadata is often simply defined as "data about data." Metadata provides the information necessary to use a particular source of data effectively, and may include information about its source, structure, underlying methodology, topical, geographic and/or temporal coverage, license, when it was last updated, and how it is maintained. Specific types of data often include additional metadata as appropriate; for instance, digital photographs often include a time stamp, information about the equipment used, aperture settings, and possibly the GPS location.
 
-* [Data Documentation Initiative](http://www.ddialliance.org/)
-* [Dublin Core](http://dublincore.org/) and [DCAT](http://www.w3.org/TR/vocab-dcat/)
-* See also: [metadata standards](http://en.wikipedia.org/wiki/Metadata_standards)
+The [Dublin Core Metadata Initiative(http://dublincore.org) (DCMI) provides a framework and core set of metadata terms (or a vocabulary) that can be applied to most electronic resources. Dublin Core is used heavily in [DCAT](http://www.w3.org/TR/vocab-dcat/), a standard designed to facilitate interoperability between web-based data catalogs. Governments may develop their own metadata models (hopefully based on already established standards such as DCAT) to provide further uniformity to government wide Open Data initiatives. One example is the [metadata schema](https://project-open-data.cio.gov/v1.1/schema/) propagated by data.gov.
+
+Other metadata standards are in use for a [wide variety of data types](http://en.wikipedia.org/wiki/Metadata_standards#Available_metadata_standards). For government data, some of the most relevant include:
+
+Metadata standard | Application
+----------------- | -----------
+[Data Documentation Initiative](http://www.ddialliance.org/) (DDI) | Used heavily in social science data, but applicable more broadly as well
+[ISO 19115-1:2014](http://www.iso.org/iso/home/store/catalogue_ics/catalogue_detail_ics.htm?csnumber=53798) | Geospatial
+[Text Encoding Initiative](http://www.tei-c.org/index.xml) | Texts in digital form, chiefly in the humanities, social sciences and linguistics
+[Directory Interchange Format](http://gcmd.gsfc.nasa.gov/add/difguide/index.html) (DIF) | Scientific data sets
+
 
 ***
 
