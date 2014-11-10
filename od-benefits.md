@@ -77,7 +77,7 @@ Broadly speaking, the benefits of Open Data include:
   discusses how PSI is used inside and outside of government and identifies barriers, such as competitiveness, funding and
   regulation, to fully exploiting its value.
 
-* [Open Government Promo Video by OGP](http://vimeo.com/29259763)(Open Government Partnership).
+* [Open Government Promotional Video by OGP](http://vimeo.com/29259763) (Open Government Partnership).
   A short video that highlights examples of how Open Data has made federal, state and local governments in regions such
   as Tanzania, Chile and New York work harder for their people. In one example, hospitals in the UK started to compete
   after heart surgery success rates were published, and survival rates improved by 50%.

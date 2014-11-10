@@ -2,7 +2,7 @@
 The data catalog is the centerpiece of any Open Data initiative. At a minimum, catalogs allow users to easily search for
 and download available datasets in Open Data formats; display terms of use (i.e., licensing) clearly; and provide
 attribution, metadata and other documentation. Catalogs typically have many other features, as discussed in [Technology
-Options](#LINK).
+Options](technology.html).
 
 Governments and entities with more than one data catalog for different types or sources of data can link their catalogs.
 A data catalog may cover a single city or agency, or it may span an entire government and include multiple agencies.
