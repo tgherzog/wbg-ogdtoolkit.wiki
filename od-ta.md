@@ -2,7 +2,7 @@
 
 ## Technical Assistance Providers ##
 
-* [The World Bank](#LINK-world-bank-technical-assistance). Provides technical assistance, training and capacity
+* [The World Bank](technical-assistance.html). Provides technical assistance, training and capacity
 development to support Open Data implementation and engagement in client countries. Using the [Open Data Readiness
 Assessment](odra.html) methodology, the Bank can conduct a quick review of a government's current capabilities and
 develop an action plan for implementation.
@@ -37,7 +37,7 @@ Bank or any other organizations.
 
 ## Sources of Financial Support ##
 
-* [The World Bank](#LINK-world-bank-technical-assistance). Provides a range of programs that support Open Data
+* [The World Bank](technical-assistance.html). Provides a range of programs that support Open Data
 implementation and use Open Data to address specific challenges.
 
 * [Ford Foundation](http://www.fordfoundation.org/). Funds capacity building and technical assistance efforts that

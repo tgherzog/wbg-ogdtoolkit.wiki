@@ -15,9 +15,9 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
   * [Technical Assistance for Open Data](od-ta)
   * [Open Data FAQs](od-faq)
 * [[Technology Options]]
-* [[Demand and Engagement]]
-* [[Supply and Quality of Data]]
-* [[Readiness Assessment Tool]]
+* [Demand and Engagement](demand)
+* [Supply and Quality of Data](supply)
+* [Readiness Assessment Tool](odra)
 
 # Project Schedule
 
