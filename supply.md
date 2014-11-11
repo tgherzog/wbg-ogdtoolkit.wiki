@@ -86,9 +86,16 @@ Transport data producers should be familiar with the [General Transit Feed Speci
 
 ## Geospatial Data ##
 
-*TIM TO REVISE*
+Geospatial data identify the geographic aspects of things, such as the location of buildings or polling locations, boundaries of neighborhoods and cities, or the location of forest concessions to name a very few.
 
-Geospatial data identifies the geographic aspects of things, such as the location of buildings or polling locations, boundaries of neighborhoods and cities, or the location of forest concessions to name a very few.
+In Open Data initiatives, geospatial data is usually distributed in at least one of the following formats:
+
+* [GeoJSON](http://geojson.org) is a derivative of JSON, the popular Javascript-based data format. This makes GeoJSON data easy to integrate with web-based applications.
+* [TopoJSON](https://github.com/mbostock/topojson) is an extension of GeoJSON, but with a different approach to describing geographic features. As a result, TopoJSON files are typically 80% smaller than their GeoJSON equivalents.
+* [Keyhole Markup Language](https://developers.google.com/kml) (KML) is an XML-based data format introduced by Google in Google Maps and Google Earth.
+* [Shapefile](http://en.wikipedia.org/wiki/Shapefile) is the native format for the [ArcGIS software suite](http://www.esri.com/software/arcgis) from ESRI, but are so ubiquitous that they are compatible with most major GIS systems.
+
+The **[Open Geospatial Consortium](http://www.opengeospatial.org)** (OGC) is a voluntary, international organization comprised of almost 500 companies, government agencies and universities that collaborate to develop standards for geospatial data. To date, the OGC has developed over 30 standards for a variety of geospatial data types, including the KML format developed by Google and submitted to the OGC.
 
 ## Microdata ##
 
