@@ -1,16 +1,4 @@
-> This section will be rewritten based on information and guidance to be provided by DECDG.
 
-> [Original content here](http://data.worldbank.org/about/open-government-data-toolkit/supply-of-data)
-
-***
-
-### Add to Outline ###
-
-* Who is this section for?
-* Overview: what does "quality" mean?
-* Add descriptions for each kind of data
-
-***
 
 This section provides guidance on the management and curation of data to ensure that they meet Open Data best practices and the established standards of professional data communities. It is intended for individuals and organizations involved in the production of data, such as government ministries and statistical agencies, but data consumers who want to understand how public data are produced may also find this section useful.
 
@@ -46,19 +34,23 @@ While the principles of quality described in the previous sections generally app
 
 ## Statistics and National Accounts ##
 
-*TIM TO REVISE*
-
 National Accounts present the income, output and expenditure categories across an economy for various entities such as households, businesses and government. These statistics are generally produced and/or coordinated by National Statistics Offices (NSOs) in each country according to detailed standards and methodologies. 
 
-* [United Nations List of Statistical Standards](http://unstats.un.org/unsd/iiss/List-of-Statistical-Standards.ashx) *-- a catalog of a) statistical classifications, b) definitions & concepts, and c) methodologies and procedures*
-* [UK Guidlines for Measuring Statistical Quality](http://www.ons.gov.uk/ons/guide-method/method-quality/quality/guidelines-for-measuring-statistical-quality/index.html)
-* [Quality of Statistical Output Checklist](http://www.cbs.nl/NR/rdonlyres/4119715F-7437-4379-9A70-90A0893F949E/0/2009ChecklistQualityofStatisticalOutput.pdf)
-* [World Bank Statistical Capacity Indicator](http://go.worldbank.org/UI0WGV6KW0)
-* IMF Guidance
-  * [SDDS](http://dsbb.imf.org/Pages/SDDS/Overview.aspx)
-  * [GDDS](http://dsbb.imf.org/Pages/GDDS/Home.aspx)
-  * [DQAF](http://dsbb.imf.org/Pages/DQRS/DQAF.aspx)
-  * [Reports on Observance of Standards & Codes](http://www.imf.org/external/NP/rosc/rosc.aspx) (ROSC) - summarize the extent to which countries observe certain internationally recognized standards and codes
+Statistics are replete with standard both for how to classify and organize statistics and how to assess quality. These are generally most useful to National Statistics Offices (NSOs).
+
+* [United Nations List of Statistical Standards](http://unstats.un.org/unsd/iiss/List-of-Statistical-Standards.ashx). This is a catalog of statistical classifications, definitions, concepts, methodologies and procedures that offers guidance for the gamut of statistical products.
+
+* [UK Guidelines for Measuring Statistical Quality](http://www.ons.gov.uk/ons/guide-method/method-quality/quality/guidelines-for-measuring-statistical-quality/index.html). Provides guidance for measuring statistical quality using the same general dimensions as the guidance from EuroStat mentioned previously.
+
+* [Quality of Statistical Output Checklist](http://www.cbs.nl/NR/rdonlyres/4119715F-7437-4379-9A70-90A0893F949E/0/2009ChecklistQualityofStatisticalOutput.pdf) provides a framework for assessing statistical quality along 19 characteristics, with the goal of creating a statistical quality checklist.
+
+* The **International Monetary Fund** has two related frameworks that provide guidance for national statistics: the [General Data Dissemination System](http://dsbb.imf.org/Pages/GDDS/Home.aspx) (GDDS) and the [Special Data Dissemination System](http://dsbb.imf.org/Pages/SDDS/Home.aspx) (SDDS). Both the GDDS and the SDDS are designed to enhance the availability of timely and comprehensive statistics and therefore contribute to the pursuit of sound macroeconomic policies. The SDDS is specifically to provide guidance to members seeking access to international capital markets, and is expected to also contribute to the improved functioning of financial markets.
+
+* [Data Quality Assessment Framework](http://dsbb.imf.org/Pages/DQRS/DQAF.aspx) (DQAF). Also from the IMF, the DQAF is used for comprehensive assessments of countries' data quality, and covers institutional environments, statistical processes, and characteristics of the statistical products. The DQAF consists of a generic framework, plus additional modules for national account statistics, consumer and producer price indices, government finance statistics and public sector debt, monetary statistics, balance of payments, and external debt. 
+
+* [World Bank Statistical Capacity Indicator](http://go.worldbank.org/UI0WGV6KW0). Provides an overview of the statistical capacity of developing countries, based on a diagnostic framework designed to assess the capacity of statistical systems. The Statistical Capacity Indicator website allows users to visualize changes in a country's statistical capacity over time.
+
+* [Reports on Observance of Standards & Codes](http://www.imf.org/external/NP/rosc/rosc.aspx) (ROSC). This collection of country-level reports summarizes the extent to which countries observe certain internationally recognized standards and codes. The reports are organized into 10 topics, one of which is [data dissemination](http://www.imf.org/external/NP/rosc/rosc.aspx?sortBy=Topic&sortVal=Data%20Dissemination).
 
 ## Contracts Data ##
 
@@ -118,7 +110,7 @@ These references provide helpful guidance to organizations who manage microdata:
 ## Aid Data ##
 
 
-Aid data refer to the resources and activities through which institutions finance international development. The [International Aid Transparency Initiative](http://www.aidtransparency.net) (IATI) is the primary initiative in this field. The [IATI Standard](http://iatistandard.org) is a publishing standard that allows aid data from different donors concerning various recipients to be compared. To date, more than 280 organizations have published data in the [IATA Registry](http://www.iatiregistry.org/publisher).
+Aid data refer to the resources and activities through which institutions finance international development. The [International Aid Transparency Initiative](http://www.aidtransparency.net) (IATI) is the primary initiative in this field. The [IATI Standard](http://iatistandard.org) is a publishing standard that allows aid data from different donors concerning various recipients to be compared. To date, more than 280 organizations have published data in the [IATI Registry](http://www.iatiregistry.org/publisher).
 
 
 
