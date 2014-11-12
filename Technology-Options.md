@@ -8,3 +8,4 @@
 # Parking Lot #
 
 * <https://checklists.opquast.com/en/opendata>
+* [ODI Presentation: How to choose the right open data platform for you](http://www.scribd.com/doc/246134303/How-to-choose-the-right-open-data-platform-for-you)
