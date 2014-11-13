@@ -113,7 +113,7 @@ land and natural resource management and conservation practices.
 
 * [Open Parks Network](https://openparksnetwork.org) (OPN). OPN serves the global parks community by providing
 information, tools and solutions to support the stewardship of natural and cultural assets of protected areas. It unites
-managers, researchers, policymakers and citizens through development of cyber-infrastructure that [*freely?] distributes
+managers, researchers, policymakers and citizens through development of cyber-infrastructure that _freely?_ distributes
 data to facilitate more informed, science-based management decisions. Clemson University, a public Land-Grant
 University, owns OPN and also created a digital repository of the [World Bank Global Tiger Initiative's (GTI)]
 (http://globaltigeriniative.org) document library, comprised of more than 300,000 photos, maps, manuscripts and other

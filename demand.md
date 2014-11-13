@@ -30,7 +30,7 @@ is comprised of four stages: Early Engagement, Capacity Development, Use & Reuse
 
 ## Stage 1: Early Engagement
 
-During the early stage, engagement strategies typically focus on identifying the audience (??stakeholders?) of either
+During the early stage, engagement strategies typically focus on identifying the audience _??stakeholders??_ of either
 data providers or consumers, and encouraging them to take the first critical steps towards an Open Data initiative. On
 the provider side, engagement might mean identifying data managers in key government ministries and helping them
 understand what data they already have. On the consumer side, engagement strategies might try to identify organizations
@@ -45,7 +45,7 @@ Workshop](http://commtech.gov.ng/index.php/videos/news-and-event/128-fg-kicksoff
 during the January 2014 announcement of Nigeria's Open Data Initiative.
 
 * **The "Business Case for Open Data" Roundtable.** This high-level
-  roundtable encourages use, analysis and (??ownership) of Open Data, and
+  roundtable encourages use, analysis and _(??ownership)_ of Open Data, and
   attempts to catalyze leadership on both supply and demand sides. Information provided at this roundtable
   resonates with particular audiences *[WHICH AUDIENCES?]* and is twinned with support
   opportunities from the Bank and its close partners, including the Data

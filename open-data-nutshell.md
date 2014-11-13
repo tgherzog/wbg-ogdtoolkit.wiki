@@ -28,13 +28,13 @@ data in the public domain. Here are [examples of license agreements](essentials.
 
 Examples of data that are often opened include:
 
-* National/ministerial budget and expenditure data, which empower citizens to monitor public spending
+* **National/ministerial budget and expenditure data**, which empower citizens to monitor public spending
 Educational data, which parents use to make informed choices about schools and curriculums
-* Draft legislation, which details the lawmaking process and how representatives voted
-* Health and disease statistics, which aid medical breakthroughs and alert researchers and consumers to issues such as epidemics and drug side effects
-* Labor statistics and employment data, which reveal local occupational trends in economic growth and hiring
-* Weather and disaster risk data
-* Environmental data, which residents use to document the incidence and sources of air and water pollution in their towns
+* **Draft legislation**, which details the lawmaking process and how representatives voted
+* **Health and disease statistics**, which aid medical breakthroughs and alert researchers and consumers to issues such as epidemics and drug side effects
+* **Labor statistics and employment data**, which reveal local occupational trends in economic growth and hiring
+* **Weather and disaster risk data**
+* **Environmental data**, which residents use to document the incidence and sources of air and water pollution in their towns
 
 As the benefits of Open Data impact broader populations and additional useful options are discovered, governments and
 institutions worldwide are eager to launch new or expand existing Open Data programs. It will take time to fully
