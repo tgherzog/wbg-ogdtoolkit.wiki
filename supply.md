@@ -1,8 +1,10 @@
-
+---
+title: Supply and Quality of Data
+---
 
 This section provides guidance on the management and curation of data to ensure that they meet Open Data best practices and the established standards of professional data communities. It is intended for individuals and organizations involved in the production of data, such as government ministries and statistical agencies, but data consumers who want to understand how public data are produced may also find this section useful.
 
-# General Standards of Quality #
+## General Standards of Quality
 
 While "quality" can be an ambiguous concept, what quality means in the context of data has been well defined for some time. EuroStat's [definition of quality in statistics](http://epp.eurostat.ec.europa.eu/portal/page/portal/quality/documents/ess%20quality%20definition.pdf) provides a set of six quality dimensions that originally defined statistical data, but can also be applied to many other types of data:
 
@@ -26,13 +28,13 @@ A similar set of dimensions, published in the [Project Open Data document](http:
 
 
 
-# Data Standards #
+## Data Standards
 
 While the principles of quality described in the previous sections generally apply to all data types, the standards and details by which data are produced and evaluated vary according to the type of data. The following sections summarize the standards relevant to each data type.
 
 
 
-## Statistics and National Accounts ##
+### Statistics and National Accounts
 
 National Accounts present the income, output and expenditure categories across an economy for various entities such as households, businesses and government. These statistics are generally produced and/or coordinated by National Statistics Offices (NSOs) in each country according to detailed standards and methodologies. 
 
@@ -52,7 +54,8 @@ Statistics are replete with standard both for how to classify and organize stati
 
 * [Reports on Observance of Standards & Codes](http://www.imf.org/external/NP/rosc/rosc.aspx) (ROSC). This collection of country-level reports summarizes the extent to which countries observe certain internationally recognized standards and codes. The reports are organized into 10 topics, one of which is [data dissemination](http://www.imf.org/external/NP/rosc/rosc.aspx?sortBy=Topic&sortVal=Data%20Dissemination).
 
-## Contracts Data ##
+
+### Contracts Data
 
 
 "Contracting" refers to the processes by which public institutions procure goods and services. Contracting data includes information on issued tenders or requests for proposals (RFPs), contracts awarded, performance evaluation and completion and more.
@@ -60,7 +63,7 @@ Statistics are replete with standard both for how to classify and organize stati
 To encourage best practices in disclosure in the public contracting sector, the [Open Contracting Partnership](http://www.open-contracting.org) developed a [set of principles](http://www.open-contracting.org/global_principles) that can be adapted to specific sector and local contexts. These principles are designed to make contracting more competitive and fair, support global transparency and open government movements, and guide governments and stakeholders in data disclosure to enable understanding, effective monitoring, efficient performance and accountability for outcomes. The Partnership is also developing a [data standard](http://www.open-contracting.org/open_contracting_data_standards), which will offer tools and services to improve access to connected -- not disjointed -- contracting data.
 
 
-## Budget Data ##
+### Budget Data
 
 
 Budget data refer to public sector spending, disaggregated by level of government, functional or programmatic category, fiscal year and source of finance. There are two initiatives that provide good examples for how to produce budget data consistent with Open Data best practices:
@@ -70,13 +73,17 @@ Budget data refer to public sector spending, disaggregated by level of governmen
 * [OpenSpending](http://community.openspending.org): a central, high-quality, open database comprised of public financial information including budgets, spending and balance sheets; a community of users and contributors; and a set of open resources providing the technical, fiscal and political understanding needed to work with financial data. OpenSpending tracks and analyzes public financial information globally, and its database is a resource for journalists, academics, campaigners and others to discuss and investigate public financial information.
 
 
-## Transport Data ##
+
+### Transport Data
 
 Transport data can provide information on high-level infrastructure, usage and capacity (i.e., extent of roads, number of vehicles in a population, fuel consumption). In this context, however, transport data is related to public or mass transit, such as the availability of trains, buses, taxis and schedules.
 
 Transport data producers should be familiar with the [General Transit Feed Specification](https://developers.google.com/transit/gtfs) (GTFS). GTFS is a machine-readable data standard for transportation schedules, data and associated geographic information that encourages re-use. [The TransitApp](http://thetransitapp.com) is an example of an application that takes advantage of GTFS-formatted data published by several cities.
 
-## Geospatial Data ##
+
+
+
+### Geospatial Data
 
 Geospatial data identify the geographic aspects of things, such as the location of buildings or polling locations, boundaries of neighborhoods and cities, or the location of forest concessions to name a very few.
 
@@ -89,7 +96,9 @@ In Open Data initiatives, geospatial data is usually distributed in at least one
 
 The **[Open Geospatial Consortium](http://www.opengeospatial.org)** (OGC) is a voluntary, international organization comprised of almost 500 companies, government agencies and universities that collaborate to develop standards for geospatial data. To date, the OGC has developed over 30 standards for a variety of geospatial data types, including the KML format developed by Google and submitted to the OGC.
 
-## Microdata ##
+
+
+### Microdata
 
 
 Microdata is comprised of survey responses from individuals, households or businesses, one application of which is to produce aggregate statistics. Because there is an implicit and often legal expectation of confidentiality, microdata are subject to especially high standards concerning their distribution, and almost always undergo techniques to [anonymize the data](#anonymization).
@@ -107,16 +116,22 @@ These references provide helpful guidance to organizations who manage microdata:
   For instance, the IHSN guidelines discuss a range of options for licensing and data access -- including
   the options to register users and charge fees -- which are not at all consistent with Open Data best practices.
 
+
+
 ## Aid Data ##
 
 
-Aid data refer to the resources and activities through which institutions finance international development. The [International Aid Transparency Initiative](http://www.aidtransparency.net) (IATI) is the primary initiative in this field. The [IATI Standard](http://iatistandard.org) is a publishing standard that allows aid data from different donors concerning various recipients to be compared. To date, more than 280 organizations have published data in the [IATI Registry](http://www.iatiregistry.org/publisher).
+Aid data refer to the resources and activities through which institutions finance international development. The
+[International Aid Transparency Initiative](http://www.aidtransparency.net) (IATI) is the primary initiative in this
+field. The [IATI Standard](http://iatistandard.org) is a publishing standard that allows aid data from different donors
+concerning various recipients to be compared. To date, more than 280 organizations have published data in the [IATI
+Registry](http://www.iatiregistry.org/publisher).
 
 
 
-# More Guidance on Quality and Techniques #
+## More Guidance on Quality and Techniques
 
-## Data Governance ##
+### Data Governance
 
 Data governance has to do with how open data assets are managed both during their initial launch and on an ongoing basis. Governance policies clarify lines of authority within the government and within ministries for managing data, describe the process and requirements for releasing or updating data, and provide a means for users to engage providers over any issues or requests that arise.
 
@@ -129,7 +144,7 @@ Data governance is often addressed within the context of [open data policies](es
   Part of the U.S. Government's [Project Open Data](https://project-open-data.cio.gov/), this document provides guidance to agencies for implementing the [Executive Order on Open Data](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-). It covers, among other topics, guidance for creating and maintaining an enterprise data inventory (which would both open and non-open data) and a public data listing, guidance on engaging users to release data, and how to document data that cannot be released.
 
 
-## Anonymization ##
+### Anonymization
 
 Anonymization is the process of obscuring or removing information from a dataset that might be used to identify individuals, households, or businesses, so that their anonymity is preserved and protected. Anonymization, and the imperative to protect confidentiality, is especially important for governments releasing public data. Equally important is the need for organizations to clearly articulate their privacy policies concerning data management, both to individuals that provide data and individuals that use that data.  That said, many, many types of government data do not entail confidential information, and thus have little or no need for anonymization techniques.
 
@@ -143,7 +158,8 @@ Proper anonymization is highly specific to the type of data and even the individ
 * [Rethinking Personal Data: Strengthening
   Trust](http://www3.weforum.org/docs/WEF_IT_RethinkingPersonalData_Report_2012.pdf) (World Economic Forum). This report aims to foster dialogue around some of the key questions that need to be resolved to ensure long-term and sustainable value creation. [Several follow up reports](http://www.weforum.org/issues/rethinking-personal-data) have been released during 2013 and 2014.
 
-## Metadata ##
+
+### Metadata
 
 Metadata is often simply defined as "data about data." Metadata provides the information necessary to use a particular source of data effectively, and may include information about its source, structure, underlying methodology, topical, geographic and/or temporal coverage, license, when it was last updated, and how it is maintained. Specific types of data often include additional metadata as appropriate; for instance, digital photographs often include a time stamp, information about the equipment used, aperture settings, and possibly the GPS location.
 
@@ -159,12 +175,11 @@ Metadata standard | Application
 [Directory Interchange Format](http://gcmd.gsfc.nasa.gov/add/difguide/index.html) (DIF) | Scientific data sets
 
 
-***
-
+-----
 
 
 # Parking Lot #
 
 * How to select data (which fruits are low-hanging)? *--perhaps put this in the ODRA section?*
   * Link to country pages from WDI, UN, etc
-
+* Checklist for open data <https://checklists.opquast.com/en/opendata> - applies primarily to portals, not data standards & quality
