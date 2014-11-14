@@ -101,7 +101,7 @@ The **[Open Geospatial Consortium](http://www.opengeospatial.org)** (OGC) is a v
 ### Microdata
 
 
-Microdata is comprised of survey responses from individuals, households or businesses, one application of which is to produce aggregate statistics. Because there is an implicit and often legal expectation of confidentiality, microdata are subject to especially high standards concerning their distribution, and almost always undergo techniques to [anonymize the data](#anonymization).
+Comprised of survey responses from individuals, households or businesses, microdata has numerous applications, one of which is to produce aggregate statistics. Because there is an implicit and often legal expectation of confidentiality, microdata are subject to especially high standards concerning their distribution, and almost always undergo techniques to [anonymize the data](#anonymization).
 
 These references provide guidance to organizations who manage microdata:
 
