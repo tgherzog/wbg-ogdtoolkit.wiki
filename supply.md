@@ -42,7 +42,7 @@ Statistics are replete with standards that determine how to classify and organiz
 
 * [United Nations List of Statistical Standards](http://unstats.un.org/unsd/iiss/List-of-Statistical-Standards.ashx). This is a catalog of statistical classifications, definitions, concepts, methodologies and procedures that offers guidance for the use of statistical products.
 
-* [UK Guidelines for Measuring Statistical Quality](http://www.ons.gov.uk/ons/guide-method/method-quality/quality/guidelines-for-measuring-statistical-quality/index.html). These guidelines for measuring statistical quality use the same general dimensions as the guidance from EuroStat described previously in General Standards.
+* [UK Guidelines for Measuring Statistical Quality](http://www.ons.gov.uk/ons/guide-method/method-quality/quality/guidelines-for-measuring-statistical-quality/index.html). These guidelines for measuring statistical quality use the same general dimensions as the guidance from EuroStat, which was noted above in "General Standards."
 
 * [Quality of Statistical Output Checklist](http://www.cbs.nl/NR/rdonlyres/4119715F-7437-4379-9A70-90A0893F949E/0/2009ChecklistQualityofStatisticalOutput.pdf). This is a framework for assessing statistical quality along 19 characteristics, with the goal of creating a statistical quality checklist.
 
