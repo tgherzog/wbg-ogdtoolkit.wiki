@@ -103,15 +103,14 @@ The **[Open Geospatial Consortium](http://www.opengeospatial.org)** (OGC) is a v
 
 Microdata is comprised of survey responses from individuals, households or businesses, one application of which is to produce aggregate statistics. Because there is an implicit and often legal expectation of confidentiality, microdata are subject to especially high standards concerning their distribution, and almost always undergo techniques to [anonymize the data](#anonymization).
 
-These references provide helpful guidance to organizations who manage microdata:
+These references provide guidance to organizations who manage microdata:
 
 * **[World Bank Microdata Practices & Tools](http://microdata.worldbank.org/index.php/practices-and-tools).**
   This resource documents the principles and practices employed in the World Bank's
   [microdata catalog](http://microdata.worldbank.org), including acquisition, disclosure, metadata, cataloging
   and preservation.
 * **[International Household Survey Network Guidelines](http://www.ihsn.org/home/node/115).** IHSN provides
-  extensive guidance on data archiving and dissemination, including metadata and cataloging.
-  The World Bank's microdata guidance is based significantly on this source. Note, however, that the IHSN
+  extensive guidance on data archiving and dissemination, including metadata and cataloging. The World Bank's microdata guidance is based significantly on this source. Note, however, that the IHSN
   guidelines emphasize best practices for dissemination of microdata, and not necessarily microdata as Open Data. 
   For instance, the IHSN guidelines discuss a range of options for licensing and data access -- including
   the options to register users and charge fees -- which are not at all consistent with Open Data best practices.
