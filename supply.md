@@ -38,7 +38,7 @@ While the principles of quality described in the previous sections generally app
 
 National Accounts define income, output and expenditure categories across an economy for various entities such as households, businesses and government. These statistics are generally produced and/or coordinated by National Statistics Offices (NSOs) in each country in accordance with detailed standards and methodologies. 
 
-Statistics are replete with standards that define how to classify and organize statistics and how to assess quality. These are generally most useful to NSOs.
+Statistics are replete with standards that determine how to classify and organize statistics and how to assess quality. These are generally most useful to NSOs.
 
 * [United Nations List of Statistical Standards](http://unstats.un.org/unsd/iiss/List-of-Statistical-Standards.ashx). This is a catalog of statistical classifications, definitions, concepts, methodologies and procedures that offers guidance for the use of statistical products.
 
