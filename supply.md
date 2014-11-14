@@ -171,7 +171,7 @@ Metadata standard | Application
 [Data Documentation Initiative](http://www.ddialliance.org/) (DDI) | Used heavily in social science data, but applicable more broadly as well
 [ISO 19115-1:2014](http://www.iso.org/iso/home/store/catalogue_ics/catalogue_detail_ics.htm?csnumber=53798) | Geospatial data
 [Text Encoding Initiative](http://www.tei-c.org/index.xml) | Texts in digital form, chiefly in the humanities, social sciences and linguistics
-[Directory Interchange Format](http://gcmd.gsfc.nasa.gov/add/difguide/index.html) (DIF) | Scientific data sets
+[Directory Interchange Format](http://gcmd.gsfc.nasa.gov/add/difguide/index.html) (DIF) | Scientific datasets
 
 
 -----
