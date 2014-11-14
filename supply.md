@@ -132,15 +132,15 @@ Registry](http://www.iatiregistry.org/publisher).
 
 ### Data Governance
 
-Data governance has to do with how open data assets are managed both during their initial launch and on an ongoing basis. Governance policies clarify lines of authority within the government and within ministries for managing data, describe the process and requirements for releasing or updating data, and provide a means for users to engage providers over any issues or requests that arise.
+Data governance addresses how Open Data assets are managed both during their initial launch and on an ongoing basis. Governance policies clarify lines of authority within the government and ministries for managing data, describe the process and requirements for releasing or updating data, and provide a means for users to engage providers over any issues or requests that arise.
 
-Data governance is often addressed within the context of [open data policies](essentials.html#policies). Other resources include:
+Data governance is often addressed within the context of [Open Data policies](essentials.html#policies). Other resources include:
 
 * [Data Portal Quick-Setup Guides by data.gov.uk](http://data.gov.uk/category/tags/open-data-portal).
-  These resources provide an overview of governance arrangements both at a high level (inter-agency) as well as the local level (a single data catalog), and describe the different roles entailed in managing datasets.
+  These resources provide an overview of governance arrangements both at a high (inter-agency) level as well as the local level (a single data catalog), and describe the different roles in managing datasets.
 
 * [Project Open Data Implementation Guide](https://project-open-data.cio.gov/implementation-guide/).
-  Part of the U.S. Government's [Project Open Data](https://project-open-data.cio.gov/), this document provides guidance to agencies for implementing the [Executive Order on Open Data](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-). It covers, among other topics, guidance for creating and maintaining an enterprise data inventory (which would both open and non-open data) and a public data listing, guidance on engaging users to release data, and how to document data that cannot be released.
+  This document is part of the U.S. Government's [Project Open Data](https://project-open-data.cio.gov/), and provides guidance to agencies implementing the [Executive Order on Open Data](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-). Among other topics, it provides guidance for creating and maintaining an enterprise data inventory, which would both open and non-open [*** you mean "close"?] data, and a public data listing; engaging users to release data; and documenting data that cannot be released.
 
 
 ### Anonymization
