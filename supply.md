@@ -44,7 +44,7 @@ Statistics are replete with standards that determine how to classify and organiz
 
 * [UK Guidelines for Measuring Statistical Quality](http://www.ons.gov.uk/ons/guide-method/method-quality/quality/guidelines-for-measuring-statistical-quality/index.html). These guidelines for measuring statistical quality use the same general dimensions as the guidance from EuroStat described previously in General Standards.
 
-* [Quality of Statistical Output Checklist](http://www.cbs.nl/NR/rdonlyres/4119715F-7437-4379-9A70-90A0893F949E/0/2009ChecklistQualityofStatisticalOutput.pdf) This is a framework for assessing statistical quality along 19 characteristics, with the goal of creating a statistical quality checklist.
+* [Quality of Statistical Output Checklist](http://www.cbs.nl/NR/rdonlyres/4119715F-7437-4379-9A70-90A0893F949E/0/2009ChecklistQualityofStatisticalOutput.pdf). This is a framework for assessing statistical quality along 19 characteristics, with the goal of creating a statistical quality checklist.
 
 * The **International Monetary Fund** has two related frameworks that provide guidance for national statistics: the [General Data Dissemination System](http://dsbb.imf.org/Pages/GDDS/Home.aspx) (GDDS) and the [Special Data Dissemination System](http://dsbb.imf.org/Pages/SDDS/Home.aspx) (SDDS). Both the GDDS and the SDDS are designed to enhance the availability of timely and comprehensive statistics and therefore contribute to the pursuit of sound macroeconomic policies. The SDDS provides targeted guidance to members seeking access to international capital markets, and is expected to contribute to the improved functioning of financial markets as well.
 
