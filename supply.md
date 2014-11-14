@@ -19,7 +19,7 @@ A similar set of dimensions, published in the [Project Open Data document](http:
 
 * **Public:** the degree to which government data are treated with a presumption that favors openness to the extent permitted by law and subject to privacy, confidentiality, security or other valid restrictions.
 * **Accessible:** the degree to which Open Data are made available in convenient, modifiable and open formats that can be retrieved, downloaded, indexed and searched.
-* **Described:** how fully Open Data are described so that consumers of the data have sufficient information to understand their strengths, weaknesses, analytical limitations and security requirements, as well as how to process them.
+* **Described:** how fully Open Data are described so that consumers of the data have sufficient information to understand their strengths, weaknesses, analytical limitations and security requirements and how to process them.
 * **Reusable:** whether Open Data are made available under an open license that places no restrictions on their use.
 * **Complete:** whether Open Data are published in primary forms (i.e., as collected at the source), with the finest possible level of granularity that is practicable and permitted by law and other requirements.
 * **Timely:** how soon Open Data are made available so as to preserve their value.
