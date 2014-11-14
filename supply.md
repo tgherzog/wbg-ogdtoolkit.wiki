@@ -141,10 +141,10 @@ Data governance is often addressed within the context of [Open Data policies](es
 
 * [Project Open Data Implementation Guide](https://project-open-data.cio.gov/implementation-guide/).
   This document is part of the U.S. Government's [Project Open Data](https://project-open-data.cio.gov/), and provides guidance to agencies implementing the [Executive Order on Open Data](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-). Among other topics, it provides guidance for:
-  * creating and maintaining an enterprise data inventory of all datasets in an agency's possession
-  * creating a public data listing (a sub-set of the inventory)
-  * engaging users to facilitate and prioritize the release of data
-  * documenting data that cannot be released
+  * Creating and maintaining an enterprise data inventory of all datasets in an agency's possession
+  * Creating a public data listing (a subset of the inventory)
+  * Engaging users to facilitate and prioritize the release of data
+  * Documenting data that cannot be released
 
 
 ### Anonymization
