@@ -36,7 +36,7 @@ While the principles of quality described in the previous sections generally app
 
 ### Statistics and National Accounts
 
-National Accounts present the income, output and expenditure categories across an economy for various entities such as households, businesses and government. These statistics are generally produced and/or coordinated by National Statistics Offices (NSOs) in each country in accordance with detailed standards and methodologies. 
+National Accounts provide income, output and expenditure categories across an economy for various entities such as households, businesses and government. These statistics are generally produced and/or coordinated by National Statistics Offices (NSOs) in each country in accordance with detailed standards and methodologies. 
 
 Statistics are replete with standards that define how to classify and organize statistics and how to assess quality. These are generally most useful to NSOs.
 
