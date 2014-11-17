@@ -9,7 +9,10 @@ This section provides guidance on the selection and implementation of various te
 
 # What does an Open Data Platform Look Like? #
 
->Summary of key technology considerations in OD platform design. I suggest building from the list developed in the Whythawk report, and including abbreviated summaries from that same report (some of the white paper discussion can fit here as well):
+An Open Data platform provides an online "front door" for end users to access the data and resources available under an Open Data initiative. Typically, an Open Data platform is a synthesis of different products and services, such as a data catalog (that provides easy access to available datasets), an online forum (questions, technical support and feedback), a knowledge base (background and training materials), a blog (communications and outreach) or an events calendar. These services are often delivered via different products designed for specific purposes and inter-operability, as opposed to a single product that does everything.
+
+The centerpiece of an Open Data platform is typically data catalog. As described below, data catalogs can be relatively simple and "stand alone" or they can be very sophisticated, an integrated with other systems. However, all open data catalogs share a few common characteristics (more extensive lists of characteristics are [also available](https://checklists.opquast.com/en/opendata)):
+
 
 * Metadata: Descriptive and Structural
 * Machine readable data access
