@@ -36,14 +36,14 @@ Books, handbooks, manuals, presentations and other training materials on the top
   learned by pioneers of the Open Data movement; for public servants in
   government, non-profits and NGOs
 
-* [Open Data Research Network](http://opendataresearch.org/)**. The Open Data Research network
-  connects researchers from across the world working to explore the
-  implementation and impact of open data initiatives.
+* [Open Data Research Network](http://opendataresearch.org/)**. Network that
+  connects researchers from across the world who are exploring the
+  implementation and impact of Open Data initiatives
 
 * [Beyond Transparency: Open Data and the Future of Civic Innovation](http://beyondtransparency.org/)**. Book that surveys Open Data, with a focus on its
   civic applications; practitioners discuss their accomplishments with open civic data
 
-* [Open Data for Resilience Initiative (DRI) Field Guide](https://www.gfdrr.org/sites/gfdrr.org/files/publication/OPENDRI_fieldGuide_WEB_0.pdf)** (World Bank). How to craft a strategic
+* [Open Data for Resilience Initiative (DRI) Field Guide](https://www.gfdrr.org/sites/gfdrr.org/files/publication/OPENDRI_fieldGuide_WEB_0.pdf)** (World Bank). Discusses how to craft a strategic
   vision, budget, hire personnel and evaluate impacts of Open Data and
   implement the Open DRI vision to build resilient societies; intended
   to improve access to disaster risk management data from public data
