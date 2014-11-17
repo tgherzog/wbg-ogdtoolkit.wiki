@@ -13,20 +13,21 @@ An Open Data platform provides an online "front door" for end users to access th
 
 The centerpiece of an Open Data platform is typically data catalog. As described below, data catalogs can be relatively simple and "stand alone" or they can be very sophisticated, an integrated with other systems. However, all open data catalogs share a few common characteristics (more extensive lists of characteristics are [also available](https://checklists.opquast.com/en/opendata)):
 
+* **Easy user access.** Typically have no registration
 
-* Metadata: Descriptive and Structural
-* Machine readable data access
-* User accessibility (no registration)
-* Data licensing: transparent, obvious, support for CC, ODL and other standards
-* Clear source attribution
-* Robust search (free text, faceting)
-* API support
-* Persistent data URI’s
-* Federation and harvesting
-* User experience (easy to use)
-* Standards compliance
-* Information security, performance and redundancy (not currently nt he Whythawk report)
-* User feedback and engagement (not currently in the Whythawk report)
+* **Search**. Faceted, SEO friendly
+
+* **Machine readable data access**. 
+
+* **Metadata**. including source attribution, most recent date
+
+* **Clear data licenses**. transparent, obvious, support for CC, ODL and other standards
+
+* **Data Visualization/Preview**. 
+
+* **Standards compliance**. Data formats, metadata, persistent URLs
+
+* **Application Programming Interface**. (can talk about harvesting here too)
 
 
 # Four Models of an Open Data Platform #
@@ -115,7 +116,10 @@ decide to migrate away from the SaaS model.
 
 *Need summary annotations*
 
-* Platforms white paper *Do we want to release this publicly?*
-* [Whythawk report](#LINK)
+* [Technology Options for Open Government Data Platforms](docs/OGDPlatforms-White-Paper.docx) (World Bank, January, 2014). This white paper discusses characteristics of several different products and services provided by different organizations.
+
+* [Technical Assessment of Open Data Platforms for National Statistical Organisations](#LINK) (World Bank, October, 2014). This research report is intended to provide a better understanding and assessment of the technical issues related to data dissemination tools that NSOs use (or could use) to distribute data to the public under an open data initiative. 
+
 * <https://checklists.opquast.com/en/opendata>
+
 * [ODI Presentation: How to choose the right open data platform for you](http://www.scribd.com/doc/246134303/How-to-choose-the-right-open-data-platform-for-you)
