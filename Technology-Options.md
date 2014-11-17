@@ -59,7 +59,7 @@ which additional or custom features may be added.
 
 ## DKAN ##
 
-[DKAN](http://nucivic.com/dkan](http://nucivic.com/dkan) is designed to be "feature compatible" with CKAN. This means that its
+[DKAN](http://nucivic.com/dkan) is designed to be "feature compatible" with CKAN. This means that its
 underlying API is identical, so systems designed to be compatible
 with CKAN's API should work equally well with DKAN. DKAN is also
 open source, but it is based on Drupal, a popular content management system
@@ -85,11 +85,24 @@ developer community.
 
 ## Open Data Soft ##
 
-*Add from Platforms paper*
+[OpenDataSoft](http://www.opendatasoft.com) is a cloud-based SaaS platform that offers a comprehensive suite of open data and visualisation tools. The platform supports common Open Data formats such as CSV, JSON and XML, alongside many geospatial formats such as KML, OSM and SHP. Search functionality is very straight forward and easy to use.
+
+**Examples**
+
+* [Open Data Brussels](opendata.brussels.be)
+* [Paris Data](opendata.paris.fr)
+* [SNCF](data.sncf.com)
+
+
 
 ## Semantic Media Wiki ##
 
-*Add from Platforms paper*
+[Semantic MediaWiki](http://semantic-mediawiki.org) is an extension of [MediaWiki](https://www.mediawiki.org)--the wiki application best known for powering [Wikipedia](http://en.wikipedia.org). While traditional wikis contain only text, Semantic MediaWiki adds semantic annotations that allow a wiki to function as a collaborative database and data catalog. Semantic MediaWiki is an [RDF](http://www.w3.org/RDF) implementation, meaning that both data and metadata are stored as linked data, and are accessible via linked data interfaces such as [SPARQL](http://en.wikipedia.org/wiki/SPARQL).
+
+**Examples**
+
+* [OpenEI](openei.org)
+
 
 ## Socrata ##
 
@@ -101,7 +114,7 @@ for others to use. Additionally, Socrata offers an open-source version
 of its API, intended to facilitate transitions for customers that
 decide to migrate away from the SaaS model.
 
-*Examples*
+**Examples**
 
 * [Chicago (U.S.)](https://data.cityofchicago.org)
 * [San Francisco (U.S.)](https://data.sfgov.org)
@@ -111,7 +124,16 @@ decide to migrate away from the SaaS model.
 
 ## Swirrl ##
 
-*Add from platforms paper*
+[Swirrl](http://www.swirrl.com) is a cloud-based SaaS Open Data platform
+built on linked data technologies (such as [RDF](http://www.w3.org/RDF) and [SPARQL](http://en.wikipedia.org/wiki/SPARQL)) designed to achieve 100% compliance with the
+[5-star open data model](http://5stardata.info). However, Swirrl also makes data
+available via more conventional structures such as CSV.
+
+**Examples**
+
+* [OpenDataCommunities](opendatacommunities.org)
+* [Open Data Scotland](opendatascotland.org)
+* [Hampshire City Council](linkeddata.hants.gov.uk)
 
 
 
