@@ -75,18 +75,17 @@ Barometer](http://www.opendataresearch.org/project/2013/odb).
 * [MyData Office of Educational Technology](http://www.ed.gov/edblogs/technology/mydata/)
 * [CheckMySchool](http://www.checkmyschool.org/main-page)
 
-#### Environment
-
-* [Open Climate Data](http://data.worldbank.org/data-catalog/climate-change)
-* [Fuel Economy Data](http://www.fueleconomy.gov/feg/download.shtml), US Environmental Protection Agency
-* [New York City Environment Open Data](https://data.cityofnewyork.us/data?cat=environment)
-
-
 #### Energy & Extractive Industries
 
 * [Extractive Industries Transparency Initiative](http://eiti.org/countries)
 * [US Department of Energy](http://energy.gov/data/downloads/open-data-catalogue)
 * [Enel Open Data](http://data.enel.com/) - Largest power company in Italy
+
+#### Environment
+
+* [Open Climate Data](http://data.worldbank.org/data-catalog/climate-change)
+* [Fuel Economy Data](http://www.fueleconomy.gov/feg/download.shtml), US Environmental Protection Agency
+* [New York City Environment Open Data](https://data.cityofnewyork.us/data?cat=environment)
 
 #### Geospatial
 
@@ -102,7 +101,6 @@ Barometer](http://www.opendataresearch.org/project/2013/odb).
 #### Information and Communication Technologies (ICT)
 
 * [Australian ICT Open Datasets](http://data.gov.au/data/?category=Information-communications-technologies)
-
 
 #### Transport
 
