@@ -117,7 +117,7 @@ beginnings of those solutions. In other cases, the private sector may have its o
 encourage innovation towards any public purpose imaginable. The following events and engagements target specific
 challenges and attempt to identify appropriate solutions:
 
-* **'Utility' Hackathons.** Utility hackathons are organized
+* **Utility Hackathons.** Utility hackathons are organized
   around particular development challenges where data has already been
   surfaced, such as through data liberation scrape-a-thons. Technologists typically
   use existing data to develop and build utility apps that solve
