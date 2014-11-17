@@ -5,7 +5,7 @@
 
 ---
 
-This section provides guidance on the selection and implementation of various technologies used to implement Open Data platforms with a particular focus on open data catalogs: the web-based systems used to make data available to end users. It is intended for IT specialists who will play a lead or coordinating role in managing the technical infrastructure of an Open Data initiative.
+This section provides guidance on the selection and implementation of various technologies used to develop Open Data platforms, with a particular focus on Open Data catalogs, which are the web-based systems used to make data available to end users. It is intended for IT specialists who play a lead or coordinating role in managing the technical infrastructure of an Open Data initiative.
 
 # What does an Open Data Platform Look Like? #
 
