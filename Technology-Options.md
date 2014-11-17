@@ -11,24 +11,27 @@ This section provides guidance on the selection and implementation of various te
 
 An Open Data platform provides an online "front door" for end users to access the data and resources available under an Open Data initiative. Typically, an Open Data platform is a synthesis of different products and services, such as a data catalog (that provides easy access to available datasets), an online forum (questions, technical support and feedback), a knowledge base (background and training materials), a blog (communications and outreach) or an events calendar. These services are often delivered via different products designed for specific purposes and inter-operability, as opposed to a single product that does everything.
 
-The centerpiece of an Open Data platform is typically data catalog. As described below, data catalogs can be relatively simple and "stand alone" or they can be very sophisticated, an integrated with other systems. However, all open data catalogs share a few common characteristics (more extensive lists of characteristics are [also available](https://checklists.opquast.com/en/opendata)):
+The centerpiece of an Open Data platform is typically data catalog. As described below, data catalogs can be relatively simple and "stand alone" or they can be very sophisticated, an integrated with other systems. However, open data catalogs typically share a few common characteristics (more extensive lists are [also available](https://checklists.opquast.com/en/opendata)):
 
-* **Easy user access.** Typically have no registration
+* **Easy access**. Open Data catalogs make it very easy for users to access data quickly, freely, and intuitively. Open Data catalogs require no registration or login to access the catalog, since these requirements discourage exploration and use.
 
-* **Search**. Faceted, SEO friendly
+* **Search**. Open Data catalogs make data easy to find. Most data catalogs sort data by subject, organization or type of data, and support [full text searching](http://en.wikipedia.org/wiki/Full_text_search) of catalog contents. Many Open Data catalogs implement [search engine optimization](http://en.wikipedia.org/wiki/Search_engine_optimization) to expose data to conventional search engines.
 
-* **Machine readable data access**. 
+* **Machine readable data access**. Data are available for download in [machine-readable, non-proprietary electronic formats](essentials.html#definition). To the extent possible, the preference is to have all data in a dataset available as a single download file.
 
-* **Metadata**. including source attribution, most recent date
+* **Metadata**. Key metadata, such as publication date and attribution, are prominently displayed for each dataset. Many Open Data catalogs implement the [Dublin Core metadata standard](supply.html#metadata), and make the metadata available in machine readable formats.
 
-* **Clear data licenses**. transparent, obvious, support for CC, ODL and other standards
+* **Clear data licenses**. [Data licenses](essentials.html#licenses) are clearly and prominently displayed for each dataset. If data are licensed under Creative Commons, the Open Data License, or other standards, transparent, links to these licenses are included.
 
-* **Data Visualization/Preview**. 
+* **Data Preview/Visualization**. Many Open Data catalogs include some facility to preview the data prior to download, or to visualize the data using built-in graphing or mapping tools.
 
-* **Standards compliance**. Data formats, metadata, persistent URLs
+* **Standards compliance**. Most Open Data catalogs have built-in support for various standards, such as [data formats](http://opendatahandbook.org/en/appendices/file-formats.html) (CSV, XML, JSON etc) and [metadata](supply.html#metadata) (Dublin Core). Open Data catalogs typically make each dataset available at a unique and permanent URL, which makes it possible to cite and link to the data directly.
 
-* **Application Programming Interface**. (can talk about harvesting here too)
+* **Application Programming Interface**. Application Programming Interfaces (APIs), allow software developers to access the Open Data catalog--and often the data itself--through software. APIs facilitate data discovery, analysis, catalog integration, [harvesting of metadata](https://www.data.gov/developers/harvesting) from external sites, and a whole host of applications.
 
+* **Security**. Open Data catalogs implement security measures to protect data and metadata from being changed by unauthorized users.
+
+Open Data catalogs generally follow one of two service delivery models. **Open Source** platforms are nominally "free," in that they may be acquired via download for no cost, and may be modified or customized without restriction or licensing fees. These products can be hosted on dedicated servers or on cloud-based infrastructure, but either way place the onus on the catalog operator to manage IT logistics (some vendors provide cloud-hosting of open source products as a service).  In contrast, **Software as a Service** (SaaS) products are available from various vendors for a monthly or annual fee, and vendors assume responsibility for IT management, security and software updates. SaaS vendors also typically provide training and some measure of customization.
 
 # Four Models of an Open Data Catalog #
 
