@@ -30,7 +30,7 @@ The centerpiece of an Open Data platform is typically data catalog. As described
 * **Application Programming Interface**. (can talk about harvesting here too)
 
 
-# Four Models of an Open Data Platform #
+# Four Models of an Open Data Catalog #
 
 Integrate [this interactive graphic](http://tim.zognet.net/wb/it/index.html)
 
