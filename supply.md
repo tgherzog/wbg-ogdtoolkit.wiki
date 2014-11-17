@@ -76,7 +76,7 @@ Budget data refer to public sector spending, disaggregated by level of governmen
 
 ### Transport Data
 
-Transport data can provide information on high-level infrastructure, usage and capacity (i.e., extent of roads, number of vehicles in a population, fuel consumption). In this context, however, transport data is related to public or mass transit, such as the availability of trains, buses, taxis and schedules.
+Transport data can provide information on high-level infrastructure, usage and capacity (e.g., extent of roads, number of vehicles in a population, fuel consumption). In this context, however, transport data is related to public or mass transit, such as the availability of trains, buses, taxis and schedules.
 
 Transport data producers should be familiar with the [General Transit Feed Specification](https://developers.google.com/transit/gtfs) (GTFS). GTFS is a machine-readable data standard for transportation schedules, data and associated geographic information that encourages re-use. [The TransitApp](http://thetransitapp.com) is an example of an application that takes advantage of GTFS-formatted data published by several cities.
 

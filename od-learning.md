@@ -21,7 +21,7 @@ Books, handbooks, manuals, presentations and other training materials on the top
   government data
 
 * [Data Wrangling Handbook](http://schoolofdata.org/handbook/)** (School of Data). Provides a glossary
-  and explains the basic stages of data processing (i.e., acquisition,
+  and explains the basic stages of data processing (e.g., acquisition,
   extraction, cleaning, transformation, integration, analysis,
   presentation); for all experience levels
 
