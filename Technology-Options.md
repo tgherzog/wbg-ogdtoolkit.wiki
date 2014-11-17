@@ -52,14 +52,14 @@ which additional or custom features may be added.
 
 ## DKAN ##
 
-[DKAN](http://nucivic.com/dkan](http://nucivic.com/dkan) is designed to be "feature compatible" with CKAN; that is, its
-underlying API is identical (i.e., systems designed to be compatible
-with CKAN's API should work equally well with DKAN). DKAN is also
-open-source, but is based on Drupal, a popular content management system
+[DKAN](http://nucivic.com/dkan](http://nucivic.com/dkan) is designed to be "feature compatible" with CKAN. This means that its
+underlying API is identical, so systems designed to be compatible
+with CKAN's API should work equally well with DKAN. DKAN is also
+open source, but it is based on Drupal, a popular content management system
 written in PHP instead of Python. This may be more appealing to
 organizations that have already invested in Drupal-based websites.
 Drupal has its own modular architecture with thousands of modules
-available for download (custom modules are also possible), and a large
+available for download, as well as an option to customize modules, and a large
 developer community.
 
 **Examples**
@@ -68,7 +68,7 @@ developer community.
 
 ## Junar ##
 
-[Junar](http://www.junar.com) is a cloud-based SaaS open data platform, so data is typically managed within Junar’s infrastructure (the “all-in-one” model). Junar can either provide a complete data catalog or can provide data via an API to a separate user catalog.
+[Junar](http://www.junar.com) is a cloud-based SaaS Open Data platform, so data is typically managed within Junar’s infrastructure (the “all-in-one” model). Junar can provide either a complete data catalog or data via an API to a separate user catalog.
 
 *Examples*
 
@@ -86,12 +86,12 @@ developer community.
 
 ## Socrata ##
 
-[Socrata](http://www.socrata.com) is a cloud-based SaaS open data
-catalog platform that provides API, catalog, and data manipulation
+[Socrata](http://www.socrata.com) is a cloud-based SaaS Open Data
+catalog platform that provides API, catalog and data manipulation
 tools. One distinguishing feature of Socrata is that it allows users to
-create views and visualizations based on published data and save those
-for others to use. Additionally, Socrata offers an open source version
-of their API, intended to facilitate transitions for customers that
+create views and visualizations based on published data and save them
+for others to use. Additionally, Socrata offers an open-source version
+of its API, intended to facilitate transitions for customers that
 decide to migrate away from the SaaS model.
 
 *Examples*
