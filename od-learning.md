@@ -8,7 +8,7 @@ Books, handbooks, manuals, presentations and other training materials on the top
   resources for training, outreach, seminars, multimedia and data tools
 
 * [Open Data at the World Bank](http://data.worldbank.org/sites/default/files/1/opendatatechnicaltrainingeap.pdf). PowerPoint presentation
-  summarizing the World Bank's Open Data Initiative; typically used as
+  summarizing the World Bank's Open Data initiative; typically used as
   part of in-country training sessions
 
 * [Guidelines on Open Data for Citizen Engagement](http://www.unpan.org/DPADM/EGovernment/OpenGovernmentDataandServices/tabid/1536/language/en-US/Default.aspx)** (United
