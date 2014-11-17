@@ -105,12 +105,12 @@ support Open Data:
   accountability and improve the delivery and quality of public services
   through technology-enabled citizen engagement
 
-* [Open Government Partnership](http://www.opengovpartnership.org/).  A multilateral initiative that aims to secure concrete
+* [Open Government Partnership](http://www.opengovpartnership.org/). A multilateral initiative that aims to secure concrete
   commitments from governments to promote transparency, empower
   citizens, fight corruption and harness new technologies to strengthen
   governance
 
-* [Partnership for Open Data (POD)](https://www.facebook.com/p4opendata/info).  Global
+* [Partnership for Open Data (POD)](https://www.facebook.com/p4opendata/info). Global
   partnership to help policymakers and citizens in developing countries
   understand and exploit the benefits of Open Data
 
