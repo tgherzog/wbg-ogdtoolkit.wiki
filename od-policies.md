@@ -1,6 +1,6 @@
 
-Open Data policies serve two groups of users: Governments and other "supply-side" organizations on one side, and
-citizens and other data consumers on another. Each group gains distinct benefits and assistance from Open Data policies.
+Open Data policies serve two groups of users: Governments and other "supply-side" organizations, and
+citizens and other data consumers. Each group gains distinct benefits and assistance from Open Data policies.
 For governments, ministries and supply-side organizations, they provide guidance, instructions, requirements and tools
 for implementing Open Data. Policies often spell out which types of data may **not** be considered open and why, and how
 to safeguard sensitive information. They may also establish governance of the Open Data initiative, describe
