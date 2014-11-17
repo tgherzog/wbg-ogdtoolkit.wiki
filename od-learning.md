@@ -34,7 +34,7 @@ Books, handbooks, manuals, presentations and other training materials on the top
 
 * [Open Data Field Guide](http://www.socrata.com/open-data-field-guide-chapter/about/)** (Socrata). Collection of lessons
   learned by pioneers of the Open Data movement; for public servants in
-  government, nonprofits and NGOs
+  government, non-profits and NGOs
 
 * [Open Data Research Network](http://opendataresearch.org/)**. The Open Data Research network
   connects researchers from across the world working to explore the
