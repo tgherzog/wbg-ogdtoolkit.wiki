@@ -97,7 +97,7 @@ open source, but it is based on Drupal, a popular content management system
 written in PHP instead of Python. This may be more appealing to
 organizations that have already invested in Drupal-based websites.
 Drupal has its own modular architecture with thousands of modules
-available for download, as well as an option to customize modules, and a large
+available for download. It also has an option to customize modules and a large
 developer community.
 
 **Examples**
