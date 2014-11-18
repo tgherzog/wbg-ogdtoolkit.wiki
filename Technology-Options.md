@@ -85,7 +85,7 @@ developer community.
 
 ## Open Data Soft ##
 
-[OpenDataSoft](http://www.opendatasoft.com) is a cloud-based SaaS platform that offers a comprehensive suite of open data and visualisation tools. The platform supports common Open Data formats such as CSV, JSON and XML, alongside many geospatial formats such as KML, OSM and SHP. Search functionality is very straight forward and easy to use.
+[OpenDataSoft](http://www.opendatasoft.com) is a cloud-based SaaS platform that offers a comprehensive suite of Open Data and visualization tools. The platform supports common Open Data formats such as CSV, JSON and XML, as well as many geospatial formats such as KML, OSM and SHP. Search functionality is very straightforward and easy to use.
 
 **Examples**
 
@@ -97,7 +97,7 @@ developer community.
 
 ## Semantic Media Wiki ##
 
-[Semantic MediaWiki](http://semantic-mediawiki.org) is an extension of [MediaWiki](https://www.mediawiki.org)--the wiki application best known for powering [Wikipedia](http://en.wikipedia.org). While traditional wikis contain only text, Semantic MediaWiki adds semantic annotations that allow a wiki to function as a collaborative database and data catalog. Semantic MediaWiki is an [RDF](http://www.w3.org/RDF) implementation, meaning that both data and metadata are stored as linked data, and are accessible via linked data interfaces such as [SPARQL](http://en.wikipedia.org/wiki/SPARQL).
+[Semantic MediaWiki](http://semantic-mediawiki.org) is an extension of [MediaWiki](https://www.mediawiki.org) -- the wiki application best known for powering [Wikipedia](http://en.wikipedia.org). While traditional wikis contain only text, Semantic MediaWiki adds semantic annotations that allow a wiki to function as a collaborative database and data catalog. Semantic MediaWiki is an [RDF](http://www.w3.org/RDF) implementation, meaning that both data and metadata are stored as linked data and are accessible via linked data interfaces such as [SPARQL](http://en.wikipedia.org/wiki/SPARQL).
 
 **Examples**
 
@@ -109,7 +109,7 @@ developer community.
 [Socrata](http://www.socrata.com) is a cloud-based SaaS Open Data
 catalog platform that provides API, catalog and data manipulation
 tools. One distinguishing feature of Socrata is that it allows users to
-create views and visualizations based on published data and save them
+create views and visualizations based on published data and to save them
 for others to use. Additionally, Socrata offers an open-source version
 of its API, intended to facilitate transitions for customers that
 decide to migrate away from the SaaS model.
@@ -126,7 +126,7 @@ decide to migrate away from the SaaS model.
 
 [Swirrl](http://www.swirrl.com) is a cloud-based SaaS Open Data platform
 built on linked data technologies (such as [RDF](http://www.w3.org/RDF) and [SPARQL](http://en.wikipedia.org/wiki/SPARQL)) designed to achieve 100% compliance with the
-[5-star open data model](http://5stardata.info). However, Swirrl also makes data
+[5-star Open Data model](http://5stardata.info). However, Swirrl also makes data
 available via more conventional structures such as CSV.
 
 **Examples**
