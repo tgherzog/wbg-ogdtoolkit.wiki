@@ -174,7 +174,7 @@ available via more conventional structures such as CSV.
 
 * [Technology Options for Open Government Data Platforms](../docs/OGDPlatforms-White-Paper.docx) (World Bank, January, 2014). This white paper discusses characteristics of several products and services provided by different organizations.
 
-* [Technical Assessment of Open Data Platforms for National Statistical Organisations](#LINK) (World Bank, October, 2014). This research report is intended to provide a better understanding and assessment of the technical issues related to data dissemination tools that NSOs use or could use to distribute data to the public under an Open Data initiative.
+* [Technical Assessment of Open Data Platforms for National Statistical Organisations](#LINK) (World Bank, October, 2014). This research report is intended to provide a better understanding and assessment of the technical issues related to data dissemination tools that NSOs use to distribute data to the public under an Open Data initiative.
 
 * <https://checklists.opquast.com/en/opendata>
 
