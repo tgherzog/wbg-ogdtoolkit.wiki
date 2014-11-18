@@ -83,7 +83,7 @@ developer community.
 * [Chile](http://recursos.datos.gob.cl)
 * [Costa Rica](http://datosabiertos.gob.go.cr)
 
-## Open Data Soft ##
+## OpenDataSoft ##
 
 [OpenDataSoft](http://www.opendatasoft.com) is a cloud-based SaaS platform that offers a comprehensive suite of Open Data and visualization tools. The platform supports common Open Data formats such as CSV, JSON and XML, as well as many geospatial formats such as KML, OSM and SHP. Search functionality is very straightforward and easy to use.
 
