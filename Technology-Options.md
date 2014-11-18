@@ -140,7 +140,7 @@ developer community.
 [Socrata](http://www.socrata.com) is a cloud-based SaaS Open Data
 catalog platform that provides API, catalog and data manipulation
 tools. One distinguishing feature of Socrata is that it allows users to
-create views and visualizations based on published data and to save them
+create views and visualizations based on published data and save them
 for others to use. Additionally, Socrata offers an open-source version
 of its API, intended to facilitate transitions for customers that
 decide to migrate away from the SaaS model.
