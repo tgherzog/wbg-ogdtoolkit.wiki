@@ -11,14 +11,14 @@ This section provides guidance on the selection and implementation of various te
 
 An Open Data platform provides an online "front door" for end users to access the data and resources available under an
 Open Data initiative. Typically, an Open Data platform is a synthesis of different products and services, such as a data
-catalog, which provides easy access to available datasets; an online forum, for questions, technical support and
+catalog, which provides easy access to available datasets; an online forum for questions, technical support and
 feedback; a knowledge base of background and training materials; a blog for communications and outreach; and an events
 calendar. These services are often delivered via different products designed for specific purposes and interoperability,
 as opposed to a single product that does everything.
 
 The centerpiece of an Open Data platform is typically a data catalog. As described in the following paragraphs, data
 catalogs can be relatively simple and "stand alone," or they can be very sophisticated and integrated with other
-systems. Open Data catalogs, however, frequently share a few common characteristics (more extensive lists are [also
+systems. Most Open Data catalogs, however, share a few common characteristics (more extensive lists are [also
 available](https://checklists.opquast.com/en/opendata)):
 
 * **Easy access**. Open Data catalogs make it very easy for users to access data quickly, freely and intuitively. Access
