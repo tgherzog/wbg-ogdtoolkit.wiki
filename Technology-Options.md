@@ -73,12 +73,12 @@ Integrate [this interactive graphic](http://tim.zognet.net/wb/it/index.html)
 ### CKAN
 
 [CKAN](http://ckan.org/) is an open-source data catalog formally supported by the Open
-Knowledge Foundation ([http://okfn.org](http://okfn.org/)).  CKAN can be installed
+Knowledge Foundation ([http://okfn.org](http://okfn.org/)), and can be installed
 on any Linux server, including cloud-hosted configurations. The Open
 Knowledge Foundation also offers hosting services for a monthly
-fee.  CKAN is written in the Python programming language, and is
+fee. CKAN is written in the Python programming language and
 designed for publishing and managing data either through a user
-interface or through an API. CKAN has a modular architecture through
+interface or an API. CKAN has a modular architecture through
 which additional or custom features may be added.
 
 **Examples**
