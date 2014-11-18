@@ -126,7 +126,7 @@ decide to migrate away from the SaaS model.
 
 [Swirrl](http://www.swirrl.com) is a cloud-based SaaS Open Data platform
 built on linked data technologies (such as [RDF](http://www.w3.org/RDF) and [SPARQL](http://en.wikipedia.org/wiki/SPARQL)) designed to achieve 100% compliance with the
-[5-star Open Data model](http://5stardata.info). However, Swirrl also makes data
+[5-star Open Data model](http://5stardata.info). Swirrl, however, also makes data
 available via more conventional structures such as CSV.
 
 **Examples**
@@ -141,10 +141,10 @@ available via more conventional structures such as CSV.
 
 *Need summary annotations*
 
-* [Technology Options for Open Government Data Platforms](../docs/OGDPlatforms-White-Paper.docx) (World Bank, January, 2014). This white paper discusses characteristics of several different products and services provided by different organizations.
+* [Technology Options for Open Government Data Platforms](../docs/OGDPlatforms-White-Paper.docx) (World Bank, January, 2014). This white paper discusses characteristics of several products and services provided by different organizations.
 
-* [Technical Assessment of Open Data Platforms for National Statistical Organisations](#LINK) (World Bank, October, 2014). This research report is intended to provide a better understanding and assessment of the technical issues related to data dissemination tools that NSOs use (or could use) to distribute data to the public under an open data initiative. 
+* [Technical Assessment of Open Data Platforms for National Statistical Organisations](#LINK) (World Bank, October, 2014). This research report is intended to provide a better understanding and assessment of the technical issues related to data dissemination tools that NSOs use or could use to distribute data to the public under an Open Data initiative. 
 
 * <https://checklists.opquast.com/en/opendata>
 
-* [ODI Presentation: How to choose the right open data platform for you](http://www.scribd.com/doc/246134303/How-to-choose-the-right-open-data-platform-for-you)
+* [ODI Presentation: How to choose the right Open Data platform for you](http://www.scribd.com/doc/246134303/How-to-choose-the-right-open-data-platform-for-you)
