@@ -14,7 +14,7 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
   * [Open Data Learning Resources](od-learning)
   * [Technical Assistance for Open Data](od-ta)
   * [Open Data FAQs](od-faq)
-* [[Technology Options]]
+* [Technology Options](technology)
 * [Demand and Engagement](demand)
 * [Supply and Quality of Data](supply)
 * [Readiness Assessment Tool](odra)
