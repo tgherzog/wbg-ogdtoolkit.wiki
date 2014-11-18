@@ -7,39 +7,71 @@
 
 This section provides guidance on the selection and implementation of various technologies used to develop Open Data platforms, with a particular focus on Open Data catalogs, which are the web-based systems used to make data available to end users. It is intended for IT specialists who play a lead or coordinating role in managing the technical infrastructure of an Open Data initiative.
 
-# What does an Open Data Platform Look Like? #
+## What does an Open Data Platform Look Like?
 
-An Open Data platform provides an online "front door" for end users to access the data and resources available under an Open Data initiative. Typically, an Open Data platform is a synthesis of different products and services, such as a data catalog, which provides easy access to available datasets; an online forum, to provide questions, technical support and feedback; a knowledge base of background and training materials; a blog for communications and outreach; and an events calendar. These services are often delivered via different products designed for specific purposes and interoperability, as opposed to a single product that does everything.
+An Open Data platform provides an online "front door" for end users to access the data and resources available under an
+Open Data initiative. Typically, an Open Data platform is a synthesis of different products and services, such as a data
+catalog, which provides easy access to available datasets; an online forum, to provide questions, technical support and
+feedback; a knowledge base of background and training materials; a blog for communications and outreach; and an events
+calendar. These services are often delivered via different products designed for specific purposes and interoperability,
+as opposed to a single product that does everything.
 
-The centerpiece of an Open Data platform is typically a data catalog. As described in the following paragraphs, data catalogs can be relatively simple and "stand alone," or they can be very sophisticated and integrated with other systems. Open Data catalogs, however, frequently share a few common characteristics (more extensive lists are [also available](https://checklists.opquast.com/en/opendata)):
+The centerpiece of an Open Data platform is typically a data catalog. As described in the following paragraphs, data
+catalogs can be relatively simple and "stand alone," or they can be very sophisticated and integrated with other
+systems. Open Data catalogs, however, frequently share a few common characteristics (more extensive lists are [also
+available](https://checklists.opquast.com/en/opendata)):
 
-* **Easy access**. Open Data catalogs make it very easy for users to access data quickly, freely and intuitively. Access to Open Data catalogs requires no registration or login, since such requirements would discourage exploration and use.
+* **Easy access**. Open Data catalogs make it very easy for users to access data quickly, freely and intuitively. Access
+to Open Data catalogs requires no registration or login, since such requirements would discourage exploration and use.
 
-* **Search**. Open Data catalogs make data easy to find. Most data catalogs sort data by subject, organization or type, and support [full text searching](http://en.wikipedia.org/wiki/Full_text_search) of catalog contents. Many Open Data catalogs implement [search engine optimization](http://en.wikipedia.org/wiki/Search_engine_optimization) to expose data to conventional search engines.
+* **Search**. Open Data catalogs make data easy to find. Most data catalogs sort data by subject, organization or type,
+and support [full text searching](http://en.wikipedia.org/wiki/Full_text_search) of catalog contents. Many Open Data
+catalogs implement [search engine optimization](http://en.wikipedia.org/wiki/Search_engine_optimization) to expose data
+to conventional search engines.
 
-* **Machine-readable data access**. Data are available for download in [machine-readable, non-proprietary electronic formats](essentials.html#definition). To the extent possible, the preference is to have all data in a dataset available as a single download file.
+* **Machine-readable data access**. Data are available for download in [machine-readable, non-proprietary electronic
+formats](essentials.html#definition). To the extent possible, the preference is to have all data in a dataset available
+as a single download file.
 
-* **Metadata**. Key metadata, such as publication date and attribution, are prominently displayed for each dataset. Many Open Data catalogs implement the [Dublin Core metadata standard](supply.html#metadata), and make the metadata available in machine-readable formats.
+* **Metadata**. Key metadata, such as publication date and attribution, are prominently displayed for each dataset. Many
+Open Data catalogs implement the [Dublin Core metadata standard](supply.html#metadata), and make the metadata available
+in machine-readable formats.
 
-* **Clear data licenses**. [Data licenses](essentials.html#licenses) are clearly and prominently displayed for each dataset. If data are licensed under Creative Commons, the Open Data License or other standards, transparent links to these licenses are included.
+* **Clear data licenses**. [Data licenses](essentials.html#licenses) are clearly and prominently displayed for each
+dataset. If data are licensed under Creative Commons, the Open Data License or other standards, transparent links to
+these licenses are included.
 
-* **Data preview/Vvisualization**. Many Open Data catalogs include some facility to preview the data prior to download, or to visualize the data using built-in graphing or mapping tools.
+* **Data preview/Vvisualization**. Many Open Data catalogs include some facility to preview the data prior to download,
+or to visualize the data using built-in graphing or mapping tools.
 
-* **Standards compliance**. Most Open Data catalogs have built-in support for various standards, such as [data formats](http://opendatahandbook.org/en/appendices/file-formats.html) (e.g., CSV, XML, JSON, etc.) and [metadata](supply.html#metadata) (i.e., Dublin Core). Open Data catalogs typically make each dataset available as a unique and permanent URL, which makes it possible to cite and link to the data directly.
+* **Standards compliance**. Most Open Data catalogs have built-in support for various standards, such as [data
+formats](http://opendatahandbook.org/en/appendices/file-formats.html) (e.g., CSV, XML, JSON, etc.) and
+[metadata](supply.html#metadata) (i.e., Dublin Core). Open Data catalogs typically make each dataset available as a
+unique and permanent URL, which makes it possible to cite and link to the data directly.
 
-* **Application Programming Interface**. Application Programming Interfaces (APIs) allow software developers to access the Open Data catalog -- and often the data itself -- through software. APIs facilitate data discovery, analysis, catalog integration, [harvesting of metadata](https://www.data.gov/developers/harvesting) from external sites and a whole host of applications.
+* **Application Programming Interface**. Application Programming Interfaces (APIs) allow software developers to access
+the Open Data catalog -- and often the data itself -- through software. APIs facilitate data discovery, analysis,
+catalog integration, [harvesting of metadata](https://www.data.gov/developers/harvesting) from external sites and a
+whole host of applications.
 
-* **Security**. Open Data catalogs implement security measures to protect data and metadata from being changed by unauthorized users.
+* **Security**. Open Data catalogs implement security measures to protect data and metadata from being changed by
+unauthorized users.
 
-Open Data catalogs generally follow one of two service delivery models. **Open Source** platforms are nominally "free," in that they may be acquired via download for no cost, and may be modified or customized without restriction or licensing fees. These products can be hosted on dedicated servers or on cloud-based infrastructure, but either way place the onus on the catalog operator to manage IT logistics (some vendors provide cloud-hosting of open source products as a service).  In contrast, **Software as a Service** (SaaS) products are available from various vendors for a monthly or annual fee, and vendors assume responsibility for IT management, security and software updates. SaaS vendors also typically provide training and some measure of customization.
+Open Data catalogs generally follow one of two service delivery models. **Open Source** platforms are nominally "free,"
+in that they may be acquired via download for no cost, and may be modified or customized without restriction or
+licensing fees. These products can be hosted on dedicated servers or on cloud-based infrastructure, but either way place
+the onus on the catalog operator to manage IT logistics (some vendors provide cloud-hosting of open source products as a
+service).  In contrast, **Software as a Service** (SaaS) products are available from various vendors for a monthly or
+annual fee, and vendors assume responsibility for IT management, security and software updates. SaaS vendors also
+typically provide training and some measure of customization.
 
-# Four Models of an Open Data Catalog #
+## Four Models of an Open Data Catalog
 
 Integrate [this interactive graphic](http://tim.zognet.net/wb/it/index.html)
 
-# Commonly Used Open Data Platforms #
+## Commonly Used Open Data Platforms
 
-## CKAN ##
+### CKAN
 
 [CKAN](http://ckan.org/) is an open-source data catalog formally supported by the Open
 Knowledge Foundation ([http://okfn.org](http://okfn.org/)).  CKAN can be installed
@@ -57,7 +89,7 @@ which additional or custom features may be added.
 * [United States](http://catalog.data.gov/)
 * [Africa Open Data](http://africaopendata.org/)
 
-## DKAN ##
+### DKAN
 
 [DKAN](http://nucivic.com/dkan) is designed to be "feature compatible" with CKAN. This means that its
 underlying API is identical, so systems designed to be compatible
@@ -73,7 +105,7 @@ developer community.
 
 * [Cologne (Germany)](http://www.offenedaten-koeln.de/)
 
-## Junar ##
+### Junar
 
 [Junar](http://www.junar.com) is a cloud-based SaaS Open Data platform, so data is typically managed within Junar’s infrastructure (the “all-in-one” model). Junar can provide either a complete data catalog or data via an API to a separate user catalog.
 
@@ -83,7 +115,7 @@ developer community.
 * [Chile](http://recursos.datos.gob.cl)
 * [Costa Rica](http://datosabiertos.gob.go.cr)
 
-## OpenDataSoft ##
+### OpenDataSoft
 
 [OpenDataSoft](http://www.opendatasoft.com) is a cloud-based SaaS platform that offers a comprehensive suite of Open Data and visualization tools. The platform supports common Open Data formats such as CSV, JSON and XML, as well as many geospatial formats such as KML, OSM and SHP. Search functionality is very straightforward and easy to use.
 
@@ -95,7 +127,7 @@ developer community.
 
 
 
-## Semantic Media Wiki ##
+### Semantic Media Wiki
 
 [Semantic MediaWiki](http://semantic-mediawiki.org) is an extension of [MediaWiki](https://www.mediawiki.org) -- the wiki application best known for powering [Wikipedia](http://en.wikipedia.org). While traditional wikis contain only text, Semantic MediaWiki adds semantic annotations that allow a wiki to function as a collaborative database and data catalog. Semantic MediaWiki is an [RDF](http://www.w3.org/RDF) implementation, meaning that both data and metadata are stored as linked data and are accessible via linked data interfaces such as [SPARQL](http://en.wikipedia.org/wiki/SPARQL).
 
@@ -104,7 +136,7 @@ developer community.
 * [OpenEI](openei.org)
 
 
-## Socrata ##
+### Socrata
 
 [Socrata](http://www.socrata.com) is a cloud-based SaaS Open Data
 catalog platform that provides API, catalog and data manipulation
@@ -122,7 +154,7 @@ decide to migrate away from the SaaS model.
 * [UNDP](https://data.undp.org)
 
 
-## Swirrl ##
+### Swirrl
 
 [Swirrl](http://www.swirrl.com) is a cloud-based SaaS Open Data platform
 built on linked data technologies (such as [RDF](http://www.w3.org/RDF) and [SPARQL](http://en.wikipedia.org/wiki/SPARQL)) designed to achieve 100% compliance with the
@@ -137,13 +169,13 @@ available via more conventional structures such as CSV.
 
 
 
-# Additional Resources #
+## Additional Resources
 
 *Need summary annotations*
 
 * [Technology Options for Open Government Data Platforms](../docs/OGDPlatforms-White-Paper.docx) (World Bank, January, 2014). This white paper discusses characteristics of several products and services provided by different organizations.
 
-* [Technical Assessment of Open Data Platforms for National Statistical Organisations](#LINK) (World Bank, October, 2014). This research report is intended to provide a better understanding and assessment of the technical issues related to data dissemination tools that NSOs use or could use to distribute data to the public under an Open Data initiative. 
+* [Technical Assessment of Open Data Platforms for National Statistical Organisations](#LINK) (World Bank, October, 2014). This research report is intended to provide a better understanding and assessment of the technical issues related to data dissemination tools that NSOs use or could use to distribute data to the public under an Open Data initiative.
 
 * <https://checklists.opquast.com/en/opendata>
 
