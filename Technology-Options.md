@@ -62,8 +62,7 @@ in that they may be acquired via download for no cost, and may be modified or cu
 licensing fees. These products can be hosted on dedicated servers or on cloud-based infrastructure, but both approaches
 require the catalog operator to manage IT logistics; some vendors provide cloud-hosting of open source products as a
 service.  In contrast, **Software as a Service** (SaaS) products are available from various vendors for a monthly or
-annual fee, and vendors assume responsibility for IT management, security and software updates. SaaS vendors also
-typically provide training and some measure of customization.
+annual fee, and vendors assume responsibility for IT management, security and software updates. SaaS vendors may also provide training and some measure of customization.
 
 ## Four Models of an Open Data Catalog
 
