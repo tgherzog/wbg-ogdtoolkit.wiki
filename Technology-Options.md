@@ -34,14 +34,14 @@ formats](essentials.html#definition). To the extent possible, the preference is 
 as a single download file.
 
 * **Metadata**. Key metadata, such as publication date and attribution, are prominently displayed for each dataset. Many
-Open Data catalogs implement the [Dublin Core metadata standard](supply.html#metadata), and make the metadata available
+Open Data catalogs implement the [Dublin Core metadata standard](supply.html#metadata) and make the metadata available
 in machine-readable formats.
 
 * **Clear data licenses**. [Data licenses](essentials.html#licenses) are clearly and prominently displayed for each
 dataset. If data are licensed under Creative Commons, the Open Data License or other standards, transparent links to
 these licenses are included.
 
-* **Data preview/Vvisualization**. Many Open Data catalogs include some facility to preview the data prior to download,
+* **Data preview/visualization**. Many Open Data catalogs include some facility to preview the data prior to download,
 or to visualize the data using built-in graphing or mapping tools.
 
 * **Standards compliance**. Most Open Data catalogs have built-in support for various standards, such as [data
