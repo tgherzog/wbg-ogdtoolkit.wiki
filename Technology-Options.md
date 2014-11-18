@@ -11,7 +11,7 @@ This section provides guidance on the selection and implementation of various te
 
 An Open Data platform provides an online "front door" for end users to access the data and resources available under an
 Open Data initiative. Typically, an Open Data platform is a synthesis of different products and services, such as a data
-catalog, which provides easy access to available datasets; an online forum, to provide questions, technical support and
+catalog, which provides easy access to available datasets; an online forum, for questions, technical support and
 feedback; a knowledge base of background and training materials; a blog for communications and outreach; and an events
 calendar. These services are often delivered via different products designed for specific purposes and interoperability,
 as opposed to a single product that does everything.
