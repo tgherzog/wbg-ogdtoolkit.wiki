@@ -1,11 +1,11 @@
-> This section will be rewritten based on information and guidance to
-> be provided by DECDG. Here is a [concept note](http://drive.google.com/open?id=1l1M_OGcw6JvhdizwMEoSaLyGz2-E3V3Onfib5uWLsJA).
-
-> [Original content here](http://data.worldbank.org/about/open-government-data-toolkit/it-solutions)
-
+---
+title: Technology Options
 ---
 
-This section provides guidance on the selection and implementation of various technologies used to develop Open Data platforms, with a particular focus on Open Data catalogs, which are the web-based systems used to make data available to end users. It is intended to support IT specialists who play a lead or coordinating role in managing the technical infrastructure of an Open Data initiative.
+This section provides guidance on the selection and implementation of various technologies used to develop Open Data
+platforms, with a particular focus on Open Data catalogs, which are the web-based systems used to make data available to
+end users. It is intended to support IT specialists who play a lead or coordinating role in managing the technical
+infrastructure of an Open Data initiative.
 
 ## What does an Open Data Platform Look Like?
 
@@ -62,7 +62,8 @@ in that they may be acquired via download for no cost, and may be modified or cu
 licensing fees. These products can be hosted on dedicated servers or on cloud-based infrastructure, but both approaches
 require the catalog operator to manage IT logistics; some vendors provide cloud-hosting of open source products as a
 service.  In contrast, **Software as a Service** (SaaS) products are available from various vendors for a monthly or
-annual fee, and vendors assume responsibility for IT management, security and software updates. SaaS vendors may also provide training and some measure of customization.
+annual fee, and vendors assume responsibility for IT management, security and software updates. SaaS vendors may also
+provide training and some measure of customization.
 
 ## Four Models of an Open Data Catalog
 
@@ -72,8 +73,8 @@ Integrate [this interactive graphic](http://tim.zognet.net/wb/it/index.html)
 
 ### CKAN
 
-[CKAN](http://ckan.org/) is an open-source data catalog formally supported by the Open
-Knowledge Foundation ([http://okfn.org](http://okfn.org/)), and can be installed
+[CKAN](http://ckan.org/) is an open-source data catalog formally supported by the [Open
+Knowledge Foundation](http://okfn.org), and can be installed
 on any Linux server, including cloud-hosted configurations. The Open
 Knowledge Foundation also offers hosting services for a monthly
 fee. CKAN is written in the Python programming language and
@@ -106,9 +107,11 @@ developer community.
 
 ### Junar
 
-[Junar](http://www.junar.com) is a cloud-based SaaS Open Data platform, so data is typically managed within Junar’s infrastructure (the “all-in-one” model). Junar can provide either a complete data catalog or data via an API to a separate user catalog.
+[Junar](http://www.junar.com) is a cloud-based SaaS Open Data platform, so data is typically managed within Junar’s
+infrastructure (the “all-in-one” model). Junar can provide either a complete data catalog or data via an API to a
+separate user catalog.
 
-*Examples*
+**Examples**
 
 * [Lima (Peru)](http://lima.datosabiertos.pe)
 * [Chile](http://recursos.datos.gob.cl)
@@ -116,7 +119,9 @@ developer community.
 
 ### OpenDataSoft
 
-[OpenDataSoft](http://www.opendatasoft.com) is a cloud-based SaaS platform that offers a comprehensive suite of Open Data and visualization tools. The platform supports common Open Data formats such as CSV, JSON and XML, as well as many geospatial formats such as KML, OSM and SHP. Search functionality is very straightforward and easy to use.
+[OpenDataSoft](http://www.opendatasoft.com) is a cloud-based SaaS platform that offers a comprehensive suite of Open
+Data and visualization tools. The platform supports common Open Data formats such as CSV, JSON and XML, as well as many
+geospatial formats such as KML, OSM and SHP. Search functionality is very straightforward and easy to use.
 
 **Examples**
 
@@ -128,7 +133,12 @@ developer community.
 
 ### Semantic Media Wiki
 
-[Semantic MediaWiki](http://semantic-mediawiki.org) is an extension of [MediaWiki](https://www.mediawiki.org) -- the wiki application best known for powering [Wikipedia](http://en.wikipedia.org). While traditional wikis contain only text, Semantic MediaWiki adds semantic annotations that allow a wiki to function as a collaborative database and data catalog. Semantic MediaWiki is an [RDF](http://www.w3.org/RDF) implementation, meaning that both data and metadata are stored as linked data and are accessible via linked data interfaces such as [SPARQL](http://en.wikipedia.org/wiki/SPARQL).
+[Semantic MediaWiki](http://semantic-mediawiki.org) is an extension of [MediaWiki](https://www.mediawiki.org) -- the
+wiki application best known for powering [Wikipedia](http://en.wikipedia.org). While traditional wikis contain only
+text, Semantic MediaWiki adds semantic annotations that allow a wiki to function as a collaborative database and data
+catalog. Semantic MediaWiki is an [RDF](http://www.w3.org/RDF) implementation, meaning that both data and metadata are
+stored as linked data and are accessible via linked data interfaces such as
+[SPARQL](http://en.wikipedia.org/wiki/SPARQL).
 
 **Examples**
 
@@ -156,7 +166,8 @@ decide to migrate away from the SaaS model.
 ### Swirrl
 
 [Swirrl](http://www.swirrl.com) is a cloud-based SaaS Open Data platform
-built on linked data technologies (such as [RDF](http://www.w3.org/RDF) and [SPARQL](http://en.wikipedia.org/wiki/SPARQL)) designed to achieve 100% compliance with the
+built on linked data technologies (such as [RDF](http://www.w3.org/RDF) and
+[SPARQL](http://en.wikipedia.org/wiki/SPARQL)) designed to achieve 100% compliance with the
 [5-star Open Data model](http://5stardata.info). Swirrl, however, also makes data
 available via more conventional structures such as CSV.
 
@@ -170,12 +181,14 @@ available via more conventional structures such as CSV.
 
 ## Additional Resources
 
-*Need summary annotations*
-
-* [Technology Options for Open Government Data Platforms](../docs/OGDPlatforms-White-Paper.docx) (World Bank, January, 2014). This white paper discusses characteristics of several products and services provided by different organizations.
-
-* [Technical Assessment of Open Data Platforms for National Statistical Organisations](#LINK) (World Bank, October, 2014). This research report is intended to provide a better understanding and assessment of the technical issues related to data dissemination tools that NSOs use to distribute data to the public under an Open Data initiative.
-
-* <https://checklists.opquast.com/en/opendata>
-
+* [Technology Options for Open Government Data Platforms](../docs/OGDPlatforms-White-Paper.docx) (World Bank, January,
+2014). This white paper discusses characteristics of several products and services provided by different organizations.
+* [Technical Assessment of Open Data Platforms for National Statistical Organisations](#LINK) (World Bank, October,
+2014). This research report is intended to provide a better understanding and assessment of the technical issues related
+to data dissemination tools that NSOs use to distribute data to the public under an Open Data initiative.
+* [Open Data Checklist](https://checklists.opquast.com/en/opendata). This checklist of Open Data best practices provides a good
+reference for the typical requirements of an Open Data platform.
 * [ODI Presentation: How to choose the right Open Data platform for you](http://www.scribd.com/doc/246134303/How-to-choose-the-right-open-data-platform-for-you)
+(Open Data Institute, 2014). This slide deck presentation gives a thorough overview of the key considerations in choosing an Open Data platform, and includes
+a brief overview of several of the most prominent products.
+
