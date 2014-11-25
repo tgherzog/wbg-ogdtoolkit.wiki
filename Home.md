@@ -8,11 +8,11 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
   * [Open Data Defined](od-defined)
   * [Examples of Open Data](od-examples)
   * [Uses of Open Data](od-uses)
-  * [Open Data Learning Resources](od-learning)
   * [Open Data FAQs](od-faq)
 * Starting an Open Data Initiative
   * [Benefits of Open Data](od-benefits)
   * [Open Data Policies](od-policies)
+  * [Open Data Learning Resources](od-learning)
 * [Technology Options](technology)
 * [Demand and Engagement](demand)
 * [Supply and Quality of Data](supply)
