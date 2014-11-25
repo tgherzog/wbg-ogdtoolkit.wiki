@@ -6,18 +6,18 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
 * [Open Data in 60 Seconds](open-data-in-60-seconds)
 * Open Data Essentials
   * [Open Data Defined](od-defined)
-  * [Benefits of Open Data](od-benefits)
-  * [Examples of Open Data Catalogs](od-examples)
+  * [Examples of Open Data](od-examples)
   * [Uses of Open Data](od-uses)
-  * [Open Data Policies](od-policies)
-  * [[Open Data Cookbook]]
   * [Open Data Learning Resources](od-learning)
-  * [Technical Assistance for Open Data](od-ta)
   * [Open Data FAQs](od-faq)
+* Starting an Open Data Initiative
+  * [Benefits of Open Data](od-benefits)
+  * [Open Data Policies](od-policies)
 * [Technology Options](technology)
 * [Demand and Engagement](demand)
 * [Supply and Quality of Data](supply)
 * [Readiness Assessment Tool](odra)
+* [Technical Assistance and Funding](technical-assistance)
 
 # Project Schedule
 
