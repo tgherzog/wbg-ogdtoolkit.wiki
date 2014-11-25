@@ -3,7 +3,7 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
 # Outline
 
 * [Landing Page](start)
-* [Open Data in a Nutshell](open-data-nutshell)
+* [Open Data in 60 Seconds](open-data-in-60-seconds)
 * Open Data Essentials
   * [Open Data Defined](od-defined)
   * [Benefits of Open Data](od-benefits)
