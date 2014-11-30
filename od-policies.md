@@ -32,10 +32,10 @@ into the public domain, and ensuring that data are accurate, shared responsibly 
 * [Australian Gov 2.0 Taskforce
 Report](http://www.finance.gov.au/publications/gov20taskforcereport/doc/Government20TaskforceReport.pdf). This report,
 published in 2009, presents Australia's plan to integrate Web 2.0 collaborative technologies, communities and tools into
-government policy, service delivery and regulation issues. Called Government 2.0, this approach to governing helps
+government policy, service delivery and regulation issues. <cite> Called Government 2.0, this approach to governing helps
 public agencies become more responsive, innovative and citizen-centric, as well as open and accountable. One of its
 three central objectives is allowing open access to public sector information, and exploiting the full social and
-economic value of this information as a national resource managed for public purposes.
+economic value of this information as a national resource managed for public purposes.</cite>
 
 * [Open Government Guide](http://www.rcfp.org/open-government-guide) (Reporters Committee for Freedom of the Press).
 This is a compendium of information on U.S. state laws that address the disclosure of open records and attendance at
