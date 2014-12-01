@@ -2,7 +2,7 @@ We're using the wiki to draft content for the [open data toolkit](http://opendat
 
 # Outline
 
-* [Landing Page](start)
+* [Landing Page](index)
 * [Open Data in 60 Seconds](open-data-in-60-seconds)
 * Open Data Essentials
   * [Open Data Defined](od-defined)
