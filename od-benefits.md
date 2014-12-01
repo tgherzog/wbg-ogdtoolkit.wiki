@@ -61,8 +61,8 @@ Broadly speaking, the benefits of Open Data include:
 * [A National Information Framework for Public Sector Information and Open Data](http://www.nationalarchives.gov.uk/documents/nif-and-open-data.pdf)
   (Advisory Panel on Public Sector Information). In addition to embracing government initiatives on opening public
   datasets, this paper argues for implementing a strategic infrastructure, called the National Information Framework
-  (NIF), to leverage the value of Open Data, generate social and economic benefits and help transform data use to
-  improve personal, government and corporate decision-making and support growth. <cite>The NIF approach includes Open Data
+  (NIF). <cite>The framework would leverage the value of Open Data, generate social and economic benefits and help transform data use to
+  improve personal, government and corporate decision-making and support growth. The NIF approach includes Open Data
   policies, standards, metadata and more, and would potentially include information derived from the private sector and
   entire public sector.</cite>
 
@@ -94,23 +94,23 @@ Broadly speaking, the benefits of Open Data include:
   agreement on procuring address data etc. free of charge](../docs/value-assessment-danish-address-data-uk-2010-07-07b.pdf)
   ([Presentation](../docs/denmark-address-epsiplatform2012-mortenlindmbbl-dkepsi2012effectofloweringpsichargesv02a1-120330052641-phpapp01.pptx)) (Danish Enterprise and Construction Authority).
   This 2010 study analyzes the value of and benefits associated with the release of Danish address data, including
-  geographic coordinates, which were made available to the public in 2002. The study concludes that there are direct
+  geographic coordinates, which were made available to the public in 2002. <cite>The study concludes that there are direct
   financial benefits from the Danish agreement, and the most recent data showed that the private sector reaped the
   greatest benefits. Not all expected benefits of the agreement, however, had been realized when the study was
-  published.
+  published.</cite>
 
 * [Sunlight Foundation: Why Open Data?](http://sunlightfoundation.com/blog/tag/why-open-data/).
   To understand the barriers that governments, organizations and institutions face when opening data, the Sunlight
   Foundation used crowdsourcing to collect 50+ commonly cited reasons for not releasing data, from sources both inside
-  and outside of government. The responses illuminated a variety of concerns, including the potential for other people
-  altering the released data and the bad PR that could result from the data. <cite>Crowdsourcing was used again to learn how
+  and outside of government. <cite>The responses illuminated a variety of concerns, including the potential for other people
+  altering the released data and the bad PR that could result from the data. Crowdsourcing was used again to learn how
   others responded to those concerns, and the answers were published in a 10-part blog series, #WhyOpenData.</cite>   
 
 * [Statistics and Open Data: Harvesting unused knowledge, empowering citizens and improving public services](http://www.publications.parliament.uk/pa/cm201314/cmselect/cmpubadm/564/564.pdf) (House of Commons Public Administration Select Committee).
   This study posits that many opportunities to harvest unused knowledge, in the form of data, are currently wasted, when
-  that knowledge could be used to benefit the economy and society as a whole. Concerns with the clarification of Open
+  that knowledge could be used to benefit the economy and society as a whole. <cite>Concerns with the clarification of Open
   Data policies, the right to privacy and the fact that some civil and public servants lack the skills to interpret data
-  properly are also discussed, as well as areas that have shown improvement.
+  properly are also discussed, as well as areas that have shown improvement.</cite>
 
 * [Open Financial Data](http://issuu.com/world.bank.publications/docs/open_financial_data).
   This report, from the World Bank, evaluates the potential for using open financial data to increase citizen engagement in the delivery of public goods and services.
