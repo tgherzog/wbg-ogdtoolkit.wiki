@@ -48,10 +48,10 @@ Broadly speaking, the benefits of Open Data include:
 
 * [The Benefits of Open Data -- Evidence from Economic Research](http://openeconomics.net/2012/10/03/the-benefits-of-open-data-evidence-from-economic-research/)
   (Open Economics Working Group, OKF). This group advocates for economics to be built on transparent foundations and for
-  economic data and analysis to be made available to all of society, not just economists. It interprets economic research
+  economic data and analysis to be made available to all of society, not just economists. <cite>It interprets economic research
   on Open Data and identifies best practices and legal, regulatory and technical standards for open economic data. Its
   blog features positive effects that opening data has had in economics and shows how economists can mainstream the
-  openness concept. 
+  openness concept.</cite> 
 
 * [OKF Live Document on Evidence & Anecdotes for Open Gov Data](https://docs.google.com/presentation/d/1_uF9HSJnrS9eFgHi4gMYg1UZ_-8lfGpeutfSBd2ppKs/edit?pli=1#slide=id.p)
   (Open Knowledge Foundation). This presentation provides examples to support opening government data, and cites key benefits
@@ -62,9 +62,9 @@ Broadly speaking, the benefits of Open Data include:
   (Advisory Panel on Public Sector Information). In addition to embracing government initiatives on opening public
   datasets, this paper argues for implementing a strategic infrastructure, called the National Information Framework
   (NIF), to leverage the value of Open Data, generate social and economic benefits and help transform data use to
-  improve personal, government and corporate decision-making and support growth. The NIF approach includes Open Data
+  improve personal, government and corporate decision-making and support growth. <cite>The NIF approach includes Open Data
   policies, standards, metadata and more, and would potentially include information derived from the private sector and
-  entire public sector.   
+  entire public sector.</cite>
 
 * [Shakespeare Review: An Independent Review of Public Sector Information](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/198752/13-744-shakespeare-review-of-public-sector-information.pdf)
   (Stephan Shakespeare). Based on a commissioned market assessment of public sector information (PSI) and public
@@ -75,9 +75,9 @@ Broadly speaking, the benefits of Open Data include:
 * [Market Assessment of Public Sector Information by Deloitte](https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/198905/bis-13-743-market-assessment-of-public-sector-information.pdf)
   (UK Department for Business Innovation & Skills). This market assessment, written by Deloitte and commissioned by the
   Department for Business Innovation & Skills, is the first UK-wide market assessment of PSI. It establishes an evidence
-  base regarding the value of PSI and highlights policy implications from a study of how it could be better utilized. It
+  base regarding the value of PSI and highlights policy implications from a study of how it could be better utilized. <cite>It
   discusses how PSI is used inside and outside of government and identifies barriers, such as competitiveness, funding and
-  regulation, to fully exploiting its value.
+  regulation, to fully exploiting its value.</cite>
 
 * [Open Government Promotional Video by OGP](http://vimeo.com/29259763) (Open Government Partnership).
   A short video that highlights examples of how Open Data has made federal, state and local governments in regions such
@@ -103,8 +103,8 @@ Broadly speaking, the benefits of Open Data include:
   To understand the barriers that governments, organizations and institutions face when opening data, the Sunlight
   Foundation used crowdsourcing to collect 50+ commonly cited reasons for not releasing data, from sources both inside
   and outside of government. The responses illuminated a variety of concerns, including the potential for other people
-  altering the released data and the bad PR that could result from the data. Crowdsourcing was used again to learn how
-  others responded to those concerns, and the answers were published in a 10-part blog series, #WhyOpenData.   
+  altering the released data and the bad PR that could result from the data. <cite>Crowdsourcing was used again to learn how
+  others responded to those concerns, and the answers were published in a 10-part blog series, #WhyOpenData.</cite>   
 
 * [Statistics and Open Data: Harvesting unused knowledge, empowering citizens and improving public services](http://www.publications.parliament.uk/pa/cm201314/cmselect/cmpubadm/564/564.pdf) (House of Commons Public Administration Select Committee).
   This study posits that many opportunities to harvest unused knowledge, in the form of data, are currently wasted, when
