@@ -1,7 +1,12 @@
 
-*Revise this intro to emphasize that govt officials must often justify investments in OD on a cost/benefit basis.*
+As with any public initiative, Open Data involves some expenditure of public resources and effort. As such, public
+officials are often interested in the benefits of Open Data compared to the levels of required effort.
 
-Data has significant potential to provide benefits. In fact, data has been [referred to as the new oil](http://www.forbes.com/sites/perryrotella/2012/04/02/is-data-the-new-oil), because while both data and oil have intrinsic value, they both must be "refined" or otherwise transformed to realize their full potential. When government data are made accessible and reusable, they enable individuals, organizations and even governments themselves to innovate and collaborate in new ways.
+Data has significant potential to provide benefits. In fact, data has been [referred to as the new
+oil](http://www.forbes.com/sites/perryrotella/2012/04/02/is-data-the-new-oil), because while both data and oil have
+intrinsic value, they both must be "refined" or otherwise transformed to realize their full potential. When government
+data are made accessible and reusable, they enable individuals, organizations and even governments themselves to
+innovate and collaborate in new ways.
 
 Broadly speaking, the benefits of Open Data include:
 
@@ -24,7 +29,7 @@ Broadly speaking, the benefits of Open Data include:
   other ministries, which reduces acquisition costs, redundancy and overhead. Open Data can also empower citizens with the
   ability to alert governments to gaps in public datasets and to provide more accurate information.
 
-## Key Research Reports and Projects ##
+## Key Research on Open Data Benefits ##
 
 * [Open data: Unlocking innovation and performance with liquid
   information](http://www.mckinsey.com/insights/business_technology/open_data_unlocking_innovation_and_performance_with_liquid_information?cid=other-eml-alt-mgi-mck-oth-2910/)
@@ -35,7 +40,9 @@ Broadly speaking, the benefits of Open Data include:
   This is a multi-country, multi-year study led by the World Wide Web Foundation to understand how Open Data is being put
   to use in different countries and contexts across the developing world.
 
-## Other Research and Resources ##
+## Additional Reading
+
+These links provide more information on the benefits of Open Data.
 
 * [Open Data and Economic Growth](http://www.opengovpartnership.org/blog/blog-editor/2012/07/20/open-data-and-economic-growth-which-link-if-any)
   (Open Government Partnership). This blog discusses how Open Data can be a robust driver of economic growth, and cites
