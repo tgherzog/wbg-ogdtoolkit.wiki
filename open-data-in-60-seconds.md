@@ -37,7 +37,7 @@ One way to understand Open Data initiatives is to view them as types of economie
 
 The Toolkit is comprised of this introduction and seven sections:
 
-1. [Open Data Essentials](essentials.html). Brief orientation, including what Open Data is, how it's used, Open Data examples and FAQs; useful for all, especially inexperienced users or those new to Open Data
+1. [Open Data Essentials](essentials.html). Brief orientation, including what Open Data is, how it's used, examples of applications and FAQs; useful for all, especially inexperienced users or those new to Open Data
 
 *Revise* How to get started; overview of applications, policies, benefits and challenges; technical assistance; FAQs; useful for all
 
