@@ -13,7 +13,7 @@ defines theses terms as follows:
 * A **data catalog** is a list of datasets available in an Open Data initiative. Essential elements of a data catalog include
 searching, metadata, clear license information, and access to the datasets themselves. Typically, a data catalog is the
 online centerpiece  of an Open Data initiative.
-* A **platform** provides an online "front door" for users to access the data and resources available
+* A **platform** provides an online "front door" for users to access all resources available
 under an Open Data initiative. A platform includes the data catalog along with other information and services
 that are part of the Open Data ecosystem.
 These typically include an online forum for questions, technical support and feedback; a knowledge base of background and
