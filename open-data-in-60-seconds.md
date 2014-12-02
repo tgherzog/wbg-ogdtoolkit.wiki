@@ -27,12 +27,13 @@ As Open Data is still in its early stages, best practices and communities are ju
 
 ## About This Toolkit
 
-This Open Government Data Toolkit is a collection of online tools and knowledge, to support
+A collection of online tools and knowledge, this Open Government Data Toolkit supports
 the Open Data development efforts in client countries and in the growing number of other entities and organizations that
-are joining this technical revolution. The Toolkit provides guidance they need to create their own Open Data strategies
-and platforms. Open Data initiatives can be thought of as economies, in which data are the commodity, data users
-(or consumers) provide demand for data, and government agencies and other sources provide the supply of data. This
-toolkit incorporates this approach into thinking about how to structure an Open Data initiative.
+are joining this technical revolution. The Toolkit provides the guidance they need to create their own Open Data strategies
+and platforms. 
+
+To understand the concept of Open Data, think of Open Data initiatives as economies, in which data represents commodities, data users or consumers provide demand for data and government agencies and other sources provide the supply of data. This
+Toolkit incorporates this philosophy into its approach and guidance regarding how to structure an Open Data initiative.
 
 
 The Toolkit is comprised of this introduction and seven sections:
