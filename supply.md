@@ -46,7 +46,7 @@ Statistics are replete with standards that determine how to classify and organiz
 
 * [Quality of Statistical Output Checklist](http://www.cbs.nl/NR/rdonlyres/4119715F-7437-4379-9A70-90A0893F949E/0/2009ChecklistQualityofStatisticalOutput.pdf). This is a framework for assessing statistical quality along 19 characteristics, with the goal of creating a statistical quality checklist.
 
-* The **International Monetary Fund** has two related frameworks that provide guidance for national statistics: the [General Data Dissemination System](http://dsbb.imf.org/Pages/GDDS/Home.aspx) (GDDS) and the [Special Data Dissemination System](http://dsbb.imf.org/Pages/SDDS/Home.aspx) (SDDS). Both the GDDS and SDDS are designed to enhance the availability of timely and comprehensive statistics and therefore contribute to the pursuit of sound macroeconomic policies. The SDDS provides targeted guidance to members seeking access to international capital markets, and is expected to contribute to the improved functioning of financial markets as well.
+* The **International Monetary Fund** has two related frameworks that provide guidance for national statistics: the [General Data Dissemination System](http://dsbb.imf.org/Pages/GDDS/Home.aspx) (GDDS) and the [Special Data Dissemination System](http://dsbb.imf.org/Pages/SDDS/Home.aspx) (SDDS). Both the GDDS and SDDS are designed to enhance the availability of timely and comprehensive statistics and therefore contribute to the pursuit of sound macroeconomic policies. <cite>The SDDS provides targeted guidance to members seeking access to international capital markets, and is expected to contribute to the improved functioning of financial markets as well.</cite>
 
 * [Data Quality Assessment Framework](http://dsbb.imf.org/Pages/DQRS/DQAF.aspx) (DQAF). Another tool from the IMF, the DQAF is used for comprehensive assessments of countries' data quality. It addresses institutional environments, statistical processes and characteristics of the statistical products. The DQAF consists of a generic framework, plus additional modules for national account statistics, consumer and producer price indices, government finance statistics and public sector debt, monetary statistics, balance of payments and external debt. 
 
@@ -60,7 +60,7 @@ Statistics are replete with standards that determine how to classify and organiz
 
 "Contracting" refers to the processes by which public institutions procure goods and services. Contracting data includes information on issued tenders or requests for proposals (RFPs), contracts awarded, performance evaluation and completion and more.
 
-To encourage best practices in disclosure in the public contracting sector, the [Open Contracting Partnership](http://www.open-contracting.org) developed a [set of principles](http://www.open-contracting.org/global_principles) that can be adapted to specific sector and local contexts. These principles are designed to make contracting more competitive and fair, support global transparency and open government movements, and guide governments and stakeholders in data disclosure to enable understanding, effective monitoring, efficient performance and accountability for outcomes. The Partnership is also developing a [data standard](http://www.open-contracting.org/open_contracting_data_standards), which will offer tools and services to improve access to connected -- not disjointed -- contracting data.
+To encourage best practices in disclosure in the public contracting sector, the [Open Contracting Partnership](http://www.open-contracting.org) developed a [set of principles](http://www.open-contracting.org/global_principles) that can be adapted to specific sector and local contexts. These principles are designed to make contracting more competitive and fair, support global transparency and open government movements, and guide governments and stakeholders in data disclosure to enable understanding, effective monitoring, efficient performance and accountability for outcomes. <cite>The Partnership is also developing a [data standard](http://www.open-contracting.org/open_contracting_data_standards), which will offer tools and services to improve access to connected -- not disjointed -- contracting data.</cite>
 
 
 ### Budget Data
@@ -68,7 +68,7 @@ To encourage best practices in disclosure in the public contracting sector, the 
 
 Budget data refer to public sector spending, disaggregated by level of government, functional or programmatic category, fiscal year and source of finance. There are two initiatives that provide good examples for how to produce budget data consistent with Open Data best practices:
 
-* [BOOST](http://wbi.worldbank.org/boost/boost-initiative): The BOOST initiative is a Bank-wide collaborative effort to facilitate access to budget data and improve decision-making processes and transparency. BOOST is a comprehensive public spending database established in 57 countries that uses government data and a 26-digit template to make highly granular fiscal data understandable and accessible to key users such as legislatures and civil society. Expenditure data are distributed on core fiscal dimensions, such as function, economic and fund sources, and can be linked with additional datasets to support broader efficiency and equity analyses. BOOST is also used for building open budgets and enhancing accountability by making budget data accessible to users in a consistent and readily understood framework.
+* [BOOST](http://wbi.worldbank.org/boost/boost-initiative): The BOOST initiative is a Bank-wide collaborative effort to facilitate access to budget data and improve decision-making processes and transparency. BOOST is a comprehensive public spending database established in 57 countries that uses government data and a 26-digit template to make highly granular fiscal data understandable and accessible to key users such as legislatures and civil society. <cite>Expenditure data are distributed on core fiscal dimensions, such as function, economic and fund sources, and can be linked with additional datasets to support broader efficiency and equity analyses. BOOST is also used for building open budgets and enhancing accountability by making budget data accessible to users in a consistent and readily understood framework.</cite>
 
 * [OpenSpending](http://community.openspending.org): This is a central, high-quality, open database comprised of public financial information including budgets, spending and balance sheets; a community of users and contributors; and a set of open resources providing the technical, fiscal and political understanding needed to work with financial data. OpenSpending tracks and analyzes public financial information globally, and its database is a resource for journalists, academics, campaigners and others to discuss and investigate public financial information.
 
@@ -112,8 +112,8 @@ These references provide guidance to organizations who manage microdata:
 * **[International Household Survey Network Guidelines](http://www.ihsn.org/home/node/115).** IHSN provides
   extensive guidance on data archiving and dissemination, including metadata and cataloging. The World Bank's microdata guidance is based significantly on this source. Note, however, that the IHSN
   guidelines emphasize best practices for dissemination of microdata, and not necessarily microdata as Open Data. 
-  For instance, the IHSN guidelines discuss a range of options for licensing and data access -- including
-  the options to register users and charge fees -- which are not at all consistent with Open Data best practices.
+  <cite>For instance, the IHSN guidelines discuss a range of options for licensing and data access -- including
+  the options to register users and charge fees -- which are not at all consistent with Open Data best practices.</cite>
 
 
 
@@ -140,11 +140,11 @@ Data governance is often addressed within the context of [Open Data policies](es
   These resources provide an overview of governance arrangements both at a high (inter-agency) level as well as the local level (i.e., a single data catalog), and describe the different roles in managing datasets.
 
 * [Project Open Data Implementation Guide](https://project-open-data.cio.gov/implementation-guide/).
-  This document is part of the U.S. Government's [Project Open Data](https://project-open-data.cio.gov/), and provides guidance to agencies implementing the [Executive Order on Open Data](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-). Among other topics, it provides guidance for:
+  This document is part of the U.S. Government's [Project Open Data](https://project-open-data.cio.gov/), and provides guidance to agencies implementing the [Executive Order on Open Data](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-). <cite>Among other topics, it provides guidance for:
   * Creating and maintaining an enterprise data inventory of all datasets in an agency's possession
   * Creating a public data listing (a subset of the inventory)
   * Engaging users to facilitate and prioritize the release of data
-  * Documenting data that cannot be released
+  * Documenting data that cannot be released</cite>
 
 
 ### Anonymization
