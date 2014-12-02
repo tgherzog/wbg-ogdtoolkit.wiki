@@ -37,7 +37,8 @@ To understand the concept of Open Data, think of Open Data initiatives as econom
 
 The Toolkit is comprised of this introduction and seven sections:
 
-1. [Open Data Essentials](essentials.html). *Revise* How to get started; overview of applications, policies, benefits and challenges; technical assistance; FAQs; useful for all
+1. [Open Data Essentials](essentials.html). Brief orientation 
+*Revise* How to get started; overview of applications, policies, benefits and challenges; technical assistance; FAQs; useful for all
 
 2. [Starting an Open Data Initiative](starting.html). *Revise*
 
