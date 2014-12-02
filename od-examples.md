@@ -7,7 +7,7 @@ with a specific thematic focus. Other sources may contain specific kinds of data
 geospatial data or microdata, such as business and household surveys.
 
 Following are some examples of Open Data at national, state or individual agency levels and for specific subjects. These
-lists are not intended to be complete, as the total number of official Open Data catalogs runs well into the hundreds.
+lists are not intended to be complete, as the total number of official Open Data initiatives runs well into the hundreds.
 More examples can be found at [data.gov](https://www.data.gov/open-gov/) and the [Open Data
 Census](http://national.census.okfn.org/).
 
