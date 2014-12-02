@@ -32,12 +32,12 @@ the Open Data development efforts in client countries and in the growing number 
 are joining this technical revolution. The Toolkit provides the guidance they need to create their own Open Data strategies
 and platforms. 
 
-To understand the concept of Open Data, think of Open Data initiatives as economies, in which data represent commodities, data users or consumers provide demand for the data and government agencies and other sources provide the supply of data. This philosophy is incorporated into the Toolkit's approach and guidance regarding how to structure an Open Data initiative.
+One way to understand Open Data initiatives is to view them as types of economies, where the data represent commodities, data users -- or consumers -- provide demand for the data and government agencies and other sources provide the supply of data. This philosophy is incorporated into the Toolkit and its approach to structuring an Open Data initiative.
 
 
 The Toolkit is comprised of this introduction and seven sections:
 
-1. [Open Data Essentials](essentials.html). Brief orientation on Open Data, including a definition, where and how it is used, examples of initiatives and usability, and FAQs; useful for all, especially inexperienced users or those unfamiliar with Open Data
+1. [Open Data Essentials](essentials.html). Brief orientation, including what Open Data is and how it is used, examples of initiatives and usability, and FAQs; useful for all, especially inexperienced users or those new to the Open Data concept
 *Revise* How to get started; overview of applications, policies, benefits and challenges; technical assistance; FAQs; useful for all
 
 2. [Starting an Open Data Initiative](starting.html). *Revise*
