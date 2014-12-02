@@ -86,10 +86,10 @@ them identify data sources. For more information, contact <ogdtoolkit@worldbank.
 
 * [Global Agriculture and Food Security Program Map](http://www.gafspfund.org/gafspmapglobal) (GAFSP). 
 The GAFSP Coordination Unit and Innovation Labs developed an Open Data Mapping Platform to address the underfunding of
-agricultural and food security assistance by helping countries scale up their strategic investment plans. The platform
+agricultural and food security assistance by helping countries scale up their strategic investment plans. <cite>The platform
 features easy-to-understand geographic visuals, including maps, photos and videos, to improve communication with
 stakeholders and support the monitoring process, as well as increase transparency, social responsibility, beneficiaries’
-engagement and targeting of interventions. <cite>Global maps present eligible countries, countries with active projects and
+engagement and targeting of interventions. Global maps present eligible countries, countries with active projects and
 funding by country or region. Country maps pinpoint areas selected for interventions and present general indicators,
 such as poverty or malnutrition, and project-specific indicators, such as irrigated areas. The initiative also provides
 geography-based case studies about projects and their local impacts.</cite>
@@ -135,9 +135,9 @@ accountability as well as data-driven decision-making at all levels.</cite>
 
 * **Open Data for Social Accountability and Citizen Engagement.** This program supports opportunities to use Open Data
 initiatives to move beyond a focus on transparency, and towards the use of such initiatives by citizens in social
-accountability and citizen engagement approaches. Open Data for Social Accountability and Citizen Engagement
+accountability and citizen engagement approaches. <cite>Open Data for Social Accountability and Citizen Engagement
 collaborates with other Bank units to provide comprehensive support to Open Data initiatives at the country and project
-levels. <cite>Noteworthy examples include India, where Open Data-enabled citizen engagement solutions for rural development
+levels. Noteworthy examples include India, where Open Data-enabled citizen engagement solutions for rural development
 are being considered, and Nepal, where the gender-based violence hackathon was delivered. The program has also supported
 initiatives in Jamaica, Kyrgyz Republic, Nigeria, Russia and Rwanda. For more information, contact
 <skumagai@worldbank.org>, or <opengovdata@worldbank.org>.</cite>
