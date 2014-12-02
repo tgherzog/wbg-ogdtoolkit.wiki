@@ -21,4 +21,4 @@ feedback](http://datahelpdesk.worldbank.org#givefeedback).
 ## Review documents in Google Docs
 {: .notoc :}
 
-[Complete Outline - Draft 2](https://docs.google.com/document/d/17MKCPsT5z8Jl9jYI6Olbw49NZ4ZtKPWfa6NhijlrKfk/edit)
+[Complete Draft 2](https://docs.google.com/document/d/1qLSI56lm5KAgIXXANvnHQfBMjDvrHunfdZ9kZfo1EDk/edit)
