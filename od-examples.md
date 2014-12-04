@@ -6,7 +6,7 @@ initiatives are similar in design but with a smaller scope. Individual agencies 
 with a specific thematic focus. Other sources may contain specific kinds of data, such as statistical indicators,
 geospatial data or microdata, such as business and household surveys.
 
-Organize country initiatives at the national level or below; develop city initiatives with a smaller scope; and focus agency data on a theme.
+Country initiatives are usually organized at the national level or below; city initiatives have a smaller scope; and agency data is often focused on a theme.
 {: .pullquote :}
 
 Following are some examples of Open Data at national, state or individual agency levels and for specific subjects. These
