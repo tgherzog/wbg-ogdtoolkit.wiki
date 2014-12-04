@@ -3,7 +3,7 @@ For Open Data to have impact and value, it must be put to use. Hence, making dat
 successful Open Data initiative. Usable data frequently have
 [complete metadata](supply.html).
 
-When Open Data is used to produce new products or services, it often increases data demand -- and drives release of more datasets and improvements in data quality.
+When Open Data is used to produce new products or services, it can increase data demand -- and drive the release of more datasets and improvements in data quality.
 {: .pullquote :}
 
 Two indicators of a successful Open Data initiative are when developers harness Open Data to produce new and valuable
