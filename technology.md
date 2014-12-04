@@ -21,7 +21,7 @@ training materials; and a blog for communications and outreach. The services wit
 with a suite of technologies, not a single one.
 * A **portal** can mean many different things; for that reason, this Toolkit avoids use of this term.
 
-## What does an Open Data Catalog Look Like?
+## What does an Open Data Catalog Look Like? {#characteristics}
 
 As described in the following paragraphs, data
 catalogs can be relatively simple and "stand alone," or they can be very sophisticated and integrated with other
@@ -76,7 +76,7 @@ provide some measure of customization.
 
 {% include en/tech-models.md %}
 
-## Commonly Used Open Data Platforms
+## Commonly Used Open Data Platforms {#platforms}
 
 ### CKAN
 
