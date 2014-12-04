@@ -1,4 +1,5 @@
-We're using the wiki to draft content for the [open data toolkit](http://opendatatoolkit.zognet.net) prior to posting it on the website.
+We're using the wiki to draft content for the [open data toolkit](http://toolkit.dev.zognet.net) prior to posting it on
+the website.
 
 # Outline
 
