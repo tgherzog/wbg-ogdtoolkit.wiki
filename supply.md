@@ -144,6 +144,9 @@ Registry](http://www.iatiregistry.org/publisher).
 
 Data governance addresses how Open Data assets are managed both during their initial launch and on an ongoing basis. Governance policies clarify lines of authority within the government and ministries for managing data, describe the process and requirements for releasing or updating data, and provide a means for users to engage providers over any issues or requests that arise.
 
+Standards for governance and anonymization help clarify data management and security processes, and metadata offers valuable details about data composition and sources.
+{: pullquote :}
+
 Data governance is often addressed within the context of [Open Data policies](essentials.html#policies). Other resources include:
 
 * [Data Portal Quick-Setup Guides by data.gov.uk](http://data.gov.uk/category/tags/open-data-portal).
@@ -200,4 +203,3 @@ Metadata standard | Application
 [ISO 19115-1:2014](http://www.iso.org/iso/home/store/catalogue_ics/catalogue_detail_ics.htm?csnumber=53798) | Geospatial data
 [Text Encoding Initiative](http://www.tei-c.org/index.xml) | Texts in digital form, chiefly in the humanities, social sciences and linguistics
 [Directory Interchange Format](http://gcmd.gsfc.nasa.gov/add/difguide/index.html) (DIF) | Scientific datasets
-
