@@ -42,7 +42,7 @@ A similar set of dimensions, published in the [Project Open Data document](http:
 
 
 While the principles of quality previously described generally apply to all data types, the standards and details by which data are produced and evaluated vary according to each data type. 
-{: pullquote :}
+{: .pullquote :}
 
 
 The following sections summarize the standards relevant to each data type.
@@ -145,12 +145,14 @@ Registry](http://www.iatiregistry.org/publisher).
 
 ## More Guidance on Quality and Techniques {#guidance}
 
+Standards for governance and anonymization help clarify data management and security processes, and metadata offers valuable details about data composition and sources.
+{: .pullquote :}
+
 ### Data Governance
 
 Data governance addresses how Open Data assets are managed both during their initial launch and on an ongoing basis. Governance policies clarify lines of authority within the government and ministries for managing data, describe the process and requirements for releasing or updating data, and provide a means for users to engage providers over any issues or requests that arise.
 
-Standards for governance and anonymization help clarify data management and security processes, and metadata offers valuable details about data composition and sources.
-{: pullquote :}
+
 
 Data governance is often addressed within the context of [Open Data policies](essentials.html#policies). Other resources include:
 
