@@ -6,7 +6,7 @@ If you've ever used the GPS system in your smartphone, checked an online weather
 your vehicle or calculated how much your city paid for road repairs, you’ve used Open Data. For a long time, however,
 accessing these government data were very difficult, if they were available at all.
 
-Data are considered to be "open" if anyone can freely use, reuse and redistribute them, for any purpose, without
+Data are considered to be "open" if anyone can freely use, re-use and redistribute them, for any purpose, without
 restrictions.
 {: .pullquote :}
 
