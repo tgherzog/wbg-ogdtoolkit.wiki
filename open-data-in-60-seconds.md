@@ -26,7 +26,7 @@ be significant: they  can help streamline government services, stimulate economi
 improve public safety and reduce poverty.
 As the benefits of Open Data impact broader populations and additional useful options are discovered, governments and
 institutions worldwide are eager to launch new or expand existing Open Data programs. It will take time to fully
-understand the complexity and broad potential of Open Data, which is derived from the “open” environment of licensing
+understand the complexity and broad potential of Open Data, which is derived from the “open” environment of licensing.
 As Open Data is still in its early stages, best practices and communities are just beginning to emerge.
 
 ## About This Toolkit
