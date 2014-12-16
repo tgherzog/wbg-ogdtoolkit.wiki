@@ -91,7 +91,7 @@ Data](http://ghana.databootcamp.org/)), [Jordan](http://jordan.databootcamp.org
 [Nepal](http://nepal.databootcamp.org/),
 [Malawi](http://malawi.databootcamp.org/),
 [Moldova](http://www.opendta.org/Pages/Events/Moldova-Innovation-Week-2012--Open-Development-Technology-Alliance.aspx),
-[South Africa](https://sites.google.com/site/databootcampsa/),[Tanzania](https://sites.google.com/site/databootcamptz/)
+[South Africa](https://sites.google.com/site/databootcampsa/), [Tanzania](https://sites.google.com/site/databootcamptz/)
 and [Tunisia](https://sites.google.com/site/databootcamptunisia/).
 
 * **Open Data Master Classes.** Five-day bootcamp-style
