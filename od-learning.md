@@ -47,4 +47,4 @@ Books, handbooks, manuals, presentations and other training materials on the top
   to improve access to disaster risk management data from public data catalogs; especially helpful for planners and program officers
 
 * [Open Data: Challenges and Opportunities for National Statistical Offices](http://documents.worldbank.org/curated/en/2014/07/20467305/open-data-challenges-opportunities-national-statistical-offices)
-  (World Bank). This paper provides an analysis of the opportunities and challenges that Open Data presents to NSOs and what steps and solutions are needed to enable NSOs to play a valuable role in national or sub-national Open Data initiatives
+  (World Bank). This paper provides an analysis of the opportunities and challenges that Open Data presents to NSOs and what steps and solutions are needed to enable NSOs to play a valuable role in national or subnational Open Data initiatives
