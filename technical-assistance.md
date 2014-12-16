@@ -57,8 +57,7 @@ equity analyses. For more information, contact Leif Jensen at <ljensen2@worldban
 World Bank Group’s Innovation Labs. The OAP brings together governments, development partners, civil society and media
 groups to collectively improve aid transparency and effectiveness. <cite>Key objectives of the OAP are to build the capacity
 of in-country partners to collect, curate and publish data on development resources in an open and accessible format,
-and to use the data to engage citizens and other stakeholders in evidence-based conversations on development. You can
-find out more about this initiative by visiting <http://openaidmap.org>, or contact <openaid@worldbank.org>.</cite>
+and to use the data to engage citizens and other stakeholders in evidence-based conversations on development. For more information, visit <http://openaidmap.org>, or contact <openaid@worldbank.org>.</cite>
 
 * [Data on Company Registries](http://www.ocr.gov.np/index.php/en/) (OCR). As part of a long-term partnership, the
 World Bank Group's International Finance Corporation (IFC) and the Office of the Company Registrar (OCR) in Nepal
