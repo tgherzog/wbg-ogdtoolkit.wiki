@@ -77,7 +77,7 @@ To encourage best practices in disclosure in the public contracting sector, the 
 ### Budget Data
 
 
-Budget data refer to public sector spending, disaggregated by level of government, functional or programmatic category, fiscal year and source of finance. There are two initiatives that provide good examples for how to produce budget data consistent with Open Data best practices:
+Budget data refer to public sector spending, disaggregated by level of government, functional or programmatic category, fiscal year and source of finance. BOOST and OpenSpending are two initiatives that provide good examples for how to produce budget data consistent with Open Data best practices:
 
 * [BOOST](http://wbi.worldbank.org/boost/boost-initiative): The BOOST initiative is a Bank-wide collaborative effort to facilitate access to budget data and improve decision-making processes and transparency. BOOST is a comprehensive public spending database established in 57 countries that uses government data and a 26-digit template to make highly granular fiscal data understandable and accessible to key users such as legislatures and civil society. <cite>Expenditure data are distributed on core fiscal dimensions, such as function, economic and fund sources, and can be linked with additional datasets to support broader efficiency and equity analyses. BOOST is also used for building open budgets and enhancing accountability by making budget data accessible to users in a consistent and readily understood framework.</cite>
 
