@@ -181,8 +181,7 @@ initiatives include the [World Wide Web Foundation](http://www.fordfoundation.or
 and the [Global Partnership for Social
 Accountability](http://www.fordfoundation.org/grants/grantdetails?grantid=119996).</cite>
 
-* [Gates Foundation](http://www.gatesfoundation.org/Pages/home.aspx). Develops tools for the philanthropic sector that
-helps increase its ability to help people worldwide -- especially in areas of greatest need -- live healthier, more
+* [Gates Foundation](http://www.gatesfoundation.org/Pages/home.aspx). Develops tools for the philanthropic sector that increase its ability to help people worldwide -- especially in areas of greatest need -- live healthier, more
 productive lives. <cite>The Gates Foundation [shares high-quality
 data](http://www.gatesfoundation.org/How-We-Work/General-Information/Information-Sharing-Approach) to foster effective
 collaboration with its partners, so they can better understand the problems they're trying to solve and learn from each
