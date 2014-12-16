@@ -11,8 +11,8 @@ Books, handbooks, manuals, presentations and other training materials on the top
   part of in-country training sessions
 
 * [Guidelines on Open Data for Citizen Engagement](http://www.unpan.org/DPADM/EGovernment/OpenGovernmentDataandServices/tabid/1536/language/en-US/Default.aspx) (United
-  Nations). Guidance to help policymakers and technologists---especially
-  those in developing countries---understand, design, implement and
+  Nations). Guidance to help policymakers and technologists -- especially
+  those in developing countries -- understand, design, implement and
   maintain open government initiatives
 
 * [Open Data Handbook](http://opendatahandbook.org/) (OKFN). Details the "why, what and how" of
