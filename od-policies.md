@@ -65,14 +65,14 @@ This report, published in 2012 by [OpenCorporates](https://opencorporates.com), 
 in [Open Government Partnership](http://www.opengovpartnership.org/) countries. <cite>OpenCorporates asserts that the world is
 increasingly dominated by interconnected global companies and that open access to key information, including core
 datasets that affect our lives, is a fundamental principle of free markets and democracy. It notes that many companies restrict access
-to information, however, which impacts the ability of stakeholders, employees and society at large to understand and
+to information, which impacts the ability of stakeholders, employees and society at large to understand and
 influence companies and hold them accountable, and enables the potential for corporate corruption.</cite>
 
 * [OECD: Open Government Data - Towards Empirical Analysis of Open
   Government Data Initiatives](http://www.oecd-ilibrary.org/governance/open-government-data_5k46bj4f03s7-en). This paper
   explores the principles, concepts and criteria of open government data (OGD) initiatives and the challenges to their
   implementation at central and local levels of government. <cite>Authored by the Organisation for Economic Cooperation and
-  Development, the paper outlines a methodology to analyze the value of OGD initiatives, provides an analytical
+  Development, it outlines a methodology to analyze the value of OGD initiatives, provides an analytical
   framework for the initiatives and recommends data to be collected across OECD countries. Applying the framework and
   collecting data could lead to the development of a common set of metrics with which to assess OGD impacts and value
   creation within and across countries.</cite>
