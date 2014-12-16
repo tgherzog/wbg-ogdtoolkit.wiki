@@ -98,18 +98,18 @@ counterparts. For more information, contact <opengovdata@worldbank.org>.</cite>
 
 * [The Open Landscape Partnership Platform](http://openlandscape.info) (OLPP). The OLPP is a high-resolution
 crowd-mapping platform that supports globally consistent and locally relevant cross-sectoral collaborations for design,
-monitoring, and evaluation of projects that impact sensitive landscapes, critical habitats and hotspots. <cite>Initially
+monitoring and evaluation of projects that impact sensitive landscapes, critical habitats and hotspots. <cite>Initially
 developed in partnership with the [World Bank Global Tiger Initiative](http://globaltigerinitiative.org), it is a joint
 initiative of satellite data providers, distributors, value-added processors and end users who are creating a community
 of practice to expand demand for open access to very high spatial and temporal resolution satellite data. This data is
-suitable for wide-ranging nonprofit use in the interest of public accountability, transparency and sustainability of
+suitable for wide-ranging non-profit use in the interest of public accountability, transparency and sustainability of
 land and natural resource management and conservation practices.</cite>
 
 * [Open Parks Network](https://openparksnetwork.org) (OPN). OPN serves the global parks community by providing
 information, tools and solutions to support the stewardship of natural and cultural assets of protected areas. It unites
 managers, researchers, policymakers and citizens through development of cyber-infrastructure that _freely?_ distributes
 data to facilitate more informed, science-based management decisions. <cite>Clemson University, a public Land-Grant
-University, owns OPN and also created a digital repository of the World Bank Global Tiger Initiative's
+University, owns OPN and created a digital repository of the World Bank Global Tiger Initiative's
 [document library](https://openparksnetwork.org/index.php/component/search/?searchword=***&ordering=newest&searchphrase=any&limit=20&areas[0]=GTIDocs),
 comprised of more than 300,000 photos, maps, manuscripts and other items held at archives and museums of U.S. parks,
 protected areas and historic sites. GTI and Clemson are building an Open Data platform to support the efforts of Tiger
