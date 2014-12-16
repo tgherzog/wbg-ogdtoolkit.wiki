@@ -31,7 +31,7 @@ As Open Data is still in its early stages, best practices and communities are ju
 
 ## About This Toolkit
 
-A collection of online tools and knowledge, this Open Government Data Toolkit supports
+As a collection of online tools and knowledge, this Open Government Data Toolkit supports
 the Open Data development efforts in client countries and in the growing number of other entities and organizations that
 are joining this technical revolution. The Toolkit provides the guidance they need to create their own Open Data strategies
 and platforms. 
