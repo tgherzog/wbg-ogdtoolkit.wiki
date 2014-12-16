@@ -86,7 +86,7 @@ funding by country or region. Country maps pinpoint areas selected for intervent
 such as poverty or malnutrition, and project-specific indicators, such as irrigated areas. The initiative also provides
 geography-based case studies about projects and their local impacts.</cite>
 
-* [Extractive Industries Transparency Initiative](https://eiti.org) (EITI). A coalition of governments, companies,
+* [Extractive Industries Transparency Initiative](https://eiti.org) (EITI). A coalition of governments, companies
 and civil society, the EITI advocates openness into the way countries manage natural resources, such as oil, gas and
 metals. Countries implementing the EITI Standard commit to full disclosure of revenue from natural resources. <cite>The World
 Bank EITI team helps EITI member countries translate data disclosure into greater effectiveness and accountability
