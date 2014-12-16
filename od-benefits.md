@@ -120,7 +120,7 @@ These links provide more information on the benefits of Open Data.
   To understand the barriers that governments, organizations and institutions face when opening data, the Sunlight
   Foundation used crowdsourcing to collect 50+ commonly cited reasons for not releasing data, from sources both inside
   and outside of government. <cite>The responses illuminated a variety of concerns, including the potential for other people
-  altering the released data and the negative PR that could result from the data. Crowdsourcing was used again to learn how
+  altering the released data and negative public relations that could result from the data. Crowdsourcing was used again to learn how
   others responded to those concerns, and the answers were published in a 10-part blog series, #WhyOpenData.</cite>   
 
 * [Statistics and Open Data: Harvesting unused knowledge, empowering citizens and improving public services](http://www.publications.parliament.uk/pa/cm201314/cmselect/cmpubadm/564/564.pdf) (House of Commons Public Administration Select Committee).
@@ -130,10 +130,10 @@ These links provide more information on the benefits of Open Data.
   properly are also discussed, as well as areas that have shown improvement.</cite>
 
 * [Open Financial Data](http://issuu.com/world.bank.publications/docs/open_financial_data).
-  This report, from the World Bank, evaluates the potential for using open financial data to increase citizen engagement in the delivery of public goods and services.
+  This report from the World Bank evaluates the potential for using open financial data to increase citizen engagement in the delivery of public goods and services.
 
 * [Open Data as a tool to fight corruption](http://ofti.org/wp-content/uploads/2014/05/221171136-Open-Data-as-a-Tool-to-Fight-Corruption.pdf) (European Public Sector Information Platform).
-  This report cites three potential solutions in which the release and reuse of Open Data could help curb government
+  This report cites three potential solutions in which the release and re-use of Open Data could help curb government
   corruption and bureaucracy: By identifying the different types of corruption in various sectors; by suggesting
   relevant data that should be released in a particular context; and by demonstrating best practices of information and
-  data reuse to provide transparency in these sectors.
+  data re-use to provide transparency in these sectors.
