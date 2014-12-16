@@ -156,7 +156,7 @@ Data governance is often addressed within the context of [Open Data policies](es
   These resources provide an overview of governance arrangements both at a high (inter-agency) level as well as the local level (i.e., a single data catalog), and describe the different roles in managing datasets.
 
 * [Project Open Data Implementation Guide](https://project-open-data.cio.gov/implementation-guide/).
-  This document is part of the U.S. Government's [Project Open Data](https://project-open-data.cio.gov/), and provides guidance to agencies implementing the [Executive Order on Open Data](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-). Among other topics, it provides guidance for:
+  This document is part of the U.S. Government's [Project Open Data](https://project-open-data.cio.gov/) and provides guidance to agencies implementing the [Executive Order on Open Data](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-). Among other topics, it provides guidance for:
   * Creating and maintaining an enterprise data inventory of all datasets in an agency's possession
   * Creating a public data listing (a subset of the inventory)
   * Engaging users to facilitate and prioritize the release of data
@@ -165,7 +165,7 @@ Data governance is often addressed within the context of [Open Data policies](es
 
 ### Anonymization
 
-Anonymization is the process of obscuring or removing information from a dataset that could be used to identify individuals, households or businesses, so that their anonymity is preserved and protected. Anonymization, and the imperative to protect confidentiality, is especially important for governments releasing public data. Equally important is the need for organizations to clearly articulate their privacy policies concerning data management, both to individuals that provide data and individuals that use that data.  That said, many, many types of government data do not entail confidential information, and thus have little or no need for anonymization techniques.
+Anonymization is the process of obscuring or removing information from a dataset that could be used to identify individuals, households or businesses, so that their anonymity is preserved and protected. Anonymization and the imperative to protect confidentiality are especially important for governments releasing public data. Equally important is the need for organizations to clearly articulate their privacy policies concerning data management, both to individuals that provide data and individuals that use that data.  That said, many, many types of government data do not entail confidential information, and thus have little or no need for anonymization techniques.
 
 Proper anonymization is highly specific to the type of data and the individual dataset. A few resources are listed here:
 
