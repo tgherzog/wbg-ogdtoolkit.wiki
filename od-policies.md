@@ -28,9 +28,9 @@ non-discriminatory; non-proprietary; and license free.</cite>
 * [UK Open Data White Paper: Unleashing the
 Potential](http://www.cabinetoffice.gov.uk/sites/default/files/resources/CM8353_acc.pdf). Published in 2012, this paper
 presents a detailed approach to the U.K.'s plan to unlock the potential of Open Data. <cite>The plan consists of three general
-steps: enhancing access to and strengthening data usability; building trust in public data; and providing smarter, more
+steps: Enhancing access to and strengthening data usability; building trust in public data; and providing smarter, more
 effective capabilities to use and share data. Objectives and potential outcomes of the plan include getting more data
-into the public domain, and ensuring that data are accurate, shared responsibly and easy to use and obtain.</cite>
+into the public domain and ensuring that data are accurate, shared responsibly and easy to use and obtain.</cite>
 
 * [Australian Gov 2.0 Taskforce
 Report](http://www.finance.gov.au/publications/gov20taskforcereport/doc/Government20TaskforceReport.pdf). This report,
