@@ -77,8 +77,8 @@ These links provide more information on the benefits of Open Data.
 
 * [A National Information Framework for Public Sector Information and Open Data](http://www.nationalarchives.gov.uk/documents/nif-and-open-data.pdf)
   (Advisory Panel on Public Sector Information). In addition to embracing government initiatives on opening public
-  datasets, this paper argues for implementing a strategic infrastructure, called the National Information Framework
-  (NIF). <cite>The framework would leverage the value of Open Data, generate social and economic benefits and help transform data use to
+  datasets, this paper argues for implementing the National Information Framework
+  (NIF), a strategic infrastructure. <cite>The framework would leverage the value of Open Data, generate social and economic benefits and help transform data use to
   improve personal, government and corporate decision-making and support growth. The NIF approach includes Open Data
   policies, standards, metadata and more, and would potentially include information derived from the private sector and
   entire public sector.</cite>
