@@ -85,9 +85,9 @@ Excel/spreadsheets and creating pivot tables; scraping local county and national
 WOULD YOU NEED TO SCRAPE AN OPEN DATA PORTAL?_; cleaning this data _WHY?_; creating visualizations; an introduction
 to GIS mapping; and ultimately crafting narratives around data, including an introduction to building apps and action
 plans using these skills and the data. Example engagements include Data Literacy Bootcamps
-in [Bolivia](http://bolivia.databootcamp.org/), Ghana (National Budget Data) and
-[(Extractive Industries
-Data)](http://ghana.databootcamp.org/), [Jordan](http://jordan.databootcamp.org/),
+in [Bolivia](http://bolivia.databootcamp.org/), Ghana (National Budget Data and
+[Extractive Industries
+Data](http://ghana.databootcamp.org/)), [Jordan](http://jordan.databootcamp.org/),
 [Nepal](http://nepal.databootcamp.org/),
 [Malawi](http://malawi.databootcamp.org/),
 [Moldova](http://www.opendta.org/Pages/Events/Moldova-Innovation-Week-2012--Open-Development-Technology-Alliance.aspx),
