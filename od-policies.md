@@ -81,7 +81,7 @@ influence companies and hold them accountable, and enables the potential for cor
 guidelines include recommendations on what data should be made public, how to make it public and how to implement
 policy. <cite>Topics addressed include guidance on what an Open Data policy can and should do when the objective is to create
 a government data ecosystem where Open Data is the default. Setting a data default to "open" indicates that a government
-is proactive about making public information available online and without barriers for reuse, and about making decisions
+is proactive about making public information available online and without barriers for re-use, and about making decisions
 in the public interest.</cite> 
 
 * [Briefing on Open Data Policy Declarations](../docs/briefing-on-open-data-declarations-generic.doc). A "policy declaration" is intended
