@@ -94,13 +94,13 @@ briefing provides background and considerations for the formulation of Open Data
 {: .issue :}
 
 
-* [US Open Government Directive](http://www.whitehouse.gov/open/documents/open-government-directive) (2009)
-* [US Memorandum for the Heads of Executive Departments and
+* [U.S. Open Government Directive](http://www.whitehouse.gov/open/documents/open-government-directive) (2009)
+* [U.S. Memorandum for the Heads of Executive Departments and
   Agencies](http://project-open-data.github.io/policy-memo/) and related [Executive
   Order](http://www.whitehouse.gov/the-press-office/2013/05/09/executive-order-making-open-and-machine-readable-new-default-government-)
   (2013)
-* [US Open Data Policy: Managing Information as an Asset](http://project-open-data.github.io/)
-* [UK Letter to government departments on opening up data](https://www.gov.uk/government/news/letter-to-government-departments-on-opening-up-data) (2010)
+* [U.S. Open Data Policy: Managing Information as an Asset](http://project-open-data.github.io/)
+* [U.K. Letter to government departments on opening up data](https://www.gov.uk/government/news/letter-to-government-departments-on-opening-up-data) (2010)
 * [New Zealand Declaration on Open and Transparent Government](https://ict.govt.nz/guidance-and-resources/open-government/declaration-open-and-transparent-government/) (2011)
 * [Australia Declaration of Open Government](http://www.finance.gov.au/blog/2010/07/16/declaration-open-government/) (2010)
 * [G8 Open Data Charter](https://www.gov.uk/government/publications/open-data-charter) (2013)
