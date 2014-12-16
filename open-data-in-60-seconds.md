@@ -17,12 +17,12 @@ subnational and city levels; almost 50 developed and developing countries; and e
 United Nations have launched Open Data initiatives—and more are launched every year.
 
 Data are considered to be "open" if anyone can freely use, re-use and redistribute them, for any purpose, without
-restrictions. While lots of data are published on government websites, the majority of published data are intended to
-only be read, not re-used in other purposes. To be considered "open," the data must be re-usable, meaning they can be
+restrictions. While a large amount of data is published on government websites, the majority of published data is intended to
+be read only, not re-used in other purposes. To be considered "open," the data must be re-usable, meaning they can be
 downloaded in open formats and read by software.
 
 When data are made widely available and easy to use, the benefits can
-be significant: they  can help streamline government services, stimulate economic opportunities, encourage innovation,
+be significant: They  can help streamline government services, stimulate economic opportunities, encourage innovation,
 improve public safety and reduce poverty.
 As the benefits of Open Data impact broader populations and additional useful options are discovered, governments and
 institutions worldwide are eager to launch new or expand existing Open Data programs. It will take time to fully
