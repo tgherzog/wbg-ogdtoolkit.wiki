@@ -31,7 +31,7 @@ A similar set of dimensions, published in the [Project Open Data document](http:
 **Described** | How fully Open Data are described so that consumers of the data have sufficient information to understand their strengths, weaknesses, analytical limitations and security requirements and how to process them
 **Reusable** | Whether Open Data are made available under an open license that places no restrictions on their use
 **Complete** | Whether Open Data are published in primary forms (i.e., as collected at the source), with the finest possible level of granularity that is practicable and permitted by law and other requirements
-**Timely** | how soon Open Data are made available so as to preserve their value.
+**Timely** | How soon Open Data are made available so as to preserve their value
 **Managed Post-Release** | Whether a point of contact is designated to assist with data use and respond to complaints about adherence to these Open Data requirements
 {: .w30 :}
 
