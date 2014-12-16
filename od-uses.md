@@ -56,7 +56,7 @@ for specific purposes.
 
 ### Public Service Delivery
 
-* [Spikes Cavell](http://www.spikescavell.net/default.aspx). An organization that equips decision makers in higher
+* [Spikes Cavell](http://www.spikescavell.net/default.aspx). An organization that equips decision-makers in higher
 education and the public sector with the tools they need to reduce costs, increase transparency and benchmark
 performance to improve procurement of goods and services. Its platform addresses incomplete or inappropriately
 classified data or data distributed across partially integrated systems by transforming it into business intelligence.
