@@ -36,7 +36,7 @@ the Open Data development efforts in client countries and in the growing number 
 are joining this technical revolution. The Toolkit provides the guidance they need to create their own Open Data strategies
 and platforms. 
 
-One way to understand Open Data initiatives is to view them as types of economies, where the data represent commodities, data users -- or consumers -- provide demand for the data and government agencies and other sources provide the supply of data. This philosophy is incorporated into the Toolkit and its approach to structuring an Open Data initiative.
+One way to understand Open Data initiatives is to view them as types of economies, where the data represent commodities; data users, or "consumers," provide demand for the data; and government agencies and other sources provide the supply of data. This philosophy is incorporated into the Toolkit and its approach to structuring an Open Data initiative.
 
 
 The Toolkit is comprised of this introduction and seven sections:
