@@ -200,7 +200,7 @@ knowledge](http://www.opensocietyfoundations.org/topics/access-knowledge), parti
 journalism, advance media innovation, engage communities and foster the arts, primarily within the 26 U.S. communities
 in which the Knight brothers owned newspapers. <cite>The Knight Foundation encourages open information systems that empower
 communities; establish standards for free flow of information; and turn Open Data into useful products. It also supports
-efforts such as The [Sunlight Foundation](http://www.sunlightfoundation.com) and [Wikipedia
+efforts such as the [Sunlight Foundation](http://www.sunlightfoundation.com) and [Wikipedia
 Zero](http://wikimediafoundation.org/wiki/Wikipedia_Zero), and provides early-stage venture funding for [media
 innovation](http://www.knightfoundation.org/what-we-fund/innovating-media).</cite>  
 
