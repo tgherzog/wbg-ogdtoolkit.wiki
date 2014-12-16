@@ -69,7 +69,7 @@ Departments of Industry and Commerce and Supply Management -- to implement simil
 contact <opengovdata@worldbank.org>.</cite>
 
 * **Open Data in Health.** In many countries, public health is one of the easiest sectors of data to open and use to
-improve policy and decision making. Open Data in Health provides readiness assessments to mobilize stakeholders and
+improve policy and decision-making. Open Data in Health provides readiness assessments to mobilize stakeholders and
 policymakers to understand the value of government health data, improve access to it and use it to improve health
 services policy. <cite>Because journalists and the media play a key role in explaining Open Data to citizens and motivating
 governments and data owners to open it, Open Data in Health offers data literacy programs to explain relevant issues in
