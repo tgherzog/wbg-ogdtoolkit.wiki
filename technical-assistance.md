@@ -49,7 +49,7 @@ storage, management and sharing; and data analysis and visualization.</cite>
 countries, the BOOST initiative is a Bank-wide collaborative effort to facilitate access to budget data, help build open
 budgets and improve decision-making processes, transparency and accountability. <cite>The BOOST platform uses government data
 and a 26-digit template to make highly granular fiscal data easier to understand and accessible to key users such as
-legislatures and civil society. Expenditure data are distributed on core fiscal dimensions (i.e., admin, function,
+legislatures and civil society. Expenditure data are distributed on core fiscal dimensions (i.e., administrative, function,
 economic, fund sources, economic type) and can be linked with additional datasets to support broader efficiency and
 equity analyses. For more information, contact Leif Jensen at <ljensen2@worldbank.org>.</cite>
 
