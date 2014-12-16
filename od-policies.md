@@ -61,10 +61,10 @@ data with neighboring cities, states and countries for additional benefits.</cit
 
 * [The Closed World of Company
 Data](http://blog.opencorporates.com/2012/04/16/how-open-is-company-data-in-open-government-partnership-countries/).
-This report published in April, 2012 by [OpenCorporates](https://opencorporates.com)  examines the openness of companies
+This report, published in April 2012 by [OpenCorporates](https://opencorporates.com), examines the openness of companies
 in [Open Government Partnership](http://www.opengovpartnership.org/) countries. <cite>OpenCorporates asserts that the world is
-increasingly dominated by interconnected global companies, and that open access to key information, including core
-datasets that affect our lives, is a fundamental principle of free markets and democracy. Many companies restrict access
+increasingly dominated by interconnected global companies and that open access to key information, including core
+datasets that affect our lives, is a fundamental principle of free markets and democracy. It notes that many companies restrict access
 to information, however, which impacts the ability of stakeholders, employees and society at large to understand and
 influence companies and hold them accountable, and enables the potential for corporate corruption.</cite>
 
