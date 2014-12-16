@@ -10,7 +10,7 @@ widely engaged in the effort. As a result, the level of informed public debate o
 service delivery, to the practical effectiveness of donor aid –- is low, even in many of the "opened" sectors.
 
 Increasing the level of awareness of Open Data and its potential value is of particular interest to government agencies,
-civil society organizations, technologists and journalists. As data is opened, however, capturing the attention and
+civil society organizations, technologists and journalists. As data are opened, however, capturing the attention and
 imagination of the full spectrum of data users and consumers remains a challenge. How do we engage the other side -- the
 demand side -- of the Open Data phenomenon? How can we grow communities of data users and encourage data "ownership" by
 the media, community groups, NGOs, labor unions, professional associations, universities and others?
