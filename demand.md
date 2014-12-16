@@ -70,7 +70,7 @@ during the January 2014 announcement of Nigeria's Open Data Initiative.
 
 ## Stage 2: Capacity Development {#stage-2}
 
-For any data to be useful, consumers must develop "data literacy:" They must know how to acquire and understand data, and
+For any data to be useful, consumers must develop "data literacy": They must know how to acquire and understand data, and
 have the ability to apply them to specific challenges and needs. At this stage, engagement strategies should increase
 data literacy and technical capacity among potential users, including journalists, non-profit organizations, academics
 and software developers. The degree and style of technical training depends on the audience. Ideally, consumers would
