@@ -1,4 +1,4 @@
-The term "Open Data" has a [very precise meaning](http://opendefinition.org). Data or content is open if anyone is free to use, reuse or redistribute it, subject, at most, to measures that preserve provenance and openness.
+The term "Open Data" has a [very precise meaning](http://opendefinition.org). Data or content is open if anyone is free to use, re-use or redistribute it, subject, at most, to measures that preserve provenance and openness.
 
 There are two dimensions of data openness: 
 
