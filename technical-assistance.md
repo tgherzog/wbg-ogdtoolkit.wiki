@@ -149,7 +149,7 @@ intergovernmental processes; comparative policy research and analysis; informati
 and enable people to share knowledge. OKFN coordinates an international network of individuals engaged in [promoting
 openness](https://okfn.org/about/) and helping it reach its full potential. <cite>The foundation monitors levels of openness
 worldwide and provides commercial technical services and training in data skills. It also enhances the culture of
-openness with products and services including [CKAN](http://ckan.org/), an open source data portal platform, and the
+openness with products and services including [CKAN](http://ckan.org/), an open source data platform, and the
 [Open Data Handbook](http://opendatahandbook.org/).</cite>
 
 * [Open Data Institute (ODI)](http://theodi.org/). Promotes a culture of Open Data to create economic, environmental and
