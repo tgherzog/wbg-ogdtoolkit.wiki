@@ -48,8 +48,8 @@ in machine-readable formats.
 dataset. If data are licensed under Creative Commons, the Open Data License or other standards, transparent links to
 these licenses are included.
 
-* **Data preview/visualization**. Many Open Data catalogs include some facility to preview the data prior to download,
-or to visualize the data using built-in graphing or mapping tools.
+* **Data preview/visualization**. Many Open Data catalogs include some facility to preview the data prior to download
+or visualize the data using built-in graphing or mapping tools.
 
 * **Standards compliance**. Most Open Data catalogs have built-in support for various standards, such as [data
 formats](http://opendatahandbook.org/en/appendices/file-formats.html) (e.g., CSV, XML, JSON) and
