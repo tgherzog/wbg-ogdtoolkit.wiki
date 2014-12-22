@@ -22,12 +22,12 @@ Broadly speaking, the benefits of Open Data include:
   contribute to the improvement of public services. For instance, citizens can use Open Data to contribute to public
   planning, or provide feedback to government ministries on service quality.
 
-* **Innovation.** Public data, and their re-use, are key resources for social innovation and economic growth. Open Data
-  provides ways for governments to collaborate with citizens and evaluate public services by giving citizens access to
+* **Innovation and Economic Value.** Public data, and their re-use, are key resources for social innovation and economic growth. Open Data
+  provides new opportunities for governments to collaborate with citizens and evaluate public services by giving citizens access to
   data about those services. Businesses and entrepreneurs are using Open Data to better understand potential markets and
   build new data-driven products.
 
-* **Efficiency.** Open Data makes it easier for government ministries to discover and access their own data or data from
+* **Efficiency.** Open Data makes it easier and less costly for government ministries to discover and access their own data or data from
   other ministries, which reduces acquisition costs, redundancy and overhead. Open Data can also empower citizens with the
   ability to alert governments to gaps in public datasets and to provide more accurate information.
 
