@@ -11,9 +11,6 @@ so that anyone can access and use the data using common, freely available softwa
 
 ## Open Data Licenses ## {#licenses}
 
-[Issue: add more examples from developing countries](https://github.com/tgherzog/wbg-ogdtoolkit/issues/18)
-{: .issue :}
-
 Organizations and governments use Open Data licenses to clearly explain the conditions under which their data may be used. Examples include:
 
 * <span></span>Standard, re-usable licenses designed to provide consistent and broadly recognized terms of use; for instance, [Creative Commons](http://creativecommons.org), particularly

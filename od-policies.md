@@ -90,9 +90,6 @@ briefing provides background and considerations for the formulation of Open Data
 
 ### Examples of Open Data Policies
 
-[Issue: add more examples from developing countries](https://github.com/tgherzog/wbg-ogdtoolkit/issues/19)
-{: .issue :}
-
 
 * [U.S. Open Government Directive](http://www.whitehouse.gov/open/documents/open-government-directive) (2009)
 * [U.S. Memorandum for the Heads of Executive Departments and

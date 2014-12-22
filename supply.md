@@ -197,9 +197,6 @@ Other metadata standards are in use for a [wide variety of data
 types](http://en.wikipedia.org/wiki/Metadata_standards#Available_metadata_standards). For government data, some of the
 most relevant include:
 
-[Issue: include SDMX here?](https://github.com/tgherzog/wbg-ogdtoolkit/issues/17)
-{: .issue :}
-
 Metadata standard | Application
 ----------------- | -----------
 [Data Documentation Initiative](http://www.ddialliance.org/) (DDI) | Used heavily in social science data, but applicable more broadly as well
