@@ -2,8 +2,7 @@
 title: Open Data in 60 Seconds
 ---
 
-If you've ever used the GPS system in your smartphone, checked an online weather forecast, researched a safety recall on
-your vehicle or calculated how much your city paid for road repairs, you’ve used Open Data. For a long time, however,
+If you've ever checked an online weather forecast, used your smartphone's GPS system to find an all-night drugstore or calculated how much your city paid for road repairs, you’ve used Open Data. For a long time, however,
 accessing these government data were very difficult, if they were available at all.
 
 Data are considered to be "open" if anyone can freely use, re-use and redistribute them, for any purpose, without
@@ -58,5 +57,4 @@ government needs to take to launch an Open Data initiative; of particular intere
 are committed to Open Data but don't know where to start
 
 7. [Technical Assistance and Funding](technical-assistance.html). A list of technical assistance and funding resources from the World Bank and other organizations; most relevant to governments in developing countries
-
 
