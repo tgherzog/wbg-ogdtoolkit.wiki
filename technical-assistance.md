@@ -38,10 +38,8 @@ clients connect with users via point-to-mobile apps. For more information, pleas
 <ogdtoolkit@worldbank.org>.</cite>
 
 * **Open Transport.** The next generation of tools for managing and planning transport systems in resource-constrained
-environments, Open Transport addresses three principles: Open Data standards; open source software; and the benefits of
-releasing some public transit service data [to achieve economies of scale to support the generation of third-party
-applications] *phrase doesn't make sense - original text reads: "Open Data (benefits to releasing some data: e.g.
-public transit service information, to achieve economies of scale in generation of third-party applications to support.*
+environments, Open Transport addresses three principles: Open Data standards; open source software; and
+support for the development of transit application to achieve significantly greater use of available data.
 <cite>It provides three critical services for evidence-based transport planning and management: Data collection; data
 storage, management and sharing; and data analysis and visualization.</cite>
 
@@ -107,7 +105,7 @@ land and natural resource management and conservation practices.</cite>
 
 * [Open Parks Network](https://openparksnetwork.org) (OPN). OPN serves the global parks community by providing
 information, tools and solutions to support the stewardship of natural and cultural assets of protected areas. It unites
-managers, researchers, policymakers and citizens through development of cyber-infrastructure that _freely?_ distributes
+managers, researchers, policymakers and citizens through development of cyber-infrastructure that freely distributes
 data to facilitate more informed, science-based management decisions. <cite>Clemson University, a public Land-Grant
 University, owns OPN and created a digital repository of the World Bank Global Tiger Initiative's
 [document library](https://openparksnetwork.org/index.php/component/search/?searchword=***&ordering=newest&searchphrase=any&limit=20&areas[0]=GTIDocs),
