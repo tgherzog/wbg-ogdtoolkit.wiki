@@ -26,10 +26,8 @@ Census](http://national.census.okfn.org/).
 * [Kenya](https://opendata.go.ke/)
 * [Moldova](http://data.gov.md/en/)
 * [Morocco](http://data.gov.ma/fr)
-* [Oman](http://www.oman.om/opendata/)
 * [Philippines](http://data.gov.ph/)
 * [Russian Federation](http://opengovdata.ru/)
-* [Saudi Arabia](http://www.saudi.gov.sa/wps/portal/yesserRoot/aboutKingdom/openGovernmentData/)
 * [United Kingdom](http://data.gov.uk/data)
 * [United States of America](http://catalog.data.gov/dataset)
 
