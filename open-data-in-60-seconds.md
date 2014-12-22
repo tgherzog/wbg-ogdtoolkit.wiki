@@ -2,7 +2,7 @@
 title: Open Data in 60 Seconds
 ---
 
-If you've ever checked an online weather forecast, used your smartphone's GPS system to find an all-night drugstore or calculated how much your city paid for road repairs, you’ve used Open Data. For a long time, however,
+If you've ever checked an online weather forecast, used your smartphone's GPS to find an all-night drugstore or calculated how much your city paid for road repairs, you’ve used Open Data. For a long time, however,
 accessing these government data were very difficult, if they were available at all.
 
 Data are considered to be "open" if anyone can freely use, re-use and redistribute them, for any purpose, without
@@ -11,14 +11,14 @@ restrictions.
 
 The concept of Open Data is very new. It originated with the belief that the enormous amount of information routinely collected by
 government entities should be available to all citizens. In the late 2000s, governments and entities
-began to allow a greater number of users access to these resources. Today, more than 250 governments at national,
+began to allow a greater number of users access to these resources. The first government policies on Open Data appeared in 2009. Today, more than 250 governments at national,
 subnational and city levels; almost 50 developed and developing countries; and entities such as the World Bank and
 United Nations have launched Open Data initiatives—and more are launched every year.
 
 Data are considered to be "open" if anyone can freely use, re-use and redistribute them, for any purpose, without
 restrictions. While a large amount of data is published on government websites, the majority of published data is intended only to
-be read, not re-used in other purposes. To be considered "open," the data must be re-usable, meaning they can be
-downloaded in open formats and read by software.
+be read as stand-alone documents, not re-used for other purposes. To be considered "open," the data must be re-usable, meaning they can be
+downloaded in open formats and read by software, and users have a legal right to re-use it.
 
 When data are made widely available and easy to use, the benefits can
 be significant: They  can help streamline government services, stimulate economic opportunities, encourage innovation,
