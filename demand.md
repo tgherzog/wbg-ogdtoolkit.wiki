@@ -176,7 +176,7 @@ participation to help sustain initiatives:
 Organizations, user groups, blogs and other forums that advocate and
 support Open Data:
 
-* [Open Knowledge Foundation (OKFN)](http://okfn.org/)**. Non-profit network that
+* [Open Knowledge Foundation (OKFN)](http://okfn.org/). Non-profit network that
   uses advocacy, technology and training to support the concept of open
   knowledge -- i.e., universal access to key information and the ability
   for anyone to use information to their benefit -- as mainstream
