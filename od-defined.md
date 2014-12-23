@@ -7,8 +7,6 @@ There are two dimensions of data openness:
 2. The data must be **technically open**, which means they must be published in electronic formats that are [machine readable and preferably non-proprietary](http://opendatahandbook.org/en/appendices/file-formats.html),
 so that anyone can access and use the data using common, freely available software tools.  
 
-3. The data must be made available **free of charge**.
-
 ## Open Data Licenses ## {#licenses}
 
 Organizations and governments use Open Data licenses to clearly explain the conditions under which their data may be used. Examples include:
